@@ -1,0 +1,363 @@
+[Script Info]
+Title: pn-SomeSubs - As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Main - Top + Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback - Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top + Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.27,0:00:10.00,Default,sign,0,0,0,,{\fs17\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\pos(20,1)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Umav\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&}Umav\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:00.27,0:00:03.69,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Vigo'nun Bağlantıları
+Dialogue: 0,0:00:00.79,0:00:04.43,Main - Top,Licia,0,0,0,,Vigo'nun operasyonunun arkasında \Nbaşka birinin olduğuna inanıyorum.
+Dialogue: 0,0:00:05.25,0:00:10.48,Default,Rosell,0,0,0,,Belki de Borotz-san, Canarre'yi zayıflatması\Niçin Vigo-san'ı yönlendiriyordu.
+Dialogue: 0,0:00:10.48,0:00:14.98,Default,Rosell,0,0,0,,Görünmezlik sağlayan büyülü eşyalar nadirdir.\Nİnsan öyle bir şeyi tesadüfen bulamaz.
+Dialogue: 0,0:00:14.98,0:00:18.91,Default,Rosell,0,0,0,,Belki de onu Vigo-san'ın eline\Ngeçirecek şekilde ayarlamıştır.
+Dialogue: 0,0:00:19.51,0:00:22.41,Default,Licia,0,0,0,,Bahsettiği başka bir şey\Nde beni endişelendiriyor.
+Dialogue: 0,0:00:22.82,0:00:24.89,Flashback,Vigo,0,0,0,,Yeri gelmişken, Borotz bir şey söylemişti...
+Dialogue: 0,0:00:24.89,0:00:27.79,Flashback,Vigo,0,0,0,,O çocuğun yaşamasına izin veremeyeceğimizi söyledi.
+Dialogue: 0,0:00:27.79,0:00:31.42,Flashback,Vigo,0,0,0,,Suikastçılar hakkında da etrafa sorular soruyordu.
+Dialogue: 0,0:00:31.42,0:00:35.00,Default,Charlotte,0,0,0,,Peki ama bunu neden bu kadar açıkça yapsın ki?
+Dialogue: 0,0:00:35.00,0:00:39.06,Default,Rosell,0,0,0,,Muhtemelen bunu öğrendiğimizden\Npek de rahatsız olmuyordur.
+Dialogue: 0,0:00:40.03,0:00:42.96,Default,Rosell,0,0,0,,Suikasta uğrama korkusuyla\Nkonağına kapanırsan.
+Dialogue: 0,0:00:42.96,0:00:46.53,Default,Rosell,0,0,0,,Başka kimseyi işe alamazsın ve\NCanarre gelişemez hâle gelir.
+Dialogue: 0,0:00:46.53,0:00:49.84,Default,Rosell,0,0,0,,Hiçbir şeyden haberin olmadan işe alımlara devam edersen.
+Dialogue: 0,0:00:49.84,0:00:53.07,Default,Rosell,0,0,0,,Suikastçılarını gönderip\Nseni öldürtebilirler.
+Dialogue: 0,0:00:53.45,0:00:56.88,Default,Rosell,0,0,0,,Gücün ancak biriyle yüz yüze\Ngeldiğinde işe yarıyor.
+Dialogue: 0,0:00:56.88,0:00:59.58,Default,Rosell,0,0,0,,Görünüşe göre planı, bu durumu sana karşı kullanmak.
+Dialogue: 0,0:00:59.58,0:01:04.00,Default,Ars,0,0,0,,Doğru. Biriyle tanışana kadar\Ngücümü kullanamıyorum.
+Dialogue: 0,0:01:04.00,0:01:08.76,Default,Ars,0,0,0,,Ama tanıştığımda suikastçıyı büyük\Nihtimalle teşhis edebilirim.
+Dialogue: 0,0:01:08.76,0:01:11.96,Default,Ars,0,0,0,,Gözümü sınamak istiyorsa meydan\Nokumasını kabul edeceğim.
+Dialogue: 0,0:01:12.38,0:01:16.09,Default,Rietz,0,0,0,,Ars-sama yine de dikkatli olmalısınız.
+Dialogue: 0,0:01:16.51,0:01:20.41,Default,Rietz,0,0,0,,Karşılaştığınız herkes suikastçı olabilir.
+Dialogue: 0,0:01:21.39,0:01:24.29,Default,Madam,0,0,0,,Planı anladık, değil mi? O hâlde gereğini yapın.
+Dialogue: 0,0:02:55.02,0:02:57.78,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Bir Hafta Sonra
+Dialogue: 0,0:02:55.87,0:02:57.78,Main - Top,Ars,0,0,0,,Bu kadar çok kişi olması normal mi?!
+Dialogue: 0,0:02:57.78,0:03:01.16,Default,sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}33. Bölüm   Uzun Süredir İçimde Biriken Duygular
+Dialogue: 0,0:02:57.78,0:03:00.61,Main - Top,Ars,0,0,0,,Geçen sefere kıyasla iki\Nkatından fazla kişi gelmiş!
+Dialogue: 0,0:03:00.61,0:03:03.49,Main - Top,Rietz,0,0,0,,Bu, Canarre'nin savaşta kazandığı\Nbaşarılar sayesinde.
+Dialogue: 0,0:03:03.49,0:03:06.83,Default,Rietz,0,0,0,,Zaferimiz daha yüksek ücretler demek.
+Dialogue: 0,0:03:06.83,0:03:09.76,Default,Rietz,0,0,0,,Canarre Kalesi'ndeki askerî\Ngörevler oldukça rağbet görüyor.
+Dialogue: 0,0:03:09.76,0:03:13.25,Default,Charlotte,0,0,0,,Musia sayesinde kadın başvuru\Nsahibi sayımız da arttı!
+Dialogue: 0,0:03:13.73,0:03:16.12,Default,Rosell,0,0,0,,Hatta diğer eyaletlerden bile\Nbaşvuranlar geliyor.
+Dialogue: 0,0:03:16.12,0:03:18.26,Default,Rosell,0,0,0,,Bu da işe alabileceğimiz kişi sayısını genişletiyor!
+Dialogue: 0,0:03:18.26,0:03:21.58,Main - Italics,Ars,0,0,0,,Anlıyorum. Hepsi birbiriyle bağlantılı.
+Dialogue: 0,0:03:21.58,0:03:25.36,Main - Italics,Ars,0,0,0,,Yetenekli kişileri bulmak seferleri\Nkazanmamızı sağlıyor.
+Dialogue: 0,0:03:25.36,0:03:27.77,Main - Italics,Ars,0,0,0,,Bu da daha fazla yetenekli kişiyi işe\Nalmamıza imkân veriyor.
+Dialogue: 0,0:03:28.64,0:03:32.27,Main - Italics,Ars,0,0,0,,Suikastçılardan korkup insanlarla\Ngörüşmeyi bırakamam.
+Dialogue: 0,0:03:32.81,0:03:36.77,Main - Italics,Ars,0,0,0,,Canarre'nin iyiliği için bu\Nivmeyi sürdürmeliyim!
+Dialogue: 0,0:03:36.77,0:03:40.03,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Yeni Bir İşe Alım
+Dialogue: 0,0:03:37.68,0:03:40.03,Main - Top,Rietz,0,0,0,,Sıradaki gelsin.
+Dialogue: 0,0:03:47.91,0:03:59.92,Default,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs18\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1EBBA&\pos(320,280)}Enan Rueges   21   Kadın
+Dialogue: 0,0:03:48.24,0:03:52.83,Main - Top + Italics,Ars,0,0,0,,Bugün elliden fazla kişiyle görüştüm.\NAçık ara en yüksek Yaratıcılık onda!
+Dialogue: 0,0:03:52.83,0:03:54.94,Main - Top + Italics,Ars,0,0,0,,Demircilik yatkınlığı da S seviyesinde!
+Dialogue: 0,0:03:54.94,0:03:57.68,Main - Top + Italics,Ars,0,0,0,,Shin-san'dan beri gördüğüm en iyisi bu!
+Dialogue: 0,0:03:57.68,0:04:01.48,Main - Top + Italics,Ars,0,0,0,,Belki hava gemisini geliştirmesine yardımcı olabilir!
+Dialogue: 0,0:03:59.92,0:04:04.43,Default,sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,255)}İmparatorluk Takvimi'ne göre 191 yılında Missian'da doğmuş.\NAilesi vefat etmiş, iki ağabeyi var...
+Dialogue: 0,0:04:02.01,0:04:04.43,Main - Italics,Ars,0,0,0,,Geçmişinde şüpheli hiçbir şey yok.
+Dialogue: 0,0:04:04.82,0:04:08.16,Main - Italics,Ars,0,0,0,,Fiziksel özellikleri de bir\Nsuikastçıya göre zayıf görünüyor.
+Dialogue: 0,0:04:08.16,0:04:10.93,Main - Italics,Ars,0,0,0,,Ne şanslı bir keşif ama!
+Dialogue: 0,0:04:11.72,0:04:15.07,Default,Ars,0,0,0,,Ben Canarre Bölgesi'nin\Nyöneticisi Ars Louvent.
+Dialogue: 0,0:04:15.07,0:04:17.44,Default,Ars,0,0,0,,Adınızı öğrenebilir miyim?
+Dialogue: 0,0:04:24.57,0:04:28.83,Default,sign,0,0,0,,{\fnArial\fs14\shad0\bord1.2\pos(320,295)\c&HB7B7B7&\3c&H323234&\b1}Konuşamadığım için yazılı olarak iletişim kurmam uygun olur mu?
+Dialogue: 0,0:04:30.47,0:04:32.54,Default,Ars,0,0,0,,Elbette, olur.
+Dialogue: 0,0:04:39.11,0:04:41.11,Default,Ars,0,0,0,,Enan Rueges-san, öyle mi?
+Dialogue: 0,0:04:41.11,0:04:43.34,Default,Ars,0,0,0,,Coumeire'den geliyorsun, değil mi?
+Dialogue: 0,0:04:43.90,0:04:46.09,Default,Ars,0,0,0,,Yazın çok güzelmiş.
+Dialogue: 0,0:04:48.72,0:04:50.36,Default,Ars,0,0,0,,Neden başvuruyorsun?
+Dialogue: 0,0:04:53.51,0:04:56.12,Default,Ars,0,0,0,,İşe yarar biri olmayı mı umuyordun?
+Dialogue: 0,0:04:56.12,0:04:57.98,Default,Ars,0,0,0,,Anlıyorum...
+Dialogue: 0,0:04:58.40,0:05:02.11,Default,Ars,0,0,0,,Pekâlâ, seni hemen işe almak istiyorum!
+Dialogue: 0,0:05:04.49,0:05:05.73,Default,Rietz,0,0,0,,Buyurun.
+Dialogue: 0,0:05:23.23,0:05:25.81,Default,Rietz,0,0,0,,Sanki kararsız kalmış gibiydi.
+Dialogue: 0,0:05:25.81,0:05:27.03,Default,Rietz,0,0,0,,Bundan emin misiniz?
+Dialogue: 0,0:05:27.03,0:05:30.04,Default,Ars,0,0,0,,Evet. Endişelenecek bir şey görmedim.
+Dialogue: 0,0:05:30.04,0:05:32.06,Default,Ars,0,0,0,,Onun bir suikastçı olduğunu sanmıyorum.
+Dialogue: 0,0:05:32.06,0:05:33.89,Default,Charlotte,0,0,0,,Bir dakika, durun bakalım.
+Dialogue: 0,0:05:33.89,0:05:37.39,Default,Charlotte,0,0,0,,Kadın sezgilerim, onun bir işler\Nkarıştırdığını söylüyor!
+Dialogue: 0,0:05:38.87,0:05:45.01,Default,Licia,0,0,0,,Evet, sıradan bir aileden gelen birinin bu kadar güzel\Nyazı yazması alışılmadık bir durum.
+Dialogue: 0,0:05:45.01,0:05:48.71,Default,Licia,0,0,0,,Ars-sama, onu araştırmanızı tavsiye ederim.
+Dialogue: 0,0:05:48.71,0:05:51.03,Default,Pham,0,0,0,,Ben de ikisine katılıyorum.
+Dialogue: 0,0:05:51.03,0:05:54.15,Default,Ars,0,0,0,,Pham-san! Neden böyle düşünüyorsun?
+Dialogue: 0,0:05:54.15,0:05:57.41,Default,Pham,0,0,0,,O kadının neyin peşinde olduğunu bilmiyorum.
+Dialogue: 0,0:05:57.41,0:06:00.54,Default,Pham,0,0,0,,Ama kaleyi inceliyor ve notlar alıyor.
+Dialogue: 0,0:06:00.54,0:06:02.44,Default,Ars,0,0,0,,Hiç haberim yoktu.
+Dialogue: 0,0:06:02.44,0:06:03.86,Default,Ars,0,0,0,,Pekâlâ.
+Dialogue: 0,0:06:03.86,0:06:06.92,Default,Ars,0,0,0,,Pham-san, Enan-san'ı araştırmanı isteyebilir miyim?
+Dialogue: 0,0:06:07.22,0:06:08.38,Default,Pham,0,0,0,,Bana bırak.
+Dialogue: 0,0:06:22.46,0:06:23.32,Default,Madam,0,0,0,,Anlıyorum.
+Dialogue: 0,0:06:23.60,0:06:26.32,Default,Madam,0,0,0,,Demek Ars-sama'nın seni işe almasını sağladın?
+Dialogue: 0,0:06:31.13,0:06:33.33,Default,Ars,0,0,0,,Enan-san bir hizmetçi mi?!
+Dialogue: 0,0:06:33.60,0:06:38.58,Default,Pham,0,0,0,,Evet. Onu Coumeire'deki bir\Ntüccarın evine kadar takip ettim.
+Dialogue: 0,0:06:39.26,0:06:42.08,Default,Pham,0,0,0,,Anlaşılan orada yatılı çırak olarak çalışıyor.
+Dialogue: 0,0:06:42.48,0:06:44.70,Default,Ars,0,0,0,,Neden bizim yanımıza gelsin ki?
+Dialogue: 0,0:06:44.70,0:06:47.21,Default,Ars,0,0,0,,Bir tüccarın evinde iyi para kazanıyordur herhâlde.
+Dialogue: 0,0:06:47.68,0:06:50.55,Main - Top,Pham,0,0,0,,Merak etmeyin. Öğrenirim.
+Dialogue: 0,0:06:49.30,0:06:53.22,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Hizmetçi Kılığına Girme
+Dialogue: 0,0:06:55.95,0:06:57.90,Default,Pham,0,0,0,,Buyurun Madam!
+Dialogue: 0,0:06:57.90,0:06:59.48,Default,Pham,0,0,0,,Fırından yeni çıktı!
+Dialogue: 0,0:06:59.48,0:07:01.55,Default,Madam,0,0,0,,Ah, harika!
+Dialogue: 0,0:07:01.55,0:07:02.98,Default,Madam,0,0,0,,Hepsi de çok lezzetli görünüyor.
+Dialogue: 0,0:07:03.31,0:07:05.86,Default,Madam,0,0,0,,Çok tatlı ve sevimlisin, Lynn-chan.
+Dialogue: 0,0:07:05.86,0:07:07.99,Default,Madam,0,0,0,,Seni işe aldığıma çok memnunum.
+Dialogue: 0,0:07:08.43,0:07:09.99,Default,Madam,0,0,0,,Ama onun yanında.
+Dialogue: 0,0:07:10.40,0:07:13.12,Default,Madam,0,0,0,,Şu asık suratlı küçük zavallıya bir bakın.
+Dialogue: 0,0:07:13.48,0:07:15.70,Default,Madam,0,0,0,,Gelin, hep birlikte yiyelim.
+Dialogue: 0,0:07:15.70,0:07:16.61,Default,Maids,0,0,0,,Tabii ki Madam!
+Dialogue: 0,0:07:17.12,0:07:21.62,Default,Pham,0,0,0,,Sence de Madam, Enan'a\Nfazlasıyla sert davranmıyor mu?
+Dialogue: 0,0:07:21.62,0:07:23.38,Default,Maid A,0,0,0,,Hem de nasıl!
+Dialogue: 0,0:07:23.38,0:07:25.80,Default,Maid A,0,0,0,,Herkese karşı çok nazik.
+Dialogue: 0,0:07:25.80,0:07:29.01,Default,Maid A,0,0,0,,Ama nedense Enan'a karşı acımasız!
+Dialogue: 0,0:07:29.40,0:07:32.40,Default,Maid A,0,0,0,,Üstelik evin en becerikli\Nhizmetçisi de o.
+Dialogue: 0,0:07:32.40,0:07:36.89,Default,Maid A,0,0,0,,Önceki Madam'dan beri\Nburada olan tek kişi o.
+Dialogue: 0,0:07:37.37,0:07:40.64,Default,Pham,0,0,0,,Vay canına, söylemeliyim ki \Nbu gerçekten kocaman bir ev!
+Dialogue: 0,0:07:40.64,0:07:41.88,Default,Maid A,0,0,0,,Öyle değil mi?!
+Dialogue: 0,0:07:41.88,0:07:45.16,Default,Maid A,0,0,0,,Coumeire'nin en tanınmış\Ntüccar ailesi onlar!
+Dialogue: 0,0:07:45.16,0:07:49.20,Default,Maid A,0,0,0,,Ama efendi dünya çapında seyahat\N ettiğinden neredeyse hiç burada olmaz.
+Dialogue: 0,0:07:49.20,0:07:51.68,Default,Maid A,0,0,0,,Duyduğuma göre önceki Madam\Nda harika bir insanmış.
+Dialogue: 0,0:07:51.68,0:07:53.60,Default,Maid A,0,0,0,,Ama bir tür hastalıktan vefat etmiş.
+Dialogue: 0,0:07:53.60,0:07:57.28,Default,Maid A,0,0,0,,Sonra da evin efendisi şimdiki Madam'la evlenmiş.
+Dialogue: 0,0:07:58.92,0:08:01.07,Default,Pham,0,0,0,,Enan neden hiç konuşmuyor?
+Dialogue: 0,0:08:01.07,0:08:01.91,Default,Pham,0,0,0,,Hasta mı?
+Dialogue: 0,0:08:01.91,0:08:03.44,Default,Maid A,0,0,0,,Hiçbir fikrim yok.
+Dialogue: 0,0:08:03.44,0:08:06.92,Default,Maid A,0,0,0,,Ama önceki Madam'ın yanında\Nkonuşabildiğini duydum.
+Dialogue: 0,0:08:06.92,0:08:09.56,Default,Pham,0,0,0,,Son zamanlarda tuhaf bir şey yaptı mı?
+Dialogue: 0,0:08:09.56,0:08:12.74,Default,Pham,0,0,0,,Mesela Seitz Eyaleti'ne\Ngitmek gibi?
+Dialogue: 0,0:08:12.74,0:08:15.17,Default,Maid A,0,0,0,,Öyle bir şey hiç duymadım.
+Dialogue: 0,0:08:15.17,0:08:19.62,Main - Top,Maid A,0,0,0,,Coumeire'de doğmuş ve bildiğim\Nkadarıyla hiç buradan ayrılmamış.
+Dialogue: 0,0:08:17.64,0:08:19.62,Main - Italics,Pham,0,0,0,,Enan Rueges...
+Dialogue: 0,0:08:19.62,0:08:21.99,Main - Italics,Pham,0,0,0,,Bilmediğim çok fazla şey var.
+Dialogue: 0,0:08:21.99,0:08:24.31,Main - Italics,Pham,0,0,0,,Onunla doğrudan temas kurmam gerekecek.
+Dialogue: 0,0:08:25.66,0:08:26.56,Default,Maid A,0,0,0,,Ne?!
+Dialogue: 0,0:08:26.56,0:08:29.07,Default,Maid A,0,0,0,,Bütün bunları Enan'a mı yaptırıyorsunuz?
+Dialogue: 0,0:08:29.37,0:08:32.32,Default,Madam,0,0,0,,Düşes iki gün sonra ziyarete gelecek.
+Dialogue: 0,0:08:32.32,0:08:34.57,Default,Madam,0,0,0,,Buraları düzene sokmamız gerekiyor.
+Dialogue: 0,0:08:34.96,0:08:37.36,Default,Maid A,0,0,0,,Ama hava çoktan karardı.
+Dialogue: 0,0:08:37.36,0:08:39.24,Default,Maid A,0,0,0,,En azından ona yardım etmemize izin verin—
+Dialogue: 0,0:08:39.24,0:08:43.01,Default,Madam,0,0,0,,Ah, Enan'ın yeteneklerine\Nçok güveniyorum.
+Dialogue: 0,0:08:43.01,0:08:44.96,Default,Madam,0,0,0,,Bunların hepsini yapabilecek becerin var, değil mi?
+Dialogue: 0,0:08:46.96,0:08:49.36,Default,Madam,0,0,0,,Sakın hiçbiriniz ona yardım etmeyin.
+Dialogue: 0,0:08:49.36,0:08:52.40,Default,Madam,0,0,0,,Gelin, yağmur başlamadan içeri girelim.
+Dialogue: 0,0:09:07.22,0:09:09.00,Default,Pham,0,0,0,,Bunu tek başına yapmak zor olmalı.
+Dialogue: 0,0:09:09.00,0:09:10.08,Default,Pham,0,0,0,,Sana yardım edeyim.
+Dialogue: 0,0:09:24.81,0:09:27.12,Default,Pham,0,0,0,,Hepsi tamam!
+Dialogue: 0,0:09:27.12,0:09:29.16,Default,Pham,0,0,0,,Ah, çok yoruldum!
+Dialogue: 0,0:09:29.16,0:09:33.71,Default,Pham,0,0,0,,Vay canına, Madam sana ne\Nkorkunç bir iş yaptırmış!
+Dialogue: 0,0:09:34.29,0:09:36.56,Default,Pham,0,0,0,,'Teşekkürler', öyle mi?
+Dialogue: 0,0:09:36.56,0:09:38.98,Default,Pham,0,0,0,,Hey, hiç sorun değil!
+Dialogue: 0,0:09:38.98,0:09:42.87,Default,Pham,0,0,0,,Madam'ın yüzündeki şaşkınlığı görmek\Niçin sabırsızlanıyorum!
+Dialogue: 0,0:09:44.31,0:09:46.94,Default,sign,0,0,0,,{\fnArial\fs14\shad0\bord1.2\pos(320,295)\c&HB7B7B7&\3c&H323234&\b1}Onun ifadesini çerçeveletip giriş salonuna asmak istiyorum.
+Dialogue: 0,0:09:47.91,0:09:50.19,Default,Pham,0,0,0,,Ben de bunu çok isterim!
+Dialogue: 0,0:09:50.19,0:09:53.65,Default,Pham,0,0,0,,Ama sanırım ziyaretçileri evden kaçırır.
+Dialogue: 0,0:09:53.65,0:09:56.49,Default,sign,0,0,0,,{\fnArial\fs14\shad0\bord1.2\pos(320,295)\c&HB7B7B7&\3c&H323234&\b1}Altındaki plakada da 'Şaşkınlık Anında Madam' yazardı.
+Dialogue: 0,0:09:57.44,0:10:02.48,Main - Italics,Pham,0,0,0,,Asık suratlı olduğunu sanmıştım\Nama gerçek hâli bu değil.
+Dialogue: 0,0:10:02.48,0:10:05.17,Main - Italics,Pham,0,0,0,,Bahçeyle de harika ilgilenmiş.
+Dialogue: 0,0:10:05.17,0:10:08.55,Main - Italics,Pham,0,0,0,,Yetenekleri Ars'ın değerlendirmesini doğruluyor.
+Dialogue: 0,0:10:09.15,0:10:12.04,Main - Italics,Pham,0,0,0,,Sanırım biraz daha kalıp onu gözlemlemeliyim.
+Dialogue: 0,0:10:42.55,0:10:44.96,Main - Italics,Pham,0,0,0,,Bu saatte ne yapıyor olabilir ki?
+Dialogue: 0,0:10:47.75,0:10:49.72,Main - Italics,Pham,0,0,0,,Lanet olsun, nereye gidiyor?
+Dialogue: 0,0:10:53.83,0:10:55.11,Main - Italics,Pham,0,0,0,,Ortadan kayboldu mu?!
+Dialogue: 0,0:11:00.55,0:11:04.01,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Enan'ın Sırrı
+Dialogue: 0,0:11:00.55,0:11:04.01,Main - Top + Italics,Pham,0,0,0,,Enan'ın dün gece ortadan kaybolduğu yer burası.
+Dialogue: 0,0:11:04.01,0:11:05.70,Main - Italics,Pham,0,0,0,,Bunu nasıl yaptı?
+Dialogue: 0,0:11:35.98,0:11:39.74,Default,Pham,0,0,0,,Ars onun yetenekleri konusunda haklıymış.
+Dialogue: 0,0:11:41.66,0:11:44.68,Default,Pham,0,0,0,,Bunlar zehirlerle ilgili bilgiler mi?
+Dialogue: 0,0:11:44.99,0:11:47.96,Default,Pham,0,0,0,,Enan, Ars'ı zehirlemeye mi çalışıyor?
+Dialogue: 0,0:11:54.19,0:11:55.44,Default,Pham,0,0,0,,Bir günlük mü?
+Dialogue: 0,0:11:56.18,0:11:59.80,Main - Italics,Enan,0,0,0,,8 Temmuz. Yazı yazma alıştırması yapmak için.
+Dialogue: 0,0:11:59.80,0:12:02.04,Main - Italics,Enan,0,0,0,,Güünlük tutmaya başlayacağım.
+Dialogue: 0,0:12:03.20,0:12:05.70,Default,sign,0,0,0,,{\fad(480,400)\fs18\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(325,290)}Enan, 15 yaşında
+Dialogue: 0,0:12:03.20,0:12:05.70,Flashback - Top,Enan,0,0,0,,Bakın Madam! Bitirdim!
+Dialogue: 0,0:12:05.70,0:12:09.87,Flashback,Former Madam,0,0,0,,Aman Enan! Benim yapabildiğimden\Nçok daha güzel olmuş.
+Dialogue: 0,0:12:09.87,0:12:12.88,Flashback,Former Madam,0,0,0,,Gerçekten de bir şey öğretildiğinde\N her şeyi yapabiliyorsun.
+Dialogue: 0,0:12:12.88,0:12:15.21,Flashback,Former Madam,0,0,0,,Çok çabuk öğreniyorsun.
+Dialogue: 0,0:12:15.70,0:12:18.21,Main - Italics,Enan,0,0,0,,Buraya çıraklık yapmak\Niçin gelmiştim.
+Dialogue: 0,0:12:18.21,0:12:20.75,Main - Italics,Enan,0,0,0,,Ve Madam bana pek çok şey öğretti.
+Dialogue: 0,0:12:20.75,0:12:24.16,Flashback,Former Madam,0,0,0,,Dinle, bu odadan efendiye\Nsakın bahsetme, tamam mı?
+Dialogue: 0,0:12:24.16,0:12:27.10,Flashback,Enan,0,0,0,,Elbette! Bu bizim küçük sırrımız.
+Dialogue: 0,0:12:27.38,0:12:28.73,Flashback,Former Madam,0,0,0,,Dinle Enan...
+Dialogue: 0,0:12:29.26,0:12:32.48,Flashback,Former Madam,0,0,0,,Bence sonsuza dek bizimle kalmamalısın.
+Dialogue: 0,0:12:32.48,0:12:34.98,Flashback,Former Madam,0,0,0,,Bir gün çıraklığını\Nda sona erdireceğim.
+Dialogue: 0,0:12:34.98,0:12:39.05,Flashback,Enan,0,0,0,,Ne? Ama neden? Ev işlerinde\Niyi olmadığım için mi?
+Dialogue: 0,0:12:39.05,0:12:43.20,Flashback,Former Madam,0,0,0,,Hayır ama hizmetçilik yapmak\Nyeteneklerini boşa harcamak olur.
+Dialogue: 0,0:12:43.20,0:12:46.78,Flashback,Former Madam,0,0,0,,Eğitim almalı, bir meslek öğrenmeli\Nve kendi yolunu çizmelisin.
+Dialogue: 0,0:12:46.78,0:12:49.62,Flashback,Former Madam,0,0,0,,Böylece çok daha iyi geçinirsin.
+Dialogue: 0,0:12:50.02,0:12:52.95,Flashback,Former Madam,0,0,0,,Üstelik ellerin bu\Nkadar becerikliyken.
+Dialogue: 0,0:12:52.95,0:12:54.50,Flashback,Former Madam,0,0,0,,Bir zanaatkâr olmaya ne dersin?
+Dialogue: 0,0:12:55.02,0:12:58.00,Flashback,Former Madam,0,0,0,,Bunu harika yapacağına eminim!
+Dialogue: 0,0:13:01.29,0:13:05.47,Flashback,Enan,0,0,0,,Ama Madam! Ben sonsuza dek \Nsizinle kalmayı tercih ederim!
+Dialogue: 0,0:13:05.81,0:13:08.23,Flashback,Former Madam,0,0,0,,Ah, yapacak bir şey yok o zaman.
+Dialogue: 0,0:13:08.23,0:13:09.92,Flashback,Former Madam,0,0,0,,Yine de bunu duymak hoşuma gitti.
+Dialogue: 0,0:13:09.92,0:13:11.97,Flashback,Former Madam,0,0,0,,Bu arada, yazı yazabiliyor musun?
+Dialogue: 0,0:13:12.45,0:13:13.52,Flashback,Enan,0,0,0,,Hayır.
+Dialogue: 0,0:13:13.52,0:13:16.06,Flashback,Former Madam,0,0,0,,Öyleyse sana öğretirim!
+Dialogue: 0,0:13:17.23,0:13:21.48,Main - Italics,Enan,0,0,0,,Kısa süre sonra Madam, bilinmeyen bir\Nhastalık yüzünden vefat etti.
+Dialogue: 0,0:13:23.88,0:13:28.80,Default,Pham,0,0,0,,Enan'ın yazısı bu kadar güzel çünkü\Nona önceki Madam öğretmiş.
+Dialogue: 0,0:13:37.52,0:13:40.86,Default,Pham,0,0,0,,Hey, öğle yemeği vakti. Hadi yemek yiyelim.
+Dialogue: 0,0:13:45.55,0:13:50.10,Default,Pham,0,0,0,,'Madam adına alışverişe gitmem gerekiyor.'
+Dialogue: 0,0:13:50.10,0:13:51.84,Default,Pham,0,0,0,,Anladım.
+Dialogue: 0,0:13:55.02,0:13:57.04,Main - Top,Maids,0,0,0,,Hayır, öyle değil.
+Dialogue: 0,0:13:57.04,0:14:00.05,Main - Top,Maids,0,0,0,,Bence sana çok yakışır!
+Dialogue: 0,0:13:58.22,0:14:01.27,Default,Pham,0,0,0,,Hey, Enan alışverişe\Nnereye gitti?
+Dialogue: 0,0:14:01.27,0:14:04.28,Default,Maid A,0,0,0,,Ne? Bugün kimsenin alışverişe gitmesi gerekmiyor.
+Dialogue: 0,0:14:04.67,0:14:08.60,Default,Maid A,0,0,0,,Öğle vakti ara sıra ortadan kayboluyor.
+Dialogue: 0,0:14:08.60,0:14:10.28,Default,Maid B,0,0,0,,Doğru.
+Dialogue: 0,0:14:10.28,0:14:13.03,Main - Top,Maid C,0,0,0,,Acaba ne yapıyor...?
+Dialogue: 0,0:14:10.82,0:14:13.03,Main - Italics,Pham,0,0,0,,Bir dahaki sefere onu takip ederim.
+Dialogue: 0,0:14:13.03,0:14:15.29,Default,Bodyguard A,0,0,0,,Hey, içkimiz bitmiş.
+Dialogue: 0,0:14:16.52,0:14:19.04,Default,Bodyguard A,0,0,0,,Vay, ne kadar tatlısın sen öyle!
+Dialogue: 0,0:14:19.39,0:14:21.40,Default,Maid A,0,0,0,,Durun. Onu rahat bırakın.
+Dialogue: 0,0:14:21.40,0:14:23.04,Default,Maid A,0,0,0,,O daha yeni.
+Dialogue: 0,0:14:21.40,0:14:23.04,Main - Top,Bodyguards,0,0,0,,Bu da güzelmiş.
+Dialogue: 0,0:14:23.04,0:14:24.80,Main - Top,Bodyguards,0,0,0,,Her şeyi yerli yerinde!
+Dialogue: 0,0:14:24.80,0:14:26.27,Main - Top,Bodyguards,0,0,0,,Onu alalım!
+Dialogue: 0,0:14:23.41,0:14:27.05,Default,Maid A,0,0,0,,Onca uyarmama rağmen gidip içtin mi gerçekten?
+Dialogue: 0,0:14:27.05,0:14:30.30,Default,Maid B,0,0,0,,İyi misin Lynn-chan? Eminim çok korkmuşsundur.
+Dialogue: 0,0:14:30.61,0:14:33.24,Default,Pham,0,0,0,,O kaba adamlar kimdi?
+Dialogue: 0,0:14:33.24,0:14:36.20,Default,Maid B,0,0,0,,Madam'ın tuttuğu korumalar.
+Dialogue: 0,0:14:36.20,0:14:38.18,Default,Maid B,0,0,0,,Konakta yaşıyor ve çalışıyorlar.
+Dialogue: 0,0:14:38.70,0:14:41.12,Default,Maid B,0,0,0,,Nasıl insanlar olduklarını anlamak gerçekten zor.
+Dialogue: 0,0:14:41.12,0:14:44.39,Default,Maid B,0,0,0,,Bütün gün yaptıkları tek şey içki içip kumar oynamak.
+Dialogue: 0,0:14:44.39,0:14:47.38,Default,Maid C,0,0,0,,Madam onları neden işe almış ki?
+Dialogue: 0,0:14:53.31,0:14:57.33,Default,Madam,0,0,0,,Canarre Kalesi'nden hâlâ bir haber var mı?
+Dialogue: 0,0:14:57.33,0:15:00.83,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Gerçek
+Dialogue: 0,0:14:58.62,0:15:00.83,Main - Top,Madam,0,0,0,,Umarım yakında olur.
+Dialogue: 0,0:15:01.33,0:15:05.59,Default,Madam,0,0,0,,Demek hâlâ ezdiğimiz o\Nboğazı kullanamıyorsun.
+Dialogue: 0,0:15:09.18,0:15:13.01,Main - Italics,Enan,0,0,0,,Madam'ım ani bir hastalık \Nyüzünden vefat ettikten sonra.
+Dialogue: 0,0:15:13.01,0:15:15.34,Main - Italics,Enan,0,0,0,,Yeni bir Madam geldi.
+Dialogue: 0,0:15:16.35,0:15:19.23,Main - Italics,Enan,0,0,0,,Eski Madam'ın arkadaşı olduğunu söyledi.
+Dialogue: 0,0:15:19.23,0:15:21.52,Main - Italics,Enan,0,0,0,,Üzgün olduğumu fark etti\Nve beni neşelendirmeye çalıştı.
+Dialogue: 0,0:15:21.52,0:15:23.14,Main - Italics,Enan,0,0,0,,Ne kadar iyi kalpli bir kadın gibi görünüyordu...
+Dialogue: 0,0:15:23.73,0:15:25.23,Main - Italics,Enan,0,0,0,,Ta ki o geceye kadar.
+Dialogue: 0,0:15:26.24,0:15:28.99,Flashback,Enan,0,0,0,,Mezarını taşımak mı? Şimdi mi?
+Dialogue: 0,0:15:29.28,0:15:34.42,Flashback,Enan,0,0,0,,Efendi, mezarını manzarası daha güzel bir yere\Ntaşımak istediğini söylemişti ama.
+Dialogue: 0,0:15:34.42,0:15:37.61,Flashback,Enan,0,0,0,,Dönmesini beklememiz gerekmez mi?
+Dialogue: 0,0:15:37.61,0:15:40.85,Flashback,Madam,0,0,0,,Efendiyi bu işle rahatsız\Netmek istemiyorum.
+Dialogue: 0,0:15:40.85,0:15:43.63,Flashback,Madam,0,0,0,,Tehlikeli olduğu için yardım etmene gerek yok.
+Dialogue: 0,0:15:47.10,0:15:51.34,Flashback,Enan,0,0,0,,Bu fırtınada Madam'ı ve adamlarını\Ntek başlarına bırakamam.
+Dialogue: 0,0:15:51.34,0:15:53.22,Flashback,Enan,0,0,0,,Yardım edeyim de—
+Dialogue: 0,0:15:54.34,0:15:57.72,Flashback,Bodyguard A,0,0,0,,O zehir fikri berbatmış.
+Dialogue: 0,0:15:58.07,0:16:03.72,Flashback,Madam,0,0,0,,Onu öldürmenin en iyi yolu\Ndeo otlarından demlenmiş çaydı.
+Dialogue: 0,0:16:03.72,0:16:07.23,Flashback,Madam,0,0,0,,Zehirlendiğinden kimsenin şüphesi bile olmadı!
+Dialogue: 0,0:16:07.23,0:16:09.59,Flashback,Madam,0,0,0,,Şimdi bunu hemen temizleyin.
+Dialogue: 0,0:16:09.59,0:16:13.24,Flashback,Madam,0,0,0,,Zehrin kemiklerin rengini nasıl değiştirdiğini\Nkimsenin görmesine izin veremeyiz.
+Dialogue: 0,0:16:13.68,0:16:14.74,Flashback - Italics,Enan,0,0,0,,Hayır!
+Dialogue: 0,0:16:15.42,0:16:16.74,Flashback - Italics,Enan,0,0,0,,Madam.
+Dialogue: 0,0:16:20.75,0:16:22.41,Flashback - Italics,Enan,0,0,0,,Öldürüldü mü?!
+Dialogue: 0,0:16:22.41,0:16:23.92,Flashback,Madam,0,0,0,,Bu da ne? Enan?
+Dialogue: 0,0:16:23.92,0:16:26.45,Flashback,Enan,0,0,0,,Neden? Onu neden öldürdün?!
+Dialogue: 0,0:16:26.45,0:16:28.29,Flashback,Enan,0,0,0,,Siz arkadaş değil miydiniz?!
+Dialogue: 0,0:16:28.73,0:16:31.56,Flashback,Madam,0,0,0,,Elbette, yolumun üzerindeydi.
+Dialogue: 0,0:16:31.56,0:16:33.80,Flashback,Madam,0,0,0,,Bir tüccarla evlenmek\Ngarantili bir güvence demek.
+Dialogue: 0,0:16:34.15,0:16:35.92,Flashback,Enan,0,0,0,,Tek sebep bu mu?
+Dialogue: 0,0:16:36.86,0:16:38.56,Flashback,Enan,0,0,0,,Madam'a bunu nasıl yaparsın.
+Dialogue: 0,0:16:39.03,0:16:40.72,Flashback,Enan,0,0,0,,Bunun yanına kalmasına izin vermeyeceğim!
+Dialogue: 0,0:16:40.72,0:16:43.76,Flashback,Bodyguard B,0,0,0,,Onunla ne yapalım? Öldürelim mi?
+Dialogue: 0,0:16:43.76,0:16:47.35,Flashback,Bodyguard A,0,0,0,,Aptal. Arka arkaya iki ölüm\Nfazlasıyla şüpheli görünür.
+Dialogue: 0,0:16:47.35,0:16:52.07,Flashback,Bodyguard C,0,0,0,,Üstelik efendi onu seviyor, geçerli bir sebep olmadan işten çıkarmaya kalkışamayız.
+Dialogue: 0,0:16:52.62,0:16:54.45,Flashback,Madam,0,0,0,,O zaman şöyle yapalım.
+Dialogue: 0,0:16:54.82,0:16:57.20,Flashback,Madam,0,0,0,,Onu öyle bir işkenceye maruz bırakın ki.
+Dialogue: 0,0:16:57.61,0:16:59.47,Flashback,Madam,0,0,0,,Konuşmak istemeyecek hâle gelsin.
+Dialogue: 0,0:17:03.86,0:17:08.08,Main - Italics,Enan,0,0,0,,Boğazımı ezdiler, bu yüzden konuşamaz oldum.
+Dialogue: 0,0:17:08.74,0:17:11.59,Main - Italics,Enan,0,0,0,,Kanıtları da ortadan kaldırdılar.
+Dialogue: 0,0:17:11.92,0:17:14.72,Main - Italics,Enan,0,0,0,,Madam'ımın ruhu böyleyken\Nasla huzur bulamayacak.
+Dialogue: 0,0:17:16.82,0:17:21.26,Main - Italics,Enan,0,0,0,,Bu kötülüğü gün yüzüne çıkaracağım!
+Dialogue: 0,0:17:23.98,0:17:26.76,Default,Bodyguard C,0,0,0,,Peki, şimdi ne yapacağız?
+Dialogue: 0,0:17:26.76,0:17:30.71,Default,Madam,0,0,0,,Onu, mallarımızı Canarre Kalesi'ne\Nsatmak için kullanacağız.
+Dialogue: 0,0:17:30.71,0:17:33.20,Default,Madam,0,0,0,,Canarre yöneticisinin iyi para ödediği söyleniyor.
+Dialogue: 0,0:17:33.20,0:17:35.58,Default,Madam,0,0,0,,Daha da zengin olabiliriz!
+Dialogue: 0,0:17:35.58,0:17:37.11,Default,Bodyguard B,0,0,0,,İşte bizim Madam'ımız!
+Dialogue: 0,0:17:38.87,0:17:42.38,Default,Madam,0,0,0,,"Artık emirlerinize uymayacağım.
+Dialogue: 0,0:17:42.38,0:17:45.28,Default,Madam,0,0,0,,Suçlarınızı Ars-sama'ya bildireceğim.
+Dialogue: 0,0:17:45.28,0:17:47.62,Default,Madam,0,0,0,,Bunu yapmadan önce teslim olmalısınız."
+Dialogue: 0,0:17:48.83,0:17:52.46,Default,Madam,0,0,0,,Bana karşı gelirsen ne olacağını unuttun mu?
+Dialogue: 0,0:17:57.09,0:17:58.64,Default,Pham,0,0,0,,Bu kadarı yeter.
+Dialogue: 0,0:17:58.64,0:18:01.85,Default,Pham,0,0,0,,Demek tüccarın önceki karısını\Nsen öldürdün, öyle mi?
+Dialogue: 0,0:18:01.85,0:18:03.86,Default,Madam,0,0,0,,Sen bizim hizmetçimizsin.
+Dialogue: 0,0:18:03.86,0:18:05.10,Default,Madam,0,0,0,,Hayır, sen kimsin?!
+Dialogue: 0,0:18:05.10,0:18:07.15,Default,Pham,0,0,0,,Çok zor şeyler yaşamış olmalısın, Enan.
+Dialogue: 0,0:18:07.15,0:18:09.97,Default,Pham,0,0,0,,Artık her şey yoluna girecek.\NGerisini bana bırak.
+Dialogue: 0,0:18:10.86,0:18:13.86,Default,Madam,0,0,0,,Belki senin de boğazını ezerim!
+Dialogue: 0,0:18:14.32,0:18:16.35,Default,Pham,0,0,0,,Harekete geçmeden önce iyice düşünmelisin.
+Dialogue: 0,0:18:16.35,0:18:17.69,Default,Madam,0,0,0,,Adamlar!
+Dialogue: 0,0:18:17.69,0:18:18.40,Default,Bodyguard A/B,0,0,0,,Emredersiniz, Madam!
+Dialogue: 0,0:18:28.64,0:18:30.17,Default,Pham,0,0,0,,Kim olduğumu sormuştun.
+Dialogue: 0,0:18:30.17,0:18:31.95,Default,Pham,0,0,0,,Benim adım Pham.
+Dialogue: 0,0:18:31.95,0:18:35.00,Default,Pham,0,0,0,,Canarre'nin yöneticisi Ars Louvent'ın\Nhizmetinde çalışıyorum.
+Dialogue: 0,0:18:35.00,0:18:37.92,Default,Pham,0,0,0,,Ve Gölge Birliği'nin lideriyim.
+Dialogue: 0,0:18:37.92,0:18:39.93,Default,Bodyguard C,0,0,0,,S-Siz Canarre'den misiniz?!
+Dialogue: 0,0:18:39.93,0:18:42.80,Default,Madam,0,0,0,,Ee, ne olmuş? Elinde kanıt yok—
+Dialogue: 0,0:18:43.62,0:18:46.72,Default,Pham,0,0,0,,Mezarı kazmak için kullandığınız \Naletlerin yakılmış kalıntıları.
+Dialogue: 0,0:18:46.72,0:18:48.86,Default,Pham,0,0,0,,Size zehri satan tüccarın ifadesi.
+Dialogue: 0,0:18:48.86,0:18:53.82,Default,Pham,0,0,0,,ve önceki Madam'ın kemiklerinden çıkarılan zehrin analizi.
+Dialogue: 0,0:18:54.08,0:18:55.57,Default,Pham,0,0,0,,Değil mi Enan?
+Dialogue: 0,0:18:57.07,0:19:00.49,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Enan Rueges
+Dialogue: 0,0:18:57.07,0:18:59.52,Main - Top,Madam,0,0,0,,Bütün bunlar bir tuzak!
+Dialogue: 0,0:18:59.52,0:19:02.41,Main - Top,Madam,0,0,0,,Onun bütün kemiklerini nehre attık!
+Dialogue: 0,0:19:06.06,0:19:08.42,Main - Italics,Enan,0,0,0,,Bu, rahmetli Madam'ın kemiği.
+Dialogue: 0,0:19:18.46,0:19:19.98,Flashback - Italics,Enan,0,0,0,,Madam...
+Dialogue: 0,0:19:21.46,0:19:24.97,Default,Madam,0,0,0,,Hayır! Kusursuz olduğunu sanmıştım!
+Dialogue: 0,0:19:27.22,0:19:30.30,Main - Italics,Enan,0,0,0,,Sesimi elimden almış olman umurumda değil.
+Dialogue: 0,0:19:30.84,0:19:31.62,Main - Italics,Enan,0,0,0,,Ama.
+Dialogue: 0,0:19:32.56,0:19:36.84,Main - Italics,Enan,0,0,0,,Sevgili Madam'ımı öldürdüğün için\Nseni asla affetmeyeceğim!
+Dialogue: 0,0:19:40.24,0:19:41.74,Default,Ars,0,0,0,,İnanamıyorum!
+Dialogue: 0,0:19:41.74,0:19:44.08,Default,Pham,0,0,0,,Tüccarın ikinci karısı tutuklandı.
+Dialogue: 0,0:19:44.08,0:19:49.37,Default,Pham,0,0,0,,O ve adamları cinayet ve darp suçlarından\Nuzun süre hapis yatacak.
+Dialogue: 0,0:19:49.69,0:19:53.50,Default,Rietz,0,0,0,,Demek Enan-san'ın tuhaf\Ndavranmasının sebebi buymuş.
+Dialogue: 0,0:19:54.02,0:19:58.80,Default,Ars,0,0,0,,Lordunuz olarak bunu fark edemediğim için\Ntüm sorumluluğu üstleniyorum.
+Dialogue: 0,0:19:58.80,0:20:02.84,Default,Ars,0,0,0,,En ufak bir şeye ihtiyacın olursa lütfen bana söyle.
+Dialogue: 0,0:20:02.84,0:20:07.51,Default,Ars,0,0,0,,Senin gibi iyi Canarre halkını\Nkorumak için buradayım.
+Dialogue: 0,0:20:09.02,0:20:11.10,Default,Ars,0,0,0,,Ama bu gerçekten çok yazık!
+Dialogue: 0,0:20:11.10,0:20:14.81,Default,Ars,0,0,0,,Aslında benim için çalışmaya\Ngelmemiştin.
+Dialogue: 0,0:20:14.81,0:20:17.27,Default,Ars,0,0,0,,Eve dönerken dikkatli ol.
+Dialogue: 0,0:20:17.27,0:20:19.03,Default,Ars,0,0,0,,Sana her şeyin en iyisini dilerim.
+Dialogue: 0,0:20:21.05,0:20:22.78,Default,Pham,0,0,0,,Bunun senin için sorun olmayacağına emin misin, Enan?
+Dialogue: 0,0:20:23.13,0:20:25.96,Default,Pham,0,0,0,,Yeniden hizmetçi olarak çalışmaya mı döneceksin?
+Dialogue: 0,0:20:25.96,0:20:27.75,Default,Pham,0,0,0,,Burası güzel bir yer.
+Dialogue: 0,0:20:27.75,0:20:30.95,Default,Pham,0,0,0,,Yeteneklerini burada en iyi şekilde değerlendirebilirsin.
+Dialogue: 0,0:20:30.95,0:20:33.92,Default,Pham,0,0,0,,Eski Madam'ın da\Nbunu istemez miydi?
+Dialogue: 0,0:20:38.80,0:20:43.27,Main - Italics,Enan,0,0,0,,Birlikte çalışırsak\Ndaha iyi arkadaş olabilir miyiz?
+Dialogue: 0,0:20:45.15,0:20:46.96,Default,Pham,0,0,0,,Aynen öyle.
+Dialogue: 0,0:20:47.81,0:20:50.64,Default,Pham,0,0,0,,Ars! Enan burada çalışmak istiyor!
+Dialogue: 0,0:20:50.64,0:20:52.31,Default,Ars,0,0,0,,Ne? Emin misin?
+Dialogue: 0,0:20:54.88,0:20:56.68,Main - Italics,Enan,0,0,0,,Birlikte çalışmayı dört gözle bekliyorum.
+Dialogue: 0,0:20:57.31,0:21:00.32,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Lamberg'deki Louvent Malikânesi
+Dialogue: 0,0:20:57.70,0:21:00.32,Main - Top,Mireille,0,0,0,,Şu barakada.
+Dialogue: 0,0:21:00.59,0:21:02.43,Default,Mireille,0,0,0,,Pekâlâ, bol şans.
+Dialogue: 0,0:21:04.28,0:21:08.28,Default,Shin,0,0,0,,Bekle, henüz aşağı inme!
+Dialogue: 0,0:21:08.75,0:21:11.01,Default,Shin,0,0,0,,Yine mi?!
+Dialogue: 0,0:21:16.90,0:21:18.96,Default,Shin,0,0,0,,Oldukça muhteşem bir hava gemisi, değil mi?
+Dialogue: 0,0:21:18.96,0:21:22.59,Default,Shin,0,0,0,,Uçmaya başladığında \NAqua magia'nın yarısını kullanacak—
+Dialogue: 0,0:21:22.59,0:21:25.14,Default,Shin,0,0,0,,Ha? "Ahşabın kavisinde bir sorun var" mı?
+Dialogue: 0,0:21:25.14,0:21:26.35,Default,Shin,0,0,0,,Nasıl yani?
+Dialogue: 0,0:21:28.21,0:21:32.53,Main - Italics,Enan,0,0,0,,Kanat uçları daha sivri olmalı,\Nyoksa hava direnci oluşur.
+Dialogue: 0,0:21:32.53,0:21:35.08,Default,Shin,0,0,0,,Evet ama doğru kavisi vermek\Niçin zor olan kısmı!
+Dialogue: 0,0:21:35.08,0:21:37.74,Default,Shin,0,0,0,,Ahşap hafif ama şekillendirmesi zor...
+Dialogue: 0,0:21:38.22,0:21:39.86,Main - Italics,Enan,0,0,0,,Sanırım bunun üstesinden gelebilirim.
+Dialogue: 0,0:21:39.86,0:21:40.85,Default,Shin,0,0,0,,Ciddi misin?!
+Dialogue: 0,0:21:40.85,0:21:44.32,Default,Shin,0,0,0,,Harikasın! Benimle çalışmak ister misin?!
+Dialogue: 0,0:21:44.32,0:21:46.11,Main - Italics,Enan,0,0,0,,Bunun için çağrıldım zaten.
+Dialogue: 0,0:21:46.11,0:21:49.99,Default,Shin,0,0,0,,Daha fazla yardıma ihtiyacım vardı!\NBana çok yardımcı olacaksın!
+Dialogue: 0,0:21:51.49,0:21:55.00,Default,Shin,0,0,0,,Enan, değil mi? Seninle çalışmayı\Ndört gözle bekliyorum!
+Dialogue: 0,0:23:25.73,0:23:28.80,Default,Ars,0,0,0,,Yeni bir arkadaş edinmek güzel, değil mi Pham-san?
+Dialogue: 0,0:23:28.80,0:23:29.53,Default,Pham,0,0,0,,Evet.
+Dialogue: 0,0:23:29.53,0:23:32.12,Default,Ars,0,0,0,,Bu arada, daha önce hiç arkadaşın olmuş muydu?
+Dialogue: 0,0:23:32.12,0:23:35.58,Default,Pham,0,0,0,,Ars, bu iş için normal ücretin\Non katını istiyorum.
+Dialogue: 0,0:23:35.58,0:23:37.52,Default,Ars,0,0,0,,L-Lütfen beni affet!
+Dialogue: 0,0:23:37.52,0:23:40.02,Default,Ars,0,0,0,,Gelecek Bölüm: "İki Olağanüstü Yetenek."
+Dialogue: 0,0:23:37.66,0:23:41.10,Default,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Gelecek Sefer   İki Olağanüstü Yetenek
