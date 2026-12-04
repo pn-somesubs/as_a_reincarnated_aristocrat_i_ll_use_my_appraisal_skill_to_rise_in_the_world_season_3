@@ -1,0 +1,35 @@
+[Script Info]
+Title: pn-SomeSubs - As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,cr_sign_1,,0,0,0,,{\fs17\an7\fe162\b1\fad(400,400)\blur5\shad0\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Myoupie\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
+Dialogue: 0,0:00:00.00,0:00:02.85,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Pulreide Kalesi, Seitz Eyaleti
+Dialogue: 0,0:02:26.00,0:02:28.87,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&} Samkh Kalesi, Samk Bölgesi.
+Dialogue: 0,0:02:32.29,0:02:35.55,cr_sign_1,sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Episode 34   {\fs16}Two Exceptional Talents
+Dialogue: 0,0:02:35.55,0:02:38.26,cr_sign_1,sign,0,0,0,,{\fad(480,400)\fs14\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(325,270)}Vardosen Karakolunun Eski Komutanı, Samkh'ın Güncel Lideri\N{\fs18}Lupa Luzton
+Dialogue: 0,0:06:17.35,0:06:19.35,cr_sign_1,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs20\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1EBBA&\move(320,305,320,290)\t(\fs18)}Varge Summard   23   Erkek
+Dialogue: 0,0:06:22.38,0:06:24.88,cr_sign_1,sign,0,0,0,,{\fad(330,1)\shad0\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Dipllomasi 71/90
+Dialogue: 0,0:08:20.95,0:08:23.62,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Bölgesel Başkent Artancez
+Dialogue: 0,0:11:38.84,0:11:44.89,cr_sign_1,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs30\b1\3c&HEDFA5D&\4c&HCFDB77&\c&HFAFFCD&\move(320,305,320,270)\t(\fs20)}Kief Venzi   13   Erkek
+Dialogue: 0,0:11:44.89,0:11:47.89,cr_sign_1,sign,0,0,0,,{\shad0\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Liderlik 32/89
+Dialogue: 0,0:11:47.89,0:11:50.89,cr_sign_1,sign,0,0,0,,{\shad0\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Yiğitlik 46/85
+Dialogue: 0,0:11:50.89,0:11:53.90,cr_sign_1,sign,0,0,0,,{\shad0\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Marifet 55/98
+Dialogue: 0,0:11:53.90,0:11:56.90,cr_sign_1,sign,0,0,0,,{\shad0\fnTimes New Roman\b1\an8\c&H989169&\3c&HECF288&}Diplomasi 56/95
+Dialogue: 0,0:12:53.46,0:13:05.47,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H139CC9&\3c&HFFFFFF&\4c&H3BE8F7&}191. Yılın 12. Ayının 21. Günü Arcantez'de doğdu. Çocukluğundan beri ailesinin hanında çalıştı, dört abisi ve iki ablası var. Azimli bir genç. Çizim yapmayı ve nazik kadınları sever.
+Dialogue: 0,0:13:51.64,0:13:54.43,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Arcantez Kalesi
+Dialogue: 0,0:13:54.98,0:13:58.98,cr_sign_1,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Özgürlük Seremonisi
+Dialogue: 0,0:16:40.35,0:16:43.85,cr_sign_1,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Varge Summard
+Dialogue: 0,0:23:37.66,0:23:40.02,cr_sign_1,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Sonra   {\fs16}"Suikastçı"
