@@ -12,12 +12,9 @@ LayoutResY: 360
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,10,10,16,1
-Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,16,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,cr_sign_1,,0,0,0,,{\fs17\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever\pos(6,-5.67)}\N{\pos(20,1)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Myoupie\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
-Dialogue: 0,0:00:00.00,0:00:02.85,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Pulreide Kalesi, Seitz Eyaleti
 Dialogue: 0,0:00:10.32,0:00:11.92,Default,Borotz,0,0,0,,Aradığım kişi sen misin?
 Dialogue: 0,0:00:11.92,0:00:13.36,Default,Assassin,0,0,0,,Evet.
 Dialogue: 0,0:00:13.36,0:00:16.06,Default,Assassin,0,0,0,,İş mi konuşsak?
@@ -33,11 +30,8 @@ Dialogue: 0,0:00:41.50,0:00:43.84,Default,Borotz,0,0,0,,Özel bir gücü falan o
 Dialogue: 0,0:00:44.27,0:00:48.27,Default,Borotz,0,0,0,,Senin gibi yetenekli biri için \Nbile kolay olmayacak.
 Dialogue: 0,0:00:49.39,0:00:50.62,Default,Assassin,0,0,0,,Anlıyorum.
 Dialogue: 0,0:00:51.46,0:00:56.03,Default,Assassin,0,0,0,,Kuvvetle muhtemel, hedefimizin\Nözel gözleri var.
-Dialogue: 0,0:02:26.00,0:02:28.87,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&} Samkh Kalesi, Samk Bölgesi.
 Dialogue: 0,0:02:32.29,0:02:33.37,Default,Lupa,0,0,0,,{\an8}Lord Ars!
-Dialogue: 0,0:02:32.29,0:02:35.55,cr_sign_1,sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Episode 34   {\fs16}Two Exceptional Talents
 Dialogue: 0,0:02:34.84,0:02:36.26,Default,Lupa,0,0,0,,{\an8}Görüşmeyeli çok oldu.
-Dialogue: 0,0:02:35.55,0:02:38.26,cr_sign_1,sign,0,0,0,,{\fad(480,400)\fs14\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(325,270)}Vardosen Karakolunun Eski Komutanı, Samkh'ın Güncel Lideri\N{\fs18}Lupa Luzton
 Dialogue: 0,0:02:36.61,0:02:38.26,Default,Ars,0,0,0,,{\an8}Lord Lupa!
 Dialogue: 0,0:02:38.56,0:02:41.55,Default,Ars,0,0,0,,En son Samkh'ın Lideri olmadan önce görüşmüştük, değil mi?
 Dialogue: 0,0:02:41.55,0:02:45.64,Default,Lupa,0,0,0,,Evet. Kalemde eviniz\Ngibi rahat olabilirsiniz.
@@ -110,11 +104,9 @@ Dialogue: 0,0:06:03.78,0:06:06.59,Default,Varge,0,0,0,,Ee? Beni işe almak ister
 Dialogue: 0,0:06:08.31,0:06:10.08,Default,Lupa,0,0,0,,Bu çok absürt.
 Dialogue: 0,0:06:10.08,0:06:11.85,Default,Lupa,0,0,0,,Gidelim, Lord Ars.
 Dialogue: 0,0:06:11.85,0:06:13.31,Default,Ars,0,0,0,,E-evet...
-Dialogue: 0,0:06:15.24,0:06:16.86,Default,Ars,0,0,0,,{\i1}Onu bir değerlendirebilirim...
-Dialogue: 0,0:06:17.35,0:06:19.35,cr_sign_1,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs20\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1EBBA&\move(320,305,320,290)\t(\fs18)}Varge Summard   23   Erkek
-Dialogue: 0,0:06:22.38,0:06:24.88,cr_sign_1,sign,0,0,0,,{\fad(330,1)\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Dipllomasi 71/90
-Dialogue: 0,0:06:19.35,0:06:22.66,Default,Ars,0,0,0,,{\i1}Yetenekleri normalin sadece bir tık üstü...
-Dialogue: 0,0:06:22.66,0:06:24.86,Default,Ars,0,0,0,,{\i1}Yo, diplomasisi akıl almaz seviyede!
+Dialogue: 0,0:06:15.24,0:06:16.86,Default,Ars,0,0,0,,Onu bir değerlendirebilirim...
+Dialogue: 0,0:06:19.35,0:06:22.66,Default,Ars,0,0,0,,Yetenekleri normalin sadece bir tık üstü...
+Dialogue: 0,0:06:22.66,0:06:24.86,Default,Ars,0,0,0,,Yo, diplomasisi akıl almaz seviyede!
 Dialogue: 0,0:06:25.23,0:06:26.65,Default,Ars,0,0,0,,A-Afedersin, Varge!
 Dialogue: 0,0:06:26.65,0:06:29.52,Default,Ars,0,0,0,,Neden devlet işi istediğini\N sorabilir miyim?
 Dialogue: 0,0:06:29.52,0:06:31.49,Default,Varge,0,0,0,,Sorduğunuza çok sevindim!
@@ -123,7 +115,7 @@ Dialogue: 0,0:06:35.08,0:06:39.37,Default,Varge,0,0,0,,fakat ailemiz çok ağır
 Dialogue: 0,0:06:40.00,0:06:42.96,Default,Varge,0,0,0,,Her ay, başka bir hizmetli işten çıktı,
 Dialogue: 0,0:06:42.96,0:06:45.42,Default,Varge,0,0,0,,üstüne atları sakatladık, \Nbalolara eşşek gibi yürümem gerekti.
 Dialogue: 0,0:06:45.75,0:06:47.58,Default,Ars,0,0,0,,Gerçekten kötüymüş...
-Dialogue: 0,0:06:47.58,0:06:49.72,Default,Ars,0,0,0,,{\i1}Onca şeye rağmen balolara \Nkatılıyor muymuş?
+Dialogue: 0,0:06:47.58,0:06:49.72,Default,Ars,0,0,0,,Onca şeye rağmen balolara \Nkatılıyor muymuş?
 Dialogue: 0,0:06:49.72,0:06:54.73,Default,Varge,0,0,0,,İmparatorluğu gezip memuriyet\Naramamın sebebi bu.
 Dialogue: 0,0:06:54.73,0:06:58.09,Default,Varge,0,0,0,,Sheutz ve Seitz'in benim için \Nişi yoktu.
 Dialogue: 0,0:06:58.63,0:07:01.28,Default,Rietz,0,0,0,,Seitz'le olan bağlantısı şüpheli.
@@ -156,7 +148,6 @@ Dialogue: 0,0:08:04.67,0:08:08.00,Default,Varge,0,0,0,,Benimle konuşmak kolay d
 Dialogue: 0,0:08:08.00,0:08:12.48,Default,Varge,0,0,0,,Tüm imparatorluğu arkadaşlar edinip bağlantılar kurarak geziyorum!
 Dialogue: 0,0:08:12.48,0:08:16.14,Default,Varge,0,0,0,,İnsanlar hakkında kimsenin \Nbilmediği bilgilere sahibim!
 Dialogue: 0,0:08:16.14,0:08:17.99,Default,Varge,0,0,0,,Ee? Hikayelerimi duymak ister misiniz?
-Dialogue: 0,0:08:20.95,0:08:23.62,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Bölgesel Başkent Artancez
 Dialogue: 0,0:08:26.00,0:08:27.90,Default,Varge,0,0,0,,Ahanda Başkent!
 Dialogue: 0,0:08:27.90,0:08:31.03,Default,Varge,0,0,0,,Sokaklarda dolaşan Missi'li \Nruhunu hissedebiliyorsunuz!
 Dialogue: 0,0:08:31.03,0:08:32.53,Default,Varge,0,0,0,,Değil mi? Lort Ars.
@@ -173,8 +164,8 @@ Dialogue: 0,0:09:00.56,0:09:02.61,Default,Rietz,0,0,0,,Sonunda sessizlik.
 Dialogue: 0,0:09:02.61,0:09:04.52,Default,Licia,0,0,0,,Hâlâ başım ağrıyor!
 Dialogue: 0,0:09:04.80,0:09:08.27,Default,Rietz,0,0,0,,Ama hikayeler bayağı ilgi çekiciydi.
 Dialogue: 0,0:09:08.56,0:09:13.44,Default,Licia,0,0,0,,Evet. Başkan Tomath'ın çıplak \Nkaçışı çok eğlenceliydi!
-Dialogue: 0,0:09:14.60,0:09:18.36,Default,Ars,0,0,0,,{\i1}Zor bir kişilik ama gerçekten yetenekli.
-Dialogue: 0,0:09:18.36,0:09:21.94,Default,Ars,0,0,0,,{\i1}Doğru yararlanırsak, \Nyetenekleri değerli bir yatırım olur.
+Dialogue: 0,0:09:14.60,0:09:18.36,Default,Ars,0,0,0,,Zor bir kişilik ama gerçekten yetenekli.
+Dialogue: 0,0:09:18.36,0:09:21.94,Default,Ars,0,0,0,,Doğru yararlanırsak, \Nyetenekleri değerli bir yatırım olur.
 Dialogue: 0,0:09:25.61,0:09:28.17,Default,Ars,0,0,0,,Geçen geldiğimiz sefere \Ngöre daha çok mağaza var!
 Dialogue: 0,0:09:28.59,0:09:32.17,Default,Licia,0,0,0,,Herkes bugünkü Özgürlük Seremoni'si için çok heyecanlı görünüyor!
 Dialogue: 0,0:09:32.57,0:09:34.98,Default,Rietz,0,0,0,,Seremoni önceden sadece soylular içindi
@@ -213,15 +204,10 @@ Dialogue: 0,0:11:29.25,0:11:31.81,Default,Ars,0,0,0,,Yeteneklerin inanılmaz!
 Dialogue: 0,0:11:31.81,0:11:33.88,Default,Kief,0,0,0,,Çizimlerim mi?
 Dialogue: 0,0:11:36.20,0:11:37.86,Default,Ars,0,0,0,,Hayır, Kief.
 Dialogue: 0,0:11:37.86,0:11:38.84,Default,Ars,0,0,0,,Sen...
-Dialogue: 0,0:11:38.84,0:11:44.89,cr_sign_1,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs30\b1\3c&HEDFA5D&\4c&HCFDB77&\c&HFAFFCD&\move(320,305,320,270)\t(\fs20)}Kief Venzi   13   Erkek
 Dialogue: 0,0:11:39.30,0:11:43.86,Default,Ars,0,0,0,,{\an8}Büyük bir Stratejist veya General olabilecek özelliklere sahipsin!
-Dialogue: 0,0:11:44.89,0:11:47.46,Default,Ars,0,0,0,,{\i1}Hâlâ öğrenecek çok şeyi var
-Dialogue: 0,0:11:47.46,0:11:50.38,Default,Ars,0,0,0,,{\i1}ama yeteneklerinin sınırı aşırı yüksek!
-Dialogue: 0,0:11:44.89,0:11:47.89,cr_sign_1,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Liderlik 32/89
-Dialogue: 0,0:11:47.89,0:11:50.89,cr_sign_1,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Yiğitlik 46/85
-Dialogue: 0,0:11:50.89,0:11:53.90,cr_sign_1,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Marifet 55/98
-Dialogue: 0,0:11:53.90,0:11:56.90,cr_sign_1,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H989169&\3c&HECF288&}Diplomasi 56/95
-Dialogue: 0,0:11:56.90,0:12:01.40,Default,Ars,0,0,0,,{\i1}Doğru yaklaşım ile, Rietz kadar iyi olabilir!
+Dialogue: 0,0:11:44.89,0:11:47.46,Default,Ars,0,0,0,,Hâlâ öğrenecek çok şeyi var
+Dialogue: 0,0:11:47.46,0:11:50.38,Default,Ars,0,0,0,,ama yeteneklerinin sınırı aşırı yüksek!
+Dialogue: 0,0:11:56.90,0:12:01.40,Default,Ars,0,0,0,,Doğru yaklaşım ile, Rietz kadar iyi olabilir!
 Dialogue: 0,0:12:01.73,0:12:04.24,Default,Citizen B,0,0,0,,Bu harika değil mi, Kief?
 Dialogue: 0,0:12:04.24,0:12:07.19,Default,Citizen A,0,0,0,,Böyle fırsatlar her gün gelmiyor!
 Dialogue: 0,0:12:07.87,0:12:08.91,Default,Kief,0,0,0,,Şey...
@@ -238,11 +224,10 @@ Dialogue: 0,0:12:36.08,0:12:40.31,Default,Kief,0,0,0,,Öğrenecek çok şeyim ol
 Dialogue: 0,0:12:40.31,0:12:44.09,Default,Kief,0,0,0,,Bu yüzden pratik yapıp daha da \Ngelişmek istiyorum.
 Dialogue: 0,0:12:44.57,0:12:49.00,Default,Kief,0,0,0,,Bana sorsanız da, başka\N yeteneklerim olsa da,
 Dialogue: 0,0:12:49.00,0:12:51.58,Default,Kief,0,0,0,,sevdiğim şeye odaklanmak istiyorum.
-Dialogue: 0,0:12:53.46,0:13:05.47,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H139CC9&\3c&HFFFFFF&\4c&H3BE8F7&}191. Yılın 12. Ayının 21. Günü Arcantez'de doğdu. Çocukluğundan beri ailesinin hanında çalıştı, dört abisi ve iki ablası var. Azimli bir genç. Çizim yapmayı ve nazik kadınları sever.
-Dialogue: 0,0:12:53.96,0:12:57.19,Default,Ars,0,0,0,,{\i1}Handa ailesine yardım ederse,
-Dialogue: 0,0:12:57.19,0:12:59.95,Default,Ars,0,0,0,,{\i1}Missiandan hiç ayrılmayacak mı demek bu?
-Dialogue: 0,0:12:59.95,0:13:04.62,Default,Ars,0,0,0,,{\i1}Bu da onun bir Seitz ajanı olma ihtimalini neredeyse sıfıra indiriyor...
-Dialogue: 0,0:13:05.91,0:13:10.55,Default,Ars,0,0,0,,{\i1}Böyle birine olan bağlantımı\N kaybetmek israf olur.
+Dialogue: 0,0:12:53.96,0:12:57.19,Default,Ars,0,0,0,,Handa ailesine yardım ederse,
+Dialogue: 0,0:12:57.19,0:12:59.95,Default,Ars,0,0,0,,Missiandan hiç ayrılmayacak mı demek bu?
+Dialogue: 0,0:12:59.95,0:13:04.62,Default,Ars,0,0,0,,Bu da onun bir Seitz ajanı olma ihtimalini neredeyse sıfıra indiriyor...
+Dialogue: 0,0:13:05.91,0:13:10.55,Default,Ars,0,0,0,,Böyle birine olan bağlantımı\N kaybetmek israf olur.
 Dialogue: 0,0:13:11.32,0:13:15.75,Default,Licia,0,0,0,,Lort Ars, birkaç gün \Ndaha Arcantezde olacağız.
 Dialogue: 0,0:13:15.75,0:13:18.73,Default,Licia,0,0,0,,Neden o süre zarfında tamamlaması üzere bir portre çalışması talep etmiyoruz?
 Dialogue: 0,0:13:19.20,0:13:22.03,Default,Licia,0,0,0,,Babanız için bir tane isteyebilirsiniz.
@@ -257,8 +242,6 @@ Dialogue: 0,0:13:41.85,0:13:44.97,Default,Kief,0,0,0,,Ana özelliklerini alayım
 Dialogue: 0,0:13:44.97,0:13:47.85,Default,Ars,0,0,0,,Tabii. İlk olarak, bir bıyığı vardı...
 Dialogue: 0,0:13:47.85,0:13:48.49,Default,Kief,0,0,0,,Tamamdır, sonra?
 Dialogue: 0,0:13:48.49,0:13:50.46,Default,Ars,0,0,0,,Derli toplu bir adamdı...
-Dialogue: 0,0:13:51.64,0:13:54.43,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Arcantez Kalesi
-Dialogue: 0,0:13:54.98,0:13:58.98,cr_sign_1,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Özgürlük Seremonisi
 Dialogue: 0,0:14:20.40,0:14:21.45,Default,Noble A,0,0,0,,O...
 Dialogue: 0,0:14:21.45,0:14:23.63,Default,Noble B,0,0,0,,İmparatorlukta giyilmesi yasak olan...
 Dialogue: 0,0:14:24.24,0:14:28.48,Default,Noble B,0,0,0,,Missian Krallığının \NHükümdarlarını süsleyen o şey...
@@ -279,20 +262,19 @@ Dialogue: 0,0:15:30.37,0:15:33.20,Default,Nobles,0,0,0,,ÇOK YAŞA KRAL COURAN!
 Dialogue: 0,0:15:33.20,0:15:35.95,Default,Nobles,0,0,0,,ÇOK YAŞA MISSIAN KRALLIĞI!
 Dialogue: 0,0:15:36.70,0:15:39.51,Default,Nobles,0,0,0,,ÇOK YAŞA KRAL COURAN!
 Dialogue: 0,0:15:39.51,0:15:43.01,Default,Nobles,0,0,0,,ÇOK YAŞA MISSIAN KRALLIĞI!
-Dialogue: 0,0:15:45.46,0:15:46.70,Default,Ars,0,0,0,,{\i1}Barış...
-Dialogue: 0,0:15:47.20,0:15:51.47,Default,Ars,0,0,0,,{\i1}Savaşta bir dünyaya \Ndoğduğuma ilk defa şükrediyorum.
-Dialogue: 0,0:15:52.78,0:15:55.33,Default,Ars,0,0,0,,{\i1}Kendi dünyamda hiç düşünmezdim.
-Dialogue: 0,0:15:57.31,0:15:59.59,Default,Ars,0,0,0,,{\i1}Çok yabancı bir düşünce gibi gelirdi.
-Dialogue: 0,0:15:59.59,0:16:02.39,Default,Ars,0,0,0,,{\i1}Benimle alakası olmayan bir şey gibi.
-Dialogue: 0,0:16:03.03,0:16:04.73,Default,Ars,0,0,0,,{\i1}Tarih yazılacak...
-Dialogue: 0,0:16:05.24,0:16:09.51,Default,Ars,0,0,0,,{\i1}Buna rağmen hâlâ barış için savaşıyoruz, daha çok trajedi yaşanacak.
-Dialogue: 0,0:16:10.64,0:16:15.89,Default,Ars,0,0,0,,{\i1}Bu şekilde gerçekten\N barışa ulaşabilecek miyiz?
-Dialogue: 0,0:16:17.19,0:16:18.38,Default,Ars,0,0,0,,{\i1}Baba...
-Dialogue: 0,0:16:19.16,0:16:22.29,Default,Ars,0,0,0,,{\i1}Burada olsan ne düşünürdün?
-Dialogue: 0,0:16:24.00,0:16:27.60,Default,Narrator,0,0,0,,{\i1}Couran'ın Özgürlük Seremonisi
-Dialogue: 0,0:16:27.60,0:16:32.58,Default,Narrator,0,0,0,,{\i1}Asırlardır birleşik olan imparatorluk için
-Dialogue: 0,0:16:32.58,0:16:35.02,Default,Narrator,0,0,0,,{\i1}ilk dönüm noktası olurdu.
-Dialogue: 0,0:16:40.35,0:16:43.85,cr_sign_1,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Varge Summard
+Dialogue: 0,0:15:45.46,0:15:46.70,Default,Ars,0,0,0,,Barış...
+Dialogue: 0,0:15:47.20,0:15:51.47,Default,Ars,0,0,0,,Savaşta bir dünyaya \Ndoğduğuma ilk defa şükrediyorum.
+Dialogue: 0,0:15:52.78,0:15:55.33,Default,Ars,0,0,0,,Kendi dünyamda hiç düşünmezdim.
+Dialogue: 0,0:15:57.31,0:15:59.59,Default,Ars,0,0,0,,Çok yabancı bir düşünce gibi gelirdi.
+Dialogue: 0,0:15:59.59,0:16:02.39,Default,Ars,0,0,0,,Benimle alakası olmayan bir şey gibi.
+Dialogue: 0,0:16:03.03,0:16:04.73,Default,Ars,0,0,0,,Tarih yazılacak...
+Dialogue: 0,0:16:05.24,0:16:09.51,Default,Ars,0,0,0,,Buna rağmen hâlâ barış için savaşıyoruz, daha çok trajedi yaşanacak.
+Dialogue: 0,0:16:10.64,0:16:15.89,Default,Ars,0,0,0,,Bu şekilde gerçekten\N barışa ulaşabilecek miyiz?
+Dialogue: 0,0:16:17.19,0:16:18.38,Default,Ars,0,0,0,,Baba...
+Dialogue: 0,0:16:19.16,0:16:22.29,Default,Ars,0,0,0,,Burada olsan ne düşünürdün?
+Dialogue: 0,0:16:24.00,0:16:27.60,Default,Narrator,0,0,0,,Couran'ın Özgürlük Seremonisi
+Dialogue: 0,0:16:27.60,0:16:32.58,Default,Narrator,0,0,0,,Asırlardır birleşik olan imparatorluk için
+Dialogue: 0,0:16:32.58,0:16:35.02,Default,Narrator,0,0,0,,ilk dönüm noktası olurdu.
 Dialogue: 0,0:16:41.40,0:16:43.40,Default,Ars,0,0,0,,{\an8}Sonunda hana varabildik.
 Dialogue: 0,0:16:43.40,0:16:45.19,Default,Ars,0,0,0,,{\an8}Erkenden yatalım.
 Dialogue: 0,0:16:45.19,0:16:46.64,Default,Rietz,0,0,0,,Evet, hadi.
@@ -392,7 +374,7 @@ Dialogue: 0,0:21:28.32,0:21:30.72,Default,Licia,0,0,0,,Bir şey olmaz Rietz.
 Dialogue: 0,0:21:31.37,0:21:34.40,Default,Licia,0,0,0,,Lort Ars onu seçti sonuçta.
 Dialogue: 0,0:21:34.40,0:21:35.73,Default,Licia,0,0,0,,Güvenelim.
 Dialogue: 0,0:21:36.77,0:21:37.98,Default,Rietz,0,0,0,,Katılıyorum.
-Dialogue: 0,0:21:40.83,0:21:46.49,Default,Rietz/Licia,0,0,0,,{\i1}Lort Ars'ın kılına zarar \Nverecek olursa, o zaman...
+Dialogue: 0,0:21:40.83,0:21:46.49,Default,Rietz/Licia,0,0,0,,Lort Ars'ın kılına zarar \Nverecek olursa, o zaman...
 Dialogue: 0,0:21:46.87,0:21:48.49,Default,Ars,0,0,0,,Şimdi, resmi olarak...
 Dialogue: 0,0:21:48.49,0:21:51.68,Default,Ars,0,0,0,,Varge, seninle çalışmak için can atıyorum!
 Dialogue: 0,0:21:51.68,0:21:53.38,Default,Varge,0,0,0,,Ben de!
@@ -403,4 +385,3 @@ Dialogue: 0,0:23:32.05,0:23:34.30,Default,Charlotte,0,0,0,,Onu öldürüp ana ka
 Dialogue: 0,0:23:34.30,0:23:36.39,Default,Rosell,0,0,0,,Bekle, gerçek suikastçı Charlotte muymuş?!
 Dialogue: 0,0:23:36.39,0:23:37.81,Default,Charlotte,0,0,0,,Sonra: "Suikastçı"
 Dialogue: 0,0:23:37.81,0:23:40.02,Default,Charlotte,0,0,0,,ARS NEREDE LAN?!
-Dialogue: 0,0:23:37.66,0:23:40.02,cr_sign_1,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Sonra   {\fs16}"Suikastçı"
