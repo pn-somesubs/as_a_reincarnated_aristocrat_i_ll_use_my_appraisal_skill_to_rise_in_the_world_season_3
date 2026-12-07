@@ -1,0 +1,33 @@
+[Script Info]
+Title: pn-SomeSubs - As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: cr_sign_2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:33.49,0:01:36.51,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Arcantez Hanı
+Dialogue: 0,0:01:37.80,0:01:41.05,cr_sign_2,Sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}35. Bölüm {\fs16}Suikastçı
+Dialogue: 0,0:05:12.00,0:05:15.44,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Sevgi dolu bir mekan
+Dialogue: 0,0:15:21.75,0:15:24.50,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,270)\3c&H161B1A&}Missing
+Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}199. Yılın 21 Aralığında, Missian, Arcantezde doğdu.
+Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Kief Venzi   13   Erkek
+Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Natasha Valhan   29   Kadın
+Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}183. Yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
+Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Licia Louvent   14   Kadın
+Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&}Canarre'ın Torbequista bölgesinde, Summerforth İmparatorluğunda doğdu...
+Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Rietz Muses   29   Erkek
+Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,222)}Cornlent, Seitzde Redroot'da doğdu. Ailesi ölü. Tek küçük kız kardeş. Çalışkan. Yenebilen her şeyi yer.
+Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,310)}Natasha Valhan   29   Kadın
+Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,155)}183. yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
+Dialogue: 0,0:23:37.58,0:23:39.99,cr_sign_1,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Sonraki Bölüm   {\fs16}Yeniden Buluşma
