@@ -12,17 +12,13 @@ LayoutResY: 360
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
-Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
-Style: cr_sign_2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:01:30.00,0:01:40.00,Default,Ars,0,0,0,,{\fs12\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:01:30.00,0:01:40.00,Default,Ars,0,0,0,,{\fs12\an7\fe162\fad(400,400)\bord2\blur5\shad0\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
 Dialogue: 0,0:01:31.36,0:01:33.49,Default,Ars,0,0,0,,Bu leziz!
 Dialogue: 0,0:01:33.49,0:01:36.73,Default,Licia,0,0,0,,{\an8}Gerçekten de yemek harika değil mi?
-Dialogue: 0,0:01:33.49,0:01:36.51,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Arcantez Hanı
 Dialogue: 0,0:01:36.73,0:01:39.37,Default,Licia,0,0,0,,{\an8}Bu hanın Missian'daki en iyilerden biri sayılmasına şaşmamalı.
-Dialogue: 0,0:01:37.80,0:01:41.05,cr_sign_2,Sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}35. Bölüm {\fs16}Suikastçı
 Dialogue: 0,0:01:40.14,0:01:42.83,Default,Ars,0,0,0,,{\i1\an8}Savaş zamanı böyle şeylere vaktim yoktu
 Dialogue: 0,0:01:42.83,0:01:46.59,Default,Ars,0,0,0,,{\i1}Ama artık tüm yemeklerin tadına bakabiliyorum.
 Dialogue: 0,0:01:46.59,0:01:47.95,Default,Ars,0,0,0,,{\i1}Bu harika.
@@ -94,7 +90,6 @@ Dialogue: 0,0:05:04.19,0:05:05.29,Default,Canarre Guard,0,0,0,,Afedersiniz.
 Dialogue: 0,0:05:06.17,0:05:09.70,Default,Canarre Guard,0,0,0,,Lord Ars, Kief diye bir\Nçocuk sizi görmeye geldi.
 Dialogue: 0,0:05:10.01,0:05:12.00,Default,Ars,0,0,0,,Ne? Kief?
 Dialogue: 0,0:05:12.00,0:05:14.59,Default,Kief,0,0,0,,{\an8}U-Um, iyi akşamlar.
-Dialogue: 0,0:05:12.00,0:05:15.44,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Sevgi dolu bir mekan
 Dialogue: 0,0:05:14.59,0:05:16.91,Default,Kief,0,0,0,,{\an8}Bu saatte geldiğim için çok özür dilerim.
 Dialogue: 0,0:05:16.91,0:05:18.51,Default,Ars,0,0,0,,Sorun yok!
 Dialogue: 0,0:05:18.51,0:05:21.26,Default,Pham,0,0,0,,Bugün çok ziyaretci var he?
@@ -258,7 +253,6 @@ Dialogue: 0,0:15:06.05,0:15:09.13,Default,Ars,0,0,0,,Varge! Yaptıkların için 
 Dialogue: 0,0:15:09.13,0:15:10.72,Default,Ars,0,0,0,,Hayatımı kurtardın!
 Dialogue: 0,0:15:12.10,0:15:14.83,Default,Varge,0,0,0,,Oyuncaklarımızın işe yaraması güzel.
 Dialogue: 0,0:15:15.78,0:15:18.60,Default,Varge,0,0,0,,Ee, kullanışlıydım, değil mi?
-Dialogue: 0,0:15:21.75,0:15:24.50,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,270)\3c&H161B1A&}Missing
 Dialogue: 0,0:15:25.03,0:15:27.98,Default,Couran,0,0,0,,Anlıyorum, bunların hepsi yarın mı oldu?
 Dialogue: 0,0:15:28.38,0:15:32.33,Default,Ars,0,0,0,,Onların kim olduklarını anlayabileceğimiz\Nbir ipucu yoktu.
 Dialogue: 0,0:15:32.33,0:15:36.49,Default,Ars,0,0,0,,Pham, Seitz'in büyük ihtimalle adamları olabileceğini söyledi.
@@ -330,10 +324,6 @@ Dialogue: 0,0:19:19.26,0:19:21.93,Default,Kief,0,0,0,,Hayır, hiç gerek yok.
 Dialogue: 0,0:19:22.26,0:19:25.88,Default,Ars,0,0,0,,{\i1}Acaba Kief'e ne iş versem.
 Dialogue: 0,0:19:25.88,0:19:29.37,Default,Ars,0,0,0,,{\i1}Eminim ki Cannare'e çok faydalı olacak.
 Dialogue: 0,0:19:29.37,0:19:30.79,Default,Ars,0,0,0,,{\i1}Görmek için sabırsızlanıyorum!
-Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}199. Yılın 21 Aralığında, Missian, Arcantezde doğdu.
-Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Kief Venzi   13   Erkek
-Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Natasha Valhan   29   Kadın
-Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}183. Yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
 Dialogue: 0,0:19:37.04,0:19:38.51,Default,Ars,0,0,0,,{\i1\an8}"Natasha"?
 Dialogue: 0,0:19:38.51,0:19:40.49,Default,Ars,0,0,0,,{\i1\an8}Değerlendirme yeteneğim bozuluyor mu?
 Dialogue: 0,0:19:40.49,0:19:42.12,Default,Ars,0,0,0,,{\i1\an8}Noluyor burada?
@@ -341,16 +331,10 @@ Dialogue: 0,0:19:42.12,0:19:45.45,Default,Ars,0,0,0,,{\i1\an8}Sadece adı değil
 Dialogue: 0,0:19:47.46,0:19:51.46,Default,Kief,0,0,0,,Oh? Etki geçti mi?
 Dialogue: 0,0:19:58.57,0:20:01.51,Default,Kief,0,0,0,,Çok etkileyici, Louvent'in Azrail'i
 Dialogue: 0,0:20:01.83,0:20:03.97,Default,Rietz,0,0,0,,Sen kimsin lan?
-Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Licia Louvent   14   Kadın
-Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&}Canarre'ın Torbequista bölgesinde, Summerforth İmparatorluğunda doğdu...
-Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Rietz Muses   29   Erkek
-Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,222)}Cornlent, Seitzde Redroot'da doğdu. Ailesi ölü. Tek küçük kız kardeş. Çalışkan. Yenebilen her şeyi yer.
 Dialogue: 0,0:20:10.58,0:20:12.98,Default,Ars,0,0,0,,{\i1\an8}Değerlendirme yeteneğim düzgün çalışıyor.
 Dialogue: 0,0:20:12.98,0:20:16.39,Default,Ars,0,0,0,,{\i1\an8}Az önce niye değişti ki?
 Dialogue: 0,0:20:16.99,0:20:19.95,Default,Ars,0,0,0,,Sen Kief değil misin?
 Dialogue: 0,0:20:19.95,0:20:21.99,Default,Ars,0,0,0,,Gerçek Kief'e ne oldu?
-Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,310)}Natasha Valhan   29   Kadın
-Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,155)}183. yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
 Dialogue: 0,0:20:21.99,0:20:26.01,Default,Kief,0,0,0,,{\an8}Gözlerine çok güvenmek seni tehlikeye sokacak...
 Dialogue: 0,0:20:26.01,0:20:27.96,Default,Kief,0,0,0,,{\an8}Ars Louvent.
 Dialogue: 0,0:20:27.96,0:20:31.12,Default,Kief,0,0,0,,{\an8}Gördüğün üzere, numaralar seni aldattı.
@@ -378,4 +362,3 @@ Dialogue: 0,0:23:28.85,0:23:31.87,Default,Ars,0,0,0,,Barışcıl bir dünya yara
 Dialogue: 0,0:23:31.87,0:23:34.96,Default,Ars,0,0,0,,Ama değerlendirme yeteneğimi de öğrendiler...
 Dialogue: 0,0:23:34.96,0:23:37.18,Default,Ars,0,0,0,,Böyle bir güçle nasıl savaşacağım?
 Dialogue: 0,0:23:37.59,0:23:39.45,Default,Ars,0,0,0,,Sonraki Bölüm: Yeniden Buluşma
-Dialogue: 0,0:23:37.58,0:23:39.99,cr_sign_1,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Sonraki Bölüm   {\fs16}Yeniden Buluşma
