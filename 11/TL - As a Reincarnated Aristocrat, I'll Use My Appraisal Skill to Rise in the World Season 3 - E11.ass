@@ -1,0 +1,381 @@
+[Script Info]
+Title: pn-SomeSubs - As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
+Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: cr_sign_2,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:30.00,0:01:40.00,Default,Ars,0,0,0,,{\fs12\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} ibrahimhilmiykr\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:01:31.36,0:01:33.49,Default,Ars,0,0,0,,Bu leziz!
+Dialogue: 0,0:01:33.49,0:01:36.73,Default,Licia,0,0,0,,{\an8}Gerçekten de yemek harika değil mi?
+Dialogue: 0,0:01:33.49,0:01:36.51,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Arcantez Hanı
+Dialogue: 0,0:01:36.73,0:01:39.37,Default,Licia,0,0,0,,{\an8}Bu hanın Missian'daki en iyilerden biri sayılmasına şaşmamalı.
+Dialogue: 0,0:01:37.80,0:01:41.05,cr_sign_2,Sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}35. Bölüm {\fs16}Suikastçı
+Dialogue: 0,0:01:40.14,0:01:42.83,Default,Ars,0,0,0,,{\i1\an8}Savaş zamanı böyle şeylere vaktim yoktu
+Dialogue: 0,0:01:42.83,0:01:46.59,Default,Ars,0,0,0,,{\i1}Ama artık tüm yemeklerin tadına bakabiliyorum.
+Dialogue: 0,0:01:46.59,0:01:47.95,Default,Ars,0,0,0,,{\i1}Bu harika.
+Dialogue: 0,0:01:48.84,0:01:49.75,Default,Ars,0,0,0,,Rietz?
+Dialogue: 0,0:01:50.27,0:01:52.10,Default,Ars,0,0,0,,Sinirini bozan bir şey mi var?
+Dialogue: 0,0:01:52.10,0:01:54.63,Default,Rietz,0,0,0,,Ortam pek müsait değil...
+Dialogue: 0,0:01:55.03,0:01:57.88,Default,Ars,0,0,0,,Sorun yok. Söyle sen.
+Dialogue: 0,0:01:58.59,0:02:05.10,Default,Rietz,0,0,0,,Öncelikle, Varge'ı istiyorsanız, onun buraya yerleşimine itiraz etmeyeceğim.
+Dialogue: 0,0:02:06.90,0:02:10.35,Default,Ars,0,0,0,,{\i1}Soğru, Rietz Varge'ı pek sevmiyor...
+Dialogue: 0,0:02:10.80,0:02:14.61,Default,Pham,0,0,0,,Oh, o mankafayı çalışanın mı yaptın?
+Dialogue: 0,0:02:14.88,0:02:18.48,Default,Ars,0,0,0,,Evet! Kötü biri değil gibi hissediyorum.
+Dialogue: 0,0:02:18.48,0:02:20.33,Default,Pham,0,0,0,,Sorun yok o zaman.
+Dialogue: 0,0:02:20.33,0:02:26.20,Default,Rietz,0,0,0,,Ama Vigo, Seitz'in bir suikastçı \Nyollabileceğini söylemişti.
+Dialogue: 0,0:02:26.20,0:02:30.84,Default,Rietz,0,0,0,,Size yakınlaşmak için kendilerini gizleyeceklerini sanmıştım, ama...
+Dialogue: 0,0:02:30.84,0:02:35.84,Default,Ars,0,0,0,,Doğru. Şüpheli birilerini fark etmedim.
+Dialogue: 0,0:02:35.84,0:02:40.84,Default,Pham,0,0,0,,Zaten Bağımsızlık Seremonisinde kimse alarmları devreye sokmadı, değil mi?
+Dialogue: 0,0:02:41.06,0:02:46.15,Default,Ars,0,0,0,,Evet. Tüm hizmetlileri ve \Ndavetlileri kontrol ettim
+Dialogue: 0,0:02:46.15,0:02:48.60,Default,Ars,0,0,0,,ama sıra dışı hiçbir şey görmedim.
+Dialogue: 0,0:02:48.81,0:02:51.98,Default,Pham,0,0,0,,Gözlerin gerçekten suikastçı radarı gibi.
+Dialogue: 0,0:02:52.80,0:02:53.61,Default,Pham,0,0,0,,Oradaki kim?!
+Dialogue: 0,0:02:53.61,0:02:58.11,Default,Varge,0,0,0,,Hey millet! Benim! En yeni \Nçalışanınız Varge Summard!
+Dialogue: 0,0:02:59.82,0:03:01.98,Default,Varge,0,0,0,,Oh, yemek mi yiyoruz?
+Dialogue: 0,0:03:01.98,0:03:03.62,Default,Varge,0,0,0,,Böldüğüm için özür dilerim!
+Dialogue: 0,0:03:03.94,0:03:04.95,Default,Ars,0,0,0,,Varge?
+Dialogue: 0,0:03:05.40,0:03:06.89,Default,Varge,0,0,0,,Sizlere de iyi akşamlar, Lord Ars!
+Dialogue: 0,0:03:06.89,0:03:08.45,Default,Varge,0,0,0,,Güzel bir gece, değil mi?
+Dialogue: 0,0:03:08.45,0:03:10.03,Default,Ars,0,0,0,,Öyle cidden!
+Dialogue: 0,0:03:10.03,0:03:11.63,Default,Ars,0,0,0,,Sana yardımcı olabilir miyim?
+Dialogue: 0,0:03:11.63,0:03:14.47,Default,Varge,0,0,0,,Şimdi, sizin çalışanınız olduğuma göre,
+Dialogue: 0,0:03:14.47,0:03:17.12,Default,Varge,0,0,0,,daha iyi tanışmamız lazım diye düşündüm!
+Dialogue: 0,0:03:17.12,0:03:19.35,Default,Varge,0,0,0,,Ama yemeğinizi bölmek hiç istemem,
+Dialogue: 0,0:03:19.35,0:03:22.64,Default,Varge,0,0,0,,o yüzden şurada \Nsessizce bekleyeceğim!
+Dialogue: 0,0:03:23.03,0:03:23.64,Default,Pham,0,0,0,,{\i1}Mümkün değil.
+Dialogue: 0,0:03:23.95,0:03:24.89,Default,Licia,0,0,0,,{\i1}Hiç normal değil.
+Dialogue: 0,0:03:25.25,0:03:26.14,Default,Rietz,0,0,0,,{\i1}Zerre imkanı yok.
+Dialogue: 0,0:03:27.08,0:03:30.40,Default,Ars,0,0,0,,Hayır, sorun yok. Bizde tam kalkıyorduk...
+Dialogue: 0,0:03:30.40,0:03:32.40,Default,Varge,0,0,0,,Mükemmel zamanlamam \Nvar desenize!
+Dialogue: 0,0:03:32.40,0:03:36.03,Default,Varge,0,0,0,,Güzel bir çay ile sizi ağırlamak isterim!
+Dialogue: 0,0:03:37.17,0:03:37.87,Default,Licia,0,0,0,,Aman!
+Dialogue: 0,0:03:37.87,0:03:42.16,Default,Varge,0,0,0,,Hepsi farklı, tercihinize göre seçebilirsiniz!
+Dialogue: 0,0:03:42.43,0:03:45.55,Default,Ars,0,0,0,,Bu kadar farklı çay mı taşıyorsun?
+Dialogue: 0,0:03:45.55,0:03:46.78,Default,Varge,0,0,0,,Bu doğru!
+Dialogue: 0,0:03:47.09,0:03:51.17,Default,Varge,0,0,0,,Yolculuklarımda her türlü diyarı\N gezdim, doğudan batıya!
+Dialogue: 0,0:03:51.17,0:03:53.57,Default,Ars,0,0,0,,Harikasın, Varge!
+Dialogue: 0,0:03:53.57,0:03:55.48,Default,Ars,0,0,0,,Ama bunun sırası mı şimdi?
+Dialogue: 0,0:03:55.48,0:03:57.44,Default,Varge,0,0,0,,Birşey fark ettim...
+Dialogue: 0,0:03:57.93,0:04:03.23,Default,Varge,0,0,0,,Beni işe almanıza rağmen, kendimi kanıtlamazsam beni kovabilirsiniz!
+Dialogue: 0,0:04:03.23,0:04:06.99,Default,Varge,0,0,0,,Bende değerimi size\N kanıtlamaya karar verdim!
+Dialogue: 0,0:04:06.99,0:04:08.77,Default,Rietz,0,0,0,,Çayla mı?
+Dialogue: 0,0:04:09.13,0:04:11.02,Default,Rietz,0,0,0,,Zehirlemek için en iyi fırsat.
+Dialogue: 0,0:04:11.02,0:04:14.69,Default,Rietz,0,0,0,,Lord Ars'ı tehlikeye\Nsokmana izin veremem.
+Dialogue: 0,0:04:14.69,0:04:17.48,Default,Varge,0,0,0,,Eh? Çay sevmez misin?
+Dialogue: 0,0:04:17.48,0:04:19.79,Default,Varge,0,0,0,,Tabii ki çaydan fazlasına sahibim!
+Dialogue: 0,0:04:19.79,0:04:21.74,Default,Varge,0,0,0,,Farklı bir sürü ürünüm var!
+Dialogue: 0,0:04:21.97,0:04:24.52,Default,Varge,0,0,0,,Doğudan oyuncaklar,
+Dialogue: 0,0:04:24.52,0:04:26.45,Default,Varge,0,0,0,,ve güneyden baharatlar!
+Dialogue: 0,0:04:26.87,0:04:28.58,Default,Licia,0,0,0,,Bahatlar mı dedin?
+Dialogue: 0,0:04:28.89,0:04:33.11,Default,Varge,0,0,0,,Evet, bunun adı acı ve\Nkeskin bir aroması var.
+Dialogue: 0,0:04:33.11,0:04:36.04,Default,Varge,0,0,0,,Tıp alanında da kullanılıyor.
+Dialogue: 0,0:04:36.55,0:04:39.80,Default,Licia,0,0,0,,Daha önce bunu hiç görmemiştim!
+Dialogue: 0,0:04:39.80,0:04:41.42,Default,Ars,0,0,0,,Acı?
+Dialogue: 0,0:04:41.87,0:04:45.73,Default,Rietz,0,0,0,,Leydi Licia, tehlikeli olabilir,\Nbu adama güvenmeyin!
+Dialogue: 0,0:04:45.73,0:04:49.96,Default,Licia,0,0,0,,Yani, Lord Ars ona güveniyor,\Nsorun olacağını sanmıyorum
+Dialogue: 0,0:04:49.96,0:04:54.59,Default,Licia,0,0,0,,ve onun geçmişinde bir\Nyanlış görmedin, değil mi?
+Dialogue: 0,0:04:54.59,0:04:56.10,Default,Ars,0,0,0,,E-Evet, doğru.
+Dialogue: 0,0:04:56.57,0:04:58.65,Default,Varge,0,0,0,,Çok {\i1}iyi{\i0} değil miyim ya?
+Dialogue: 0,0:04:58.65,0:05:01.23,Default,Varge,0,0,0,,Beni kovmayı hiç düşünmezsiniz, değil mi?
+Dialogue: 0,0:05:04.19,0:05:05.29,Default,Canarre Guard,0,0,0,,Afedersiniz.
+Dialogue: 0,0:05:06.17,0:05:09.70,Default,Canarre Guard,0,0,0,,Lord Ars, Kief diye bir\Nçocuk sizi görmeye geldi.
+Dialogue: 0,0:05:10.01,0:05:12.00,Default,Ars,0,0,0,,Ne? Kief?
+Dialogue: 0,0:05:12.00,0:05:14.59,Default,Kief,0,0,0,,{\an8}U-Um, iyi akşamlar.
+Dialogue: 0,0:05:12.00,0:05:15.44,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Sevgi dolu bir mekan
+Dialogue: 0,0:05:14.59,0:05:16.91,Default,Kief,0,0,0,,{\an8}Bu saatte geldiğim için çok özür dilerim.
+Dialogue: 0,0:05:16.91,0:05:18.51,Default,Ars,0,0,0,,Sorun yok!
+Dialogue: 0,0:05:18.51,0:05:21.26,Default,Pham,0,0,0,,Bugün çok ziyaretci var he?
+Dialogue: 0,0:05:21.77,0:05:24.04,Default,Ars,0,0,0,,Onunla tanışmadın değil mi, Pham?
+Dialogue: 0,0:05:24.04,0:05:26.42,Default,Ars,0,0,0,,Bu sanatçı Kief.
+Dialogue: 0,0:05:26.42,0:05:30.39,Default,Ars,0,0,0,,Geçenlerde tanışmıştık, ondan bir resim çizmesini istemiştim.
+Dialogue: 0,0:05:30.72,0:05:32.77,Default,Pham,0,0,0,,Ee? Nasıl bir resim?
+Dialogue: 0,0:05:32.77,0:05:34.79,Default,Ars,0,0,0,,Babamın portresi.
+Dialogue: 0,0:05:34.79,0:05:37.87,Default,Kief,0,0,0,,Üzgünüm, bu saatte
+Dialogue: 0,0:05:37.87,0:05:40.26,Default,Kief,0,0,0,,getirmek pek iyi olmad...
+Dialogue: 0,0:05:40.26,0:05:45.49,Default,Kief,0,0,0,,Ama bir şeyi yaptığımı düşününce, kendimi durduramıyorum.
+Dialogue: 0,0:05:45.49,0:05:48.64,Default,Pham,0,0,0,,Çok mütevazi, birinin aksine.
+Dialogue: 0,0:05:48.64,0:05:51.23,Default,Varge,0,0,0,,Evet, alçakgönüllülük önemli!
+Dialogue: 0,0:05:51.23,0:05:53.38,Default,Varge,0,0,0,,Tüccarlar için de mühim!
+Dialogue: 0,0:05:54.69,0:05:58.64,Default,Kief,0,0,0,,Birkaç şey düşündüm, bazılarını denedim...
+Dialogue: 0,0:05:58.64,0:06:01.75,Default,Kief,0,0,0,,Yani bunu beğenmezseniz,\Ntekrar çizebilirim.
+Dialogue: 0,0:06:13.27,0:06:14.71,Default,Rietz,0,0,0,,Lord Raven...
+Dialogue: 0,0:06:16.19,0:06:17.66,Default,Kief,0,0,0,,Onun görkemini resmedemedim mi?
+Dialogue: 0,0:06:17.66,0:06:19.85,Default,Kief,0,0,0,,Tekrar yapabilirim...
+Dialogue: 0,0:06:19.85,0:06:20.60,Default,Ars,0,0,0,,Gerek yok...
+Dialogue: 0,0:06:20.87,0:06:22.60,Default,Ars,0,0,0,,Baba...
+Dialogue: 0,0:06:22.60,0:06:23.75,Default,Ars,0,0,0,,Üzgünüm.
+Dialogue: 0,0:06:23.75,0:06:25.95,Default,Ars,0,0,0,,Harika çizmişsin...
+Dialogue: 0,0:06:25.95,0:06:29.05,Default,Ars,0,0,0,,Babamın yüzünü asırlardır görmüyorum.
+Dialogue: 0,0:06:29.05,0:06:31.45,Default,Ars,0,0,0,,Çok teşekkürler, Kief.
+Dialogue: 0,0:06:31.45,0:06:33.84,Default,Ars,0,0,0,,Düşündüğümden çok daha iyi.
+Dialogue: 0,0:06:33.84,0:06:35.49,Default,Ars,0,0,0,,Onurla asacağım.
+Dialogue: 0,0:06:37.38,0:06:40.46,Default,Licia,0,0,0,,İyi ki istemişiz.
+Dialogue: 0,0:06:40.46,0:06:41.63,Default,Ars,0,0,0,,Evet.
+Dialogue: 0,0:06:42.02,0:06:44.06,Default,Rietz,0,0,0,,Gerçekden de benziyor.
+Dialogue: 0,0:06:44.06,0:06:47.13,Default,Rietz,0,0,0,,Çok yeteneklisin, Kief.
+Dialogue: 0,0:06:47.94,0:06:53.76,Default,Kief,0,0,0,,Ben... Resmimi beğendiğiniz için minnettarım.
+Dialogue: 0,0:06:56.27,0:06:58.64,Default,Braham,0,0,0,,Dostum, açlıkdan ölücem!
+Dialogue: 0,0:06:59.06,0:07:01.27,Default,Rietz,0,0,0,,İkinizde geç kaldınız.
+Dialogue: 0,0:07:01.62,0:07:05.97,Default,Zaht,0,0,0,,Kaptan biraz egzersiz \Nyapmak istedi, dolandık durduk.
+Dialogue: 0,0:07:05.97,0:07:07.22,Default,Zaht,0,0,0,,Dürüst olmak gerekirse...
+Dialogue: 0,0:07:07.22,0:07:09.40,Default,Kief,0,0,0,,Çok fazla zamanınızı almak istemedim!
+Dialogue: 0,0:07:09.40,0:07:11.04,Default,Kief,0,0,0,,Şimdi gidiyorum!
+Dialogue: 0,0:07:11.04,0:07:12.36,Default,Ars,0,0,0,,Kief!
+Dialogue: 0,0:07:12.36,0:07:15.41,Default,Ars,0,0,0,,Teşekkürlerimiz sunmak için\Nyemeğe kalmak ister misin?
+Dialogue: 0,0:07:15.41,0:07:17.04,Default,Kief,0,0,0,,Hayır, yapamam...
+Dialogue: 0,0:07:17.37,0:07:20.47,Default,Rietz,0,0,0,,Harika fikir! Daha fazla yemek söyleyelim.
+Dialogue: 0,0:07:20.47,0:07:23.31,Default,Kief,0,0,0,,Hayır, hiç gerek yok—
+Dialogue: 0,0:07:25.31,0:07:27.35,Default,Ars,0,0,0,,Cidden, sorun yok.
+Dialogue: 0,0:07:27.35,0:07:30.46,Default,Ars,0,0,0,,Rietz, benim pişirmemde bir sakınca var mı?
+Dialogue: 0,0:07:30.46,0:07:31.84,Default,Rietz,0,0,0,,Siz mi Lord Ars?
+Dialogue: 0,0:07:31.84,0:07:35.93,Default,Ars,0,0,0,,Varge, şu bahsettiğin\Nbaharatı kullanabilir miyim?
+Dialogue: 0,0:07:38.63,0:07:41.10,Default,Braham,0,0,0,,Bu ney lan? Çorba mı?
+Dialogue: 0,0:07:41.10,0:07:43.16,Default,Zaht,0,0,0,,Daha önce buna benzer \Nbir şey görmemiştim.
+Dialogue: 0,0:07:43.16,0:07:44.34,Default,Zaht,0,0,0,,Ve...
+Dialogue: 0,0:07:45.27,0:07:47.02,Default,Zaht,0,0,0,,Kendine özgü bir kokusu var.
+Dialogue: 0,0:07:47.02,0:07:48.96,Default,Ars,0,0,0,,Adı köri.
+Dialogue: 0,0:07:48.96,0:07:51.53,Default,Ars,0,0,0,,Pilavla beraber yeniyor.
+Dialogue: 0,0:07:52.51,0:07:54.25,Default,Braham,0,0,0,,İyi mi olması lazım bunun?
+Dialogue: 0,0:07:56.75,0:07:59.08,Default,Braham,0,0,0,,BU ÇOK İYİ!
+Dialogue: 0,0:07:59.60,0:08:02.05,Default,Zaht,0,0,0,,Restorant bile açabilirsiniz, Lord Ars.
+Dialogue: 0,0:08:02.05,0:08:03.21,Default,Zaht,0,0,0,,Bu manyak bi'şey!
+Dialogue: 0,0:08:03.52,0:08:05.08,Default,Ars,0,0,0,,Onur duydum!
+Dialogue: 0,0:08:05.08,0:08:06.43,Default,Ars,0,0,0,,Sen de ye, Kief.
+Dialogue: 0,0:08:06.43,0:08:08.15,Default,Kief,0,0,0,,T-Tamam.
+Dialogue: 0,0:08:10.81,0:08:12.17,Default,Kief,0,0,0,,Çok lezzetli!
+Dialogue: 0,0:08:12.17,0:08:15.30,Default,Ars,0,0,0,,Geldiği yerde daha çok var,\Nhiç çekinmeyin.
+Dialogue: 0,0:08:15.30,0:08:16.93,Default,Braham,0,0,0,,Bi' saniye sürmez!
+Dialogue: 0,0:08:17.32,0:08:19.31,Default,Licia,0,0,0,,Bende denemek istiyorum!
+Dialogue: 0,0:08:19.31,0:08:22.03,Default,Rietz,0,0,0,,Ben de denemek isterim, Lord Ars!
+Dialogue: 0,0:08:22.03,0:08:23.74,Default,Pham,0,0,0,,Bende merak ettim.
+Dialogue: 0,0:08:23.74,0:08:27.02,Default,Ars,0,0,0,,Sen zaten yedin...
+Dialogue: 0,0:08:27.02,0:08:30.19,Default,Rietz,0,0,0,,Bir bu kadar daha yiyebilirim, Lord Ars!
+Dialogue: 0,0:08:30.19,0:08:31.00,Default,Varge,0,0,0,,Değil mi?
+Dialogue: 0,0:08:31.00,0:08:32.37,Default,Ars,0,0,0,,Umarım bu kadarı yeterlidir...
+Dialogue: 0,0:08:35.11,0:08:37.92,Default,Licia,0,0,0,,Bu çayın aroması çok güzel!
+Dialogue: 0,0:08:37.92,0:08:42.02,Default,Varge,0,0,0,,Beğenmenize çok sevindim! Süper değil miyim?
+Dialogue: 0,0:08:42.02,0:08:45.25,Default,Pham,0,0,0,,Zehir testinden geçti.
+Dialogue: 0,0:08:45.25,0:08:49.04,Default,Varge,0,0,0,,Ne zaman bana güveneceksiniz?
+Dialogue: 0,0:08:49.42,0:08:50.51,Default,Rietz,0,0,0,,Sende biraz al.
+Dialogue: 0,0:08:50.51,0:08:52.38,Default,Kief,0,0,0,,Teşekkürler.
+Dialogue: 0,0:08:52.81,0:08:55.97,Default,Pham,0,0,0,,Huh, yani, o çocuğu da mı gözetleyeceksin?
+Dialogue: 0,0:08:55.97,0:09:00.99,Default,Ars,0,0,0,,Evet, Kief inanılmaz yetenekli!
+Dialogue: 0,0:09:02.03,0:09:04.13,Default,Pham,0,0,0,,Ve Seitz'e bağlı değil öyle mi?
+Dialogue: 0,0:09:04.13,0:09:05.13,Default,Ars,0,0,0,,Doğru.
+Dialogue: 0,0:09:05.13,0:09:07.14,Default,Ars,0,0,0,,Bir hancının beşinci oğlu,
+Dialogue: 0,0:09:07.14,0:09:09.69,Default,Ars,0,0,0,,tüm hayatını Arcantez'de yaşamış.
+Dialogue: 0,0:09:10.24,0:09:12.44,Default,Braham,0,0,0,,Vay, bu harika!
+Dialogue: 0,0:09:12.44,0:09:15.66,Default,Zaht,0,0,0,,Güzel bir portre. Gerçekden yeteneklisin.
+Dialogue: 0,0:09:15.66,0:09:18.49,Default,Kief,0,0,0,,Um, teşekkür ederim.
+Dialogue: 0,0:09:35.23,0:09:39.27,Default,Ars,0,0,0,,{\i1}Kief'in sanatına pek güvenmiyor gibi...
+Dialogue: 0,0:09:39.58,0:09:42.23,Default,Ars,0,0,0,,{\i1}Ne desem ki?
+Dialogue: 0,0:09:42.23,0:09:45.07,Default,Ars,0,0,0,,{\i1}Sanattan pek anlıyor değilim.
+Dialogue: 0,0:09:45.07,0:09:48.66,Default,Ars,0,0,0,,Söylesene Licia, Kief'in resimleri \Nhakkında ne düşünüyorsun?
+Dialogue: 0,0:09:48.66,0:09:50.43,Default,Licia,0,0,0,,Göster bakayım.
+Dialogue: 0,0:09:50.43,0:09:53.03,Default,Licia,0,0,0,,Bu Arcantez'de bir\Nsokak resmi, değil mi?
+Dialogue: 0,0:09:53.63,0:09:54.66,Default,Kief,0,0,0,,Evet.
+Dialogue: 0,0:09:54.66,0:09:56.96,Default,Licia,0,0,0,,Binalar çok güzel gölgelendirilmiş.
+Dialogue: 0,0:09:56.96,0:09:59.62,Default,Licia,0,0,0,,Renklerde çok güzel
+Dialogue: 0,0:09:59.62,0:10:02.35,Default,Licia,0,0,0,,Kusura bakmayın ama...
+Dialogue: 0,0:10:02.35,0:10:04.54,Default,Licia,0,0,0,,Bakması hiç heyecan verici değil.
+Dialogue: 0,0:10:06.15,0:10:07.41,Default,Ars,0,0,0,,Licia!
+Dialogue: 0,0:10:07.41,0:10:08.98,Default,Licia,0,0,0,,Özür dilerim.
+Dialogue: 0,0:10:08.98,0:10:11.98,Default,Licia,0,0,0,,Böyle çok resim gördüm.
+Dialogue: 0,0:10:11.98,0:10:15.18,Default,Licia,0,0,0,,Sen ne düşünüyorsun, Kief?
+Dialogue: 0,0:10:15.55,0:10:20.11,Default,Kief,0,0,0,,Yani, hep resimlerim \Nönemsizmiş gibi hissediyordum.
+Dialogue: 0,0:10:20.11,0:10:22.01,Default,Kief,0,0,0,,Hiç canlı değiller.
+Dialogue: 0,0:10:22.36,0:10:24.15,Default,Ars,0,0,0,,Anlıyorum...
+Dialogue: 0,0:10:24.15,0:10:28.85,Default,Licia,0,0,0,,Ama Lord Raven resmine hayran kaldım.
+Dialogue: 0,0:10:29.30,0:10:31.31,Default,Kief,0,0,0,,Bende!
+Dialogue: 0,0:10:32.34,0:10:36.28,Default,Kief,0,0,0,,Kendimden böyle iyi bir iş beklemiyordum.
+Dialogue: 0,0:10:37.18,0:10:38.93,Default,Kief,0,0,0,,Üstünde çalıştığım süre boyunca,
+Dialogue: 0,0:10:38.93,0:10:45.23,Default,Kief,0,0,0,,Sen Lord Raven hakkında konuşurkenki \Nmimiklerini düşünüyordum.
+Dialogue: 0,0:10:45.23,0:10:49.97,Default,Kief,0,0,0,,Lord Raven'ı sevdiğiniz belliydi.
+Dialogue: 0,0:10:50.26,0:10:54.49,Default,Kief,0,0,0,,Belkide bu sayede çizebilmişimdir.
+Dialogue: 0,0:10:54.96,0:10:58.97,Default,Ars,0,0,0,,{\i1}Kief sanatı gerçekden seviyor.
+Dialogue: 0,0:10:59.26,0:11:04.37,Default,Ars,0,0,0,,{\i1}Ondan çalıştırılmak istemek\Nhayallerinin önüne geçiyor.
+Dialogue: 0,0:11:04.37,0:11:09.81,Default,Kief,0,0,0,,Lord Ars, sanatımı geliştirmek\Niçin pratik yapmak istiyorum.
+Dialogue: 0,0:11:09.81,0:11:12.49,Default,Kief,0,0,0,,Talebiniz için teşekkürler!
+Dialogue: 0,0:11:12.49,0:11:15.49,Default,Ars,0,0,0,,Tabii ki! Başka şeyler talep \Netmeyi isterim!
+Dialogue: 0,0:11:16.01,0:11:17.47,Default,Kief,0,0,0,,Şimdilik yola koyulayım.
+Dialogue: 0,0:11:17.47,0:11:20.33,Default,Pham,0,0,0,,Geç oluyor, burda kalmalısın.
+Dialogue: 0,0:11:21.65,0:11:22.75,Default,Kief,0,0,0,,Ama...
+Dialogue: 0,0:11:41.72,0:11:42.77,Default,Pham,0,0,0,,Hey sen.
+Dialogue: 0,0:11:55.07,0:11:56.69,Default,Rietz,0,0,0,,Yetti.
+Dialogue: 0,0:12:01.58,0:12:04.36,Default,Rietz,0,0,0,,Bu eşya ile daha önce \Nkarşılaşmıştım.
+Dialogue: 0,0:12:04.36,0:12:05.78,Default,Rietz,0,0,0,,Siz Seitzdensiniz, değil mi?
+Dialogue: 0,0:12:25.48,0:12:26.71,Default,Rietz,0,0,0,,Teslim olun.
+Dialogue: 0,0:12:29.53,0:12:31.43,Default,Kief,0,0,0,,Um, ne oluyor?
+Dialogue: 0,0:12:38.89,0:12:39.66,Default,Zaht,0,0,0,,{\i1}Hadi be—
+Dialogue: 0,0:12:42.61,0:12:44.58,Default,Ars,0,0,0,,Kief! Varge!
+Dialogue: 0,0:12:44.58,0:12:46.87,Default,Assassin Leader,0,0,0,,Beni duyabiliyor musunuz, Ars Louvent?
+Dialogue: 0,0:12:51.54,0:12:52.58,Default,Ars,0,0,0,,Kief!
+Dialogue: 0,0:12:53.20,0:12:55.40,Default,Assassin Leader,0,0,0,,Öne çık, Ars Louvent.
+Dialogue: 0,0:12:55.89,0:13:00.34,Default,Assassin Leader,0,0,0,,Bu gençin hayatını kurtarmak istiyorsan,\Nkendi canını feda etmelisin.
+Dialogue: 0,0:13:08.01,0:13:10.23,Default,Assassin Leader,0,0,0,,Eller yukarı, Gölge'nin lideri.
+Dialogue: 0,0:13:10.23,0:13:12.60,Default,Assassin Leader,0,0,0,,Gölge büyük garip, ama bana işlemez.
+Dialogue: 0,0:13:13.28,0:13:16.55,Default,Assassin Leader,0,0,0,,Sende, Malkan. Silahını yere\Nbırak, eller yukarıya.
+Dialogue: 0,0:13:18.43,0:13:19.74,Default,Rietz,0,0,0,,Lord Ars?!
+Dialogue: 0,0:13:20.18,0:13:22.55,Default,Ars,0,0,0,,Rietz, sana güveniyorum.
+Dialogue: 0,0:13:24.73,0:13:25.95,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 0,0:13:29.42,0:13:30.77,Default,Ars,0,0,0,,{\i1}Ne yapacağım?
+Dialogue: 0,0:13:30.77,0:13:34.34,Default,Ars,0,0,0,,{\i1}Uyum sağlıyorum ama işe yarayacak mı?
+Dialogue: 0,0:13:34.34,0:13:38.00,Default,Ars,0,0,0,,{\i1}Kief'in yanından geçtiğim an\Nonu yere devireceğim,
+Dialogue: 0,0:13:38.00,0:13:41.43,Default,Ars,0,0,0,,{\i1}sonra Rietz ve Pham bir yolunu bulurlar!
+Dialogue: 0,0:13:46.81,0:13:48.07,Default,Assassin Leader,0,0,0,,Buraya gel.
+Dialogue: 0,0:13:51.40,0:13:54.85,Default,Varge,0,0,0,,M-Millet! Hadi kavgaya bir son verelim!
+Dialogue: 0,0:14:01.05,0:14:02.32,Default,Rietz,0,0,0,,Bu iş bitti!
+Dialogue: 0,0:14:02.32,0:14:04.51,Default,Rietz,0,0,0,,Lord Ars, iyi misiniz?
+Dialogue: 0,0:14:04.51,0:14:06.02,Default,Ars,0,0,0,,Evet, iyiyim.
+Dialogue: 0,0:14:06.02,0:14:07.38,Default,Ars,0,0,0,,Daha yeni başlıyordum...
+Dialogue: 0,0:14:07.38,0:14:09.30,Default,Pham,0,0,0,,Rietz, durdur onu!
+Dialogue: 0,0:14:12.51,0:14:14.79,Default,Ars,0,0,0,,Pham, o...
+Dialogue: 0,0:14:16.34,0:14:19.53,Default,Pham,0,0,0,,Öldü. Zehir.
+Dialogue: 0,0:14:19.53,0:14:22.30,Default,Pham,0,0,0,,Bunlar öyle rastgele \Nparalı askerler değiller. Profesyonel bunlar.
+Dialogue: 0,0:14:24.64,0:14:27.31,Default,Braham,0,0,0,,Bu herifler de kim?
+Dialogue: 0,0:14:27.92,0:14:29.04,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 0,0:14:29.59,0:14:33.31,Default,Ars,0,0,0,,Sorun yok. endişelendirdiğim\N için üzgünüm.
+Dialogue: 0,0:14:44.02,0:14:46.86,Default,Rietz,0,0,0,,Kief, şimdi iyisin.
+Dialogue: 0,0:14:48.33,0:14:51.49,Default,Ars,0,0,0,,Suikastçılar sence bunlar mıydı?
+Dialogue: 0,0:14:52.17,0:14:54.55,Default,Pham,0,0,0,,Bilmiyorum ama...
+Dialogue: 0,0:14:55.56,0:14:58.65,Default,Pham,0,0,0,,Bizim hakkımızda çok şey bildikleri kesin.
+Dialogue: 0,0:14:58.65,0:15:01.08,Default,Pham,0,0,0,,Gölge büyüm de dahil.
+Dialogue: 0,0:15:02.22,0:15:05.71,Default,Varge,0,0,0,,Um, siz iyi misiniz, Lord Ars?
+Dialogue: 0,0:15:06.05,0:15:09.13,Default,Ars,0,0,0,,Varge! Yaptıkların için minnettarız.
+Dialogue: 0,0:15:09.13,0:15:10.72,Default,Ars,0,0,0,,Hayatımı kurtardın!
+Dialogue: 0,0:15:12.10,0:15:14.83,Default,Varge,0,0,0,,Oyuncaklarımızın işe yaraması güzel.
+Dialogue: 0,0:15:15.78,0:15:18.60,Default,Varge,0,0,0,,Ee, kullanışlıydım, değil mi?
+Dialogue: 0,0:15:21.75,0:15:24.50,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,270)\3c&H161B1A&}Missing
+Dialogue: 0,0:15:25.03,0:15:27.98,Default,Couran,0,0,0,,Anlıyorum, bunların hepsi yarın mı oldu?
+Dialogue: 0,0:15:28.38,0:15:32.33,Default,Ars,0,0,0,,Onların kim olduklarını anlayabileceğimiz\Nbir ipucu yoktu.
+Dialogue: 0,0:15:32.33,0:15:36.49,Default,Ars,0,0,0,,Pham, Seitz'in büyük ihtimalle adamları olabileceğini söyledi.
+Dialogue: 0,0:15:36.71,0:15:38.21,Default,Couran,0,0,0,,Büyük ihtimalle, evet.
+Dialogue: 0,0:15:38.21,0:15:41.88,Default,Couran,0,0,0,,Normal suikastçılar kendi hayatlarını almazlar.
+Dialogue: 0,0:15:41.88,0:15:45.39,Default,Ars,0,0,0,,Seitz ile bir barış \Nanlaşması yapmamız gerekiyor.
+Dialogue: 0,0:15:45.39,0:15:50.01,Default,Ars,0,0,0,,Onları böyle saldırılara karşı uyarır mısın?
+Dialogue: 0,0:15:50.51,0:15:53.50,Default,Couran,0,0,0,,Konuşmayı başlatmak bile zor olur.
+Dialogue: 0,0:15:53.50,0:15:55.62,Default,Couran,0,0,0,,Suikastçılarda öldüklerine göre,
+Dialogue: 0,0:15:55.62,0:15:58.14,Default,Couran,0,0,0,,Seitz'e bağlı olduklarına dair hiçbir kanıt yok.
+Dialogue: 0,0:16:00.55,0:16:02.65,Default,Couran,0,0,0,,Yani üzülme, Ars.
+Dialogue: 0,0:16:02.65,0:16:04.00,Default,Couran,0,0,0,,Bir yolunu bulacağız.
+Dialogue: 0,0:16:04.00,0:16:05.65,Default,Couran,0,0,0,,Ne yapabileceğime bir bakacağım.
+Dialogue: 0,0:16:06.03,0:16:07.52,Default,Ars,0,0,0,,Gerçekden mi?
+Dialogue: 0,0:16:11.09,0:16:14.61,Default,Couran,0,0,0,,Missian artık resmi bir devlet.
+Dialogue: 0,0:16:14.98,0:16:18.35,Default,Couran,0,0,0,,Zayıflık gösterdiğimiz\N an sınırlarımızı delecekler.
+Dialogue: 0,0:16:18.35,0:16:22.62,Default,Couran,0,0,0,,Bazı zamanlarda kendimizi hazırlamamız lazım,\Nkılıçları kuşanmamız gerekse bile.
+Dialogue: 0,0:16:22.98,0:16:25.73,Default,Ars,0,0,0,,{\i1}Lord Couran benim \Ntarafımda olduğu için şanslıyım.
+Dialogue: 0,0:16:25.73,0:16:31.57,Default,Ars,0,0,0,,{\i1}Ama aynı zamanda, \Nbu tekrar savaş başlatabilir.
+Dialogue: 0,0:16:32.61,0:16:34.02,Default,Ars,0,0,0,,Çok teşekkür ederim.
+Dialogue: 0,0:16:34.65,0:16:37.14,Default,Ars,0,0,0,,Biz Canarre'ye \Ndoğru yola koyulalım.
+Dialogue: 0,0:16:37.84,0:16:39.92,Default,Couran,0,0,0,,Tabii, kendinize dikkat edin.
+Dialogue: 0,0:16:40.77,0:16:43.69,Default,Varge,0,0,0,,Sonunda, Canarre'de bir iş!
+Dialogue: 0,0:16:43.69,0:16:45.42,Default,Varge,0,0,0,,Sabırsızlanıyorum!
+Dialogue: 0,0:16:45.42,0:16:47.39,Default,Zaht,0,0,0,,Eğlendiğinizi görmek güzel!
+Dialogue: 0,0:16:47.39,0:16:49.88,Default,Braham,0,0,0,,Eh? Hey! Sen o çocuksun!
+Dialogue: 0,0:16:50.54,0:16:51.88,Default,Ars,0,0,0,,Kief?
+Dialogue: 0,0:16:51.88,0:16:53.64,Default,Kief,0,0,0,,Um, merhaba.
+Dialogue: 0,0:16:54.15,0:16:56.00,Default,Kief,0,0,0,,Ayrılacağınızı duydum, bende...
+Dialogue: 0,0:16:56.70,0:16:58.38,Default,Rietz,0,0,0,,Sen iyi misin?
+Dialogue: 0,0:16:58.38,0:17:01.67,Default,Rietz,0,0,0,,Dünün etkisi geçmedi, \Nbiliyorum. Gelmene gerek yoktu.
+Dialogue: 0,0:17:01.67,0:17:03.72,Default,Kief,0,0,0,,Dün için özür dilerim!
+Dialogue: 0,0:17:03.72,0:17:07.01,Default,Kief,0,0,0,,Hepsi benim yüzümden oldu.
+Dialogue: 0,0:17:07.01,0:17:10.16,Default,Ars,0,0,0,,Hiç değil! Özür \Ndilemesi gerekenler biziz.
+Dialogue: 0,0:17:10.16,0:17:13.10,Default,Ars,0,0,0,,Böyle kötü bir deneyim \Nyaşadığın için üzgünüm.
+Dialogue: 0,0:17:14.26,0:17:19.03,Default,Kief,0,0,0,,Olanları her düşündüğümde, kalbim çarpıyor.
+Dialogue: 0,0:17:19.03,0:17:24.78,Default,Kief,0,0,0,,Güçlü değilim ve hiçbir zaman bir dövüşe dahil olacağım aklıma gelmezdi...
+Dialogue: 0,0:17:24.78,0:17:26.53,Default,Ars,0,0,0,,Kief...
+Dialogue: 0,0:17:26.92,0:17:30.00,Default,Kief,0,0,0,,Ama dün olanlardan sonra, düşündüm ki...
+Dialogue: 0,0:17:30.00,0:17:32.74,Default,Kief,0,0,0,,Siz sürekli bu korkuyla yaşıyorsunuz.
+Dialogue: 0,0:17:33.80,0:17:38.79,Default,Kief,0,0,0,,Lord Ars, sizce dövüşte yeteneğim var mıdır?
+Dialogue: 0,0:17:38.79,0:17:40.29,Default,Ars,0,0,0,,Sen...
+Dialogue: 0,0:17:40.65,0:17:43.98,Default,Kief,0,0,0,,Lord Ars, siz çizimlerime iltifat ettiniz.
+Dialogue: 0,0:17:43.98,0:17:48.30,Default,Kief,0,0,0,,Herhangi bir konuda yardımcı olabileceksem, beni yanınızda alır mısınız?
+Dialogue: 0,0:17:48.59,0:17:51.18,Default,Rietz,0,0,0,,Peki ya sanat çalışmaların?
+Dialogue: 0,0:17:51.61,0:17:55.18,Default,Kief,0,0,0,,Dün tüm günümü sizinle geçirdikten sonra, düşündüm ki...
+Dialogue: 0,0:17:55.74,0:17:59.93,Default,Kief,0,0,0,,Etrafınızda sizi seven çok kişi var, Lord Ars.
+Dialogue: 0,0:17:59.93,0:18:03.87,Default,Kief,0,0,0,,Belki sizlerle beraber olmak sanatımı geliştirmeye yardımcı olur.
+Dialogue: 0,0:18:04.36,0:18:08.61,Default,Kief,0,0,0,,Ö-Özür dilerim, eminim böyle kararsız birini istemiyorsun...
+Dialogue: 0,0:18:08.61,0:18:13.12,Default,Ars,0,0,0,,Hiç sorun değil! Seni yanıma\N almakla zevk duyarım!
+Dialogue: 0,0:18:13.86,0:18:16.24,Default,Ars,0,0,0,,{\i1}İmkansız zannediyordum
+Dialogue: 0,0:18:16.24,0:18:18.12,Default,Ars,0,0,0,,{\i1}Ama cidden de takıma katıldı!
+Dialogue: 0,0:18:18.89,0:18:22.37,Default,Kief,0,0,0,,Sizinle çalışmak için can atıyorum.
+Dialogue: 0,0:18:22.64,0:18:23.41,Default,Ars,0,0,0,,Bilmukabele!
+Dialogue: 0,0:18:25.71,0:18:27.97,Default,Canarre Guard,0,0,0,,O zaman, atla bakalım.
+Dialogue: 0,0:18:28.50,0:18:30.78,Default,Kief,0,0,0,,Um...
+Dialogue: 0,0:18:33.29,0:18:36.26,Default,Ars,0,0,0,,Kief, bizimle gelebilirsin!
+Dialogue: 0,0:18:36.55,0:18:37.31,Default,Kief,0,0,0,,Tamamdır!
+Dialogue: 0,0:18:56.69,0:18:59.17,Default,Kief,0,0,0,,Dün gece için hepinizden\N özür dilerim, millet.
+Dialogue: 0,0:18:59.17,0:19:01.03,Default,Kief,0,0,0,,Çok korkaktım...
+Dialogue: 0,0:19:01.31,0:19:03.27,Default,Ars,0,0,0,,Yoo.
+Dialogue: 0,0:19:03.27,0:19:07.70,Default,Ars,0,0,0,,Birinin öldüğünü ilk gördüğümde bende şok içerisindeydim.
+Dialogue: 0,0:19:08.17,0:19:09.94,Default,Kief,0,0,0,,Gerçekden mi?
+Dialogue: 0,0:19:10.98,0:19:12.89,Default,Kief,0,0,0,,Lord Ars, ben—
+Dialogue: 0,0:19:12.89,0:19:14.92,Default,Kief,0,0,0,,O-Oh, çok üzgünüm!
+Dialogue: 0,0:19:15.32,0:19:16.62,Default,Kief,0,0,0,,Ben toplarım.
+Dialogue: 0,0:19:17.45,0:19:19.26,Default,Rietz,0,0,0,,Yardım edeyim.
+Dialogue: 0,0:19:19.26,0:19:21.93,Default,Kief,0,0,0,,Hayır, hiç gerek yok.
+Dialogue: 0,0:19:22.26,0:19:25.88,Default,Ars,0,0,0,,{\i1}Acaba Kief'e ne iş versem.
+Dialogue: 0,0:19:25.88,0:19:29.37,Default,Ars,0,0,0,,{\i1}Eminim ki Cannare'e çok faydalı olacak.
+Dialogue: 0,0:19:29.37,0:19:30.79,Default,Ars,0,0,0,,{\i1}Görmek için sabırsızlanıyorum!
+Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}199. Yılın 21 Aralığında, Missian, Arcantezde doğdu.
+Dialogue: 0,0:19:31.94,0:19:34.38,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Kief Venzi   13   Erkek
+Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,320)}Natasha Valhan   29   Kadın
+Dialogue: 0,0:19:36.21,0:19:45.45,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,245)}183. Yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
+Dialogue: 0,0:19:37.04,0:19:38.51,Default,Ars,0,0,0,,{\i1\an8}"Natasha"?
+Dialogue: 0,0:19:38.51,0:19:40.49,Default,Ars,0,0,0,,{\i1\an8}Değerlendirme yeteneğim bozuluyor mu?
+Dialogue: 0,0:19:40.49,0:19:42.12,Default,Ars,0,0,0,,{\i1\an8}Noluyor burada?
+Dialogue: 0,0:19:42.12,0:19:45.45,Default,Ars,0,0,0,,{\i1\an8}Sadece adı değil, her şey değişti...
+Dialogue: 0,0:19:47.46,0:19:51.46,Default,Kief,0,0,0,,Oh? Etki geçti mi?
+Dialogue: 0,0:19:58.57,0:20:01.51,Default,Kief,0,0,0,,Çok etkileyici, Louvent'in Azrail'i
+Dialogue: 0,0:20:01.83,0:20:03.97,Default,Rietz,0,0,0,,Sen kimsin lan?
+Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Licia Louvent   14   Kadın
+Dialogue: 0,0:20:06.48,0:20:08.24,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&}Canarre'ın Torbequista bölgesinde, Summerforth İmparatorluğunda doğdu...
+Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&H909A26&\4c&HCFDB77&\c&HF1F9D0&\pos(320,315)}Rietz Muses   29   Erkek
+Dialogue: 0,0:20:08.49,0:20:16.99,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,222)}Cornlent, Seitzde Redroot'da doğdu. Ailesi ölü. Tek küçük kız kardeş. Çalışkan. Yenebilen her şeyi yer.
+Dialogue: 0,0:20:10.58,0:20:12.98,Default,Ars,0,0,0,,{\i1\an8}Değerlendirme yeteneğim düzgün çalışıyor.
+Dialogue: 0,0:20:12.98,0:20:16.39,Default,Ars,0,0,0,,{\i1\an8}Az önce niye değişti ki?
+Dialogue: 0,0:20:16.99,0:20:19.95,Default,Ars,0,0,0,,Sen Kief değil misin?
+Dialogue: 0,0:20:19.95,0:20:21.99,Default,Ars,0,0,0,,Gerçek Kief'e ne oldu?
+Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs16\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1F9D0&\pos(320,310)}Natasha Valhan   29   Kadın
+Dialogue: 0,0:20:21.99,0:20:31.12,cr_sign_1,Sign,0,0,0,,{\bord1\fnArial Black\fs15\c&H5398E3&\3c&HFFFFFF&\4c&H73E6FB&\pos(320,155)}183. yılın 11 Kasımında, Lapan, Solesia Şehrinin Paltone bölgesinde doğdu. Ailesi hayatta. Soğukkanlı. Acılı yemekleri ve kitap okumayı seviyor. Karşı cinsle ilgili.
+Dialogue: 0,0:20:21.99,0:20:26.01,Default,Kief,0,0,0,,{\an8}Gözlerine çok güvenmek seni tehlikeye sokacak...
+Dialogue: 0,0:20:26.01,0:20:27.96,Default,Kief,0,0,0,,{\an8}Ars Louvent.
+Dialogue: 0,0:20:27.96,0:20:31.12,Default,Kief,0,0,0,,{\an8}Gördüğün üzere, numaralar seni aldattı.
+Dialogue: 0,0:20:31.40,0:20:34.62,Default,Ars,0,0,0,,Bekle, gözlerimi nereden biliyorsun?
+Dialogue: 0,0:20:35.01,0:20:36.63,Default,Kief,0,0,0,,Dürüst olmak gerekirse...
+Dialogue: 0,0:20:36.63,0:20:40.60,Default,Kief,0,0,0,,Tüm çalışanlarını deli gibi araştırdım
+Dialogue: 0,0:20:40.60,0:20:43.68,Default,Kief,0,0,0,,ama o boşboğaz tüccar sürpriz oldu.
+Dialogue: 0,0:20:44.06,0:20:45.27,Default,Ars,0,0,0,,Varge?
+Dialogue: 0,0:20:46.20,0:20:51.39,Default,Kief,0,0,0,,Orada olmasaydı, beni \Nkurtarmayı denerdin, değil mi?
+Dialogue: 0,0:20:52.95,0:20:56.27,Default,Ars,0,0,0,,Yani dünkü Suikastçılar seninle mi çalışıyordu?
+Dialogue: 0,0:20:57.01,0:21:01.38,Default,Kief,0,0,0,,Maalesef, çok dolambaçlı bir yol seçmem gerekti.
+Dialogue: 0,0:21:03.75,0:21:08.91,Default,Kief,0,0,0,,Seni öldürmem gerektiğini düşünmüyorum.\NO yüzden şimdi yol alacağım.
+Dialogue: 0,0:21:09.41,0:21:10.92,Default,Rietz,0,0,0,,Sikik piç...
+Dialogue: 0,0:21:10.92,0:21:14.17,Default,Rietz,0,0,0,,Hepimizden kaçabileceğini mi düşünüyorsun?
+Dialogue: 0,0:21:16.13,0:21:17.16,Default,Kief,0,0,0,,Tabbikide!
+Dialogue: 0,0:21:22.43,0:21:23.67,Default,Pham,0,0,0,,Bu gölge büyüsü!
+Dialogue: 0,0:21:32.63,0:21:33.82,Default,Rietz,0,0,0,,Kaçtı mı?
+Dialogue: 0,0:21:33.82,0:21:34.87,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 0,0:21:38.23,0:21:39.57,Default,Rietz,0,0,0,,Lord Ars!
+Dialogue: 0,0:21:41.80,0:21:43.57,Default,Pham,0,0,0,,Su ve giysi getirin!
+Dialogue: 0,0:21:43.57,0:21:44.40,Default,Pham,0,0,0,,Zehir bu!
+Dialogue: 0,0:21:45.51,0:21:48.91,Default,Zaht,0,0,0,,Vagonları hazırlayın, Lord Ars'ı Canarre'ye götürün!
+Dialogue: 0,0:23:26.05,0:23:28.85,Default,Ars,0,0,0,,Dikkatsiz olduğum için başımıza bunlar geldi.
+Dialogue: 0,0:23:28.85,0:23:31.87,Default,Ars,0,0,0,,Barışcıl bir dünya yaratmadan ölmek istememiştim.
+Dialogue: 0,0:23:31.87,0:23:34.96,Default,Ars,0,0,0,,Ama değerlendirme yeteneğimi de öğrendiler...
+Dialogue: 0,0:23:34.96,0:23:37.18,Default,Ars,0,0,0,,Böyle bir güçle nasıl savaşacağım?
+Dialogue: 0,0:23:37.59,0:23:39.45,Default,Ars,0,0,0,,Sonraki Bölüm: Yeniden Buluşma
+Dialogue: 0,0:23:37.58,0:23:39.99,cr_sign_1,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Sonraki Bölüm   {\fs16}Yeniden Buluşma
