@@ -1,0 +1,448 @@
+[Script Info]
+Title: pn-SomeSubs - As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
+Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 9,0:00:06.35,0:00:09.48,Default,Kief,0,0,0,,Ars Louvent'a düzenlenen suikast \Nbaşarıyla tamamlandı.
+Dialogue: 9,0:00:12.87,0:00:16.22,Default,Borotz,0,0,0,,Gerçekten böyle mi görünüyorsun, Zetz?
+Dialogue: 9,0:00:16.22,0:00:17.99,Default,Zetz,0,0,0,,Kim bilir?
+Dialogue: 9,0:00:18.69,0:00:22.40,Default,Zetz,0,0,0,,Belki de gerçek bir yüzüm yoktur.
+Dialogue: 9,0:00:22.40,0:00:24.81,Default,Borotz,0,0,0,,Adamın kafasını alamamış gibisin.
+Dialogue: 9,0:00:24.81,0:00:26.75,Default,Borotz,0,0,0,,Gözümle görmeden inanmam.
+Dialogue: 9,0:00:27.15,0:00:31.32,Default,Zetz,0,0,0,,Bahsettiğin o seçkin muhafızlar \Nengel oldu,
+Dialogue: 9,0:00:31.32,0:00:34.13,Default,Zetz,0,0,0,,bu yüzden kafasını alamadım.
+Dialogue: 9,0:00:34.42,0:00:36.64,Default,Zetz,0,0,0,,Ben de onu zehirledim.
+Dialogue: 9,0:00:36.98,0:00:38.39,Default,Borotz,0,0,0,,Onu zehirle mi öldürdün?
+Dialogue: 9,0:00:38.66,0:00:41.51,Default,Zetz,0,0,0,,Anında öldüren bir zehir değil.
+Dialogue: 9,0:00:41.51,0:00:44.63,Default,Zetz,0,0,0,,Onlar kokusundan hemen anlaşılır.
+Dialogue: 9,0:00:44.63,0:00:49.00,Default,Zetz,0,0,0,,Ama benimki kesinlikle öldürecek.
+Dialogue: 9,0:00:49.00,0:00:52.15,Default,Zetz,0,0,0,,Antidotu olmayan özel yapım bir zehir.
+Dialogue: 9,0:00:52.41,0:00:55.39,Default,Borotz,0,0,0,,Peki, Ars Louvent ne zaman ölecek?
+Dialogue: 9,0:00:55.39,0:00:57.61,Default,Zetz,0,0,0,,Şunun şurasında bir haftadan az ömrü kaldı.
+Dialogue: 9,0:00:57.61,0:00:59.91,Default,Zetz,0,0,0,,Çoktan bilincini kaybetmiştir bile.
+Dialogue: 9,0:01:00.23,0:01:03.16,Default,Zetz,0,0,0,,Canarre şu an panik içindedir.
+Dialogue: 9,0:01:03.76,0:01:04.66,Default,Zetz,0,0,0,,Ama...
+Dialogue: 9,0:01:05.44,0:01:08.89,Default,Zetz,0,0,0,,eğer gerçekten Değerlendirme Gözü'ne sahipse,
+Dialogue: 9,0:01:08.89,0:01:11.17,Default,Zetz,0,0,0,,onu öldürmek yazık olacak.
+Dialogue: 9,0:01:11.68,0:01:13.17,Default,Borotz,0,0,0,,Ne saçmalıyorsun sen?
+Dialogue: 9,0:01:13.76,0:01:16.80,Default,Zetz,0,0,0,,Değerlendirme Gözü'nü bilmiyor musun yoksa?
+Dialogue: 9,0:01:17.55,0:01:20.75,Default,Zetz,0,0,0,,Söylentilere göre Summerforth kıtasında \Nüç yeteneğin taşıyıcısı ortaya çıkacakmış:
+Dialogue: 9,0:01:20.75,0:01:22.72,Default,Zetz,0,0,0,,üç yeteneğin taşıyıcısı...
+Dialogue: 9,0:01:22.72,0:01:26.12,Default,Zetz,0,0,0,,Taktik Gözü, Öngörü Gözü \Nve Değerlendirme Gözü.
+Dialogue: 9,0:01:26.56,0:01:31.18,Default,Zetz,0,0,0,,Bu üç gözün taşıyıcıları \NSummerforth'a hühmedecek
+Dialogue: 9,0:01:32.05,0:01:36.19,Default,Zetz,0,0,0,,Rofeille Eyaleti'nin eski \Nbir efsanesi böyle der.
+Dialogue: 9,0:01:36.19,0:01:37.89,Default,Borotz,0,0,0,,Ne kadar da ilginç.
+Dialogue: 9,0:01:37.89,0:01:40.12,Default,Borotz,0,0,0,,Bu hikayeyi nereden biliyorsun peki?
+Dialogue: 9,0:01:40.38,0:01:43.12,Default,Zetz,0,0,0,,Çünkü o bölgede doğdum.
+Dialogue: 9,0:01:43.12,0:01:47.87,Default,Zetz,0,0,0,,Değerlendirme Gözü'nü \N kandırabilmemin sebebi de bu zaten.
+Dialogue: 9,0:01:49.36,0:01:51.26,Default,Zetz,0,0,0,,Ödülümü konuşalım artık.
+Dialogue: 9,0:01:52.52,0:01:55.81,Default,Borotz,0,0,0,,Altınım hazır. Fiyatını söyle.
+Dialogue: 9,0:01:55.81,0:01:59.14,Default,Zetz,0,0,0,,Verdiğin kapora yeter de artar bile.
+Dialogue: 9,0:01:59.14,0:02:04.68,Default,Zetz,0,0,0,,İstediğim şey, Seitz'in tüm yazılı \Nkayıtlarına erişim hakkı.
+Dialogue: 9,0:02:04.68,0:02:07.59,Default,Borotz,0,0,0,,Kayıtlarımız mı? Sadece bunu mu istiyorsun?
+Dialogue: 9,0:02:07.59,0:02:08.64,Default,Zetz,0,0,0,,Evet.
+Dialogue: 9,0:02:09.18,0:02:11.41,Default,Zetz,0,0,0,,Bilgi de bir silahtır.
+Dialogue: 9,0:02:12.08,0:02:14.98,Default,Zetz,0,0,0,,Hedefin ölümünü onayladıktan sonra döneceğim.
+Dialogue: 9,0:02:28.65,0:02:31.83,Default,Enan,0,0,0,,{\i1}Böyle bir zehir daha önce hiç görmedim.
+Dialogue: 9,0:02:32.75,0:02:34.88,Default,Doctor,0,0,0,,Elimizden gelen her şeyi yaptık.
+Dialogue: 9,0:02:35.37,0:02:36.63,Default,Licia,0,0,0,,Doktor...
+Dialogue: 9,0:02:36.63,0:02:39.12,Default,Doctor,0,0,0,,Durumu çok zayıf.
+Dialogue: 9,0:02:39.12,0:02:41.64,Default,Doctor,0,0,0,,En fazla birkaç gün daha dayanabilir.
+Dialogue: 9,0:02:45.39,0:02:48.27,Default,Rietz,0,0,0,,Lamberg'e dönmeniz için\N bir araba ayarladım.
+Dialogue: 9,0:02:48.88,0:02:51.53,Default,Rietz,0,0,0,,Seni de bu kadar yolu \Nzahmet ettirdiğim için üzgünüm.
+Dialogue: 9,0:02:53.95,0:02:56.76,Default,Enan,0,0,0,,{\i1}Yapabileceğimiz bir şey \Nolursa mutlaka haber verin.
+Dialogue: 9,0:02:57.53,0:02:58.54,Default,Rietz,0,0,0,,Teşekkür ederim.
+Dialogue: 9,0:03:02.37,0:03:06.23,Default,Licia,0,0,0,,Düşman bizi izliyor \Nve fırsat kolluyormuş.
+Dialogue: 9,0:03:06.87,0:03:10.92,Default,Licia,0,0,0,,Lord Ars'a yaklaşmasını \Nkolaylaştıran kişi ben oldum.
+Dialogue: 9,0:03:12.90,0:03:17.42,Default,Licia,0,0,0,,Bir noktada kendimi tamamen \NLord Ars'ın gücüne bağımlı hâle getirmişim.
+Dialogue: 9,0:03:19.10,0:03:22.80,Default,Rietz,0,0,0,,İkimiz de bizim için önemli insanları kaybettik.
+Dialogue: 9,0:03:25.63,0:03:28.02,Default,Rietz,0,0,0,,Lord Ars'ın ölmesine izin vermeyeceğim.
+Dialogue: 9,0:03:29.42,0:03:32.78,Default,Licia,0,0,0,,Evet. Ne pahasına olursa \Nolsun onu koruyacağız.
+Dialogue: 9,0:03:36.32,0:03:38.87,Default,Musia,0,0,0,,Şey, Rosell nerede...?
+Dialogue: 9,0:03:38.87,0:03:39.74,Default,Charlotte,0,0,0,,Evet.
+Dialogue: 9,0:03:40.11,0:03:44.74,Default,Charlotte,0,0,0,,Kütüphaneye kapandı ve dışarı çıkmıyor.
+Dialogue: 9,0:03:44.74,0:03:47.98,Default,Musia,0,0,0,,Sence bir çözüm bulabilecek mi?
+Dialogue: 9,0:03:47.98,0:03:49.25,Default,Charlotte,0,0,0,,Belki de bulur.
+Dialogue: 9,0:03:49.62,0:03:54.32,Default,Rietz,0,0,0,,Pham, "Kief" adlı suikastçıyla \Nilgili araştırmalar nasıl gidiyor?
+Dialogue: 9,0:03:54.32,0:03:57.82,Default,Pham,0,0,0,,İtiraf etmekten utanç duyuyorum \Nama henüz izini bulamadim.
+Dialogue: 9,0:03:57.82,0:04:01.42,Default,Pham,0,0,0,,Seitz'deki bağlantılarımın bir şeyler \Nbileceğini düşünmüştüm,
+Dialogue: 9,0:04:01.42,0:04:03.55,Default,Pham,0,0,0,,ama en ufak bir iz bile bırakmamış.
+Dialogue: 9,0:04:03.55,0:04:05.09,Default,Pham,0,0,0,,Kimdiyse gerçekten etkileyici biri.
+Dialogue: 9,0:04:05.54,0:04:10.15,Default,Rietz,0,0,0,,Anlıyorum. Antidotu ondan isteyebilsek \Nher şey daha kolay olurdu ama...
+Dialogue: 9,0:04:10.15,0:04:11.87,Default,Pham,0,0,0,,Ars nasıl?
+Dialogue: 9,0:04:12.97,0:04:17.10,Default,Licia,0,0,0,,Doktor, sadece birkaç günü \Nkalmış olabileceğini söylüyor.
+Dialogue: 9,0:04:18.07,0:04:18.93,Default,Musia,0,0,0,,Affedersiniz...
+Dialogue: 9,0:04:19.48,0:04:24.03,Default,Musia,0,0,0,,Lord Ars'ın hastalandığına dair söylentiler \Nşehirde şimdiden yayılmaya başladı bile.
+Dialogue: 9,0:04:24.03,0:04:27.49,Default,Musia,0,0,0,,Hatta çoktan hayatını kaybettiğini düşünenler var.
+Dialogue: 9,0:04:27.82,0:04:28.60,Default,Rietz,0,0,0,,Ne?!
+Dialogue: 9,0:04:28.60,0:04:29.36,Default,Musia,0,0,0,,Şey, yani... hayır...
+Dialogue: 9,0:04:29.36,0:04:32.00,Default,Musia,0,0,0,,Sadece ortada böyle söylentiler \Ndolaştığını söylüyorum!
+Dialogue: 9,0:04:32.32,0:04:36.46,Default,Rietz,0,0,0,,Tuhaf. Muhafızlara ve hizmetçilere \Nkesinlikle sessiz kalmalarını emretmiştim.
+Dialogue: 9,0:04:36.46,0:04:39.71,Default,Rietz,0,0,0,,Basit bir sızıntı olamayacak kadar
+Dialogue: 9,0:04:39.71,0:04:40.45,Default,Rietz,0,0,0,,Yoksa...
+Dialogue: 9,0:04:40.45,0:04:41.76,Default,Guard,0,0,0,,Pardon.
+Dialogue: 9,0:04:42.33,0:04:44.50,Default,Guard,0,0,0,,Gözcülerin bildirdiğine göre, Seitz'in ordusu
+Dialogue: 9,0:04:44.50,0:04:47.89,Default,Guard,0,0,0,,sınırda güçlerini toplamışlar!
+Dialogue: 9,0:04:48.22,0:04:50.40,Default,Rietz,0,0,0,,Demek işin arkasında Seitz var.
+Dialogue: 9,0:04:50.40,0:04:54.14,Default,Musia,0,0,0,,A-Ama aramızda bir anlaşma olduğunu sanıyordum!
+Dialogue: 9,0:04:54.14,0:04:56.40,Default,Zaht,0,0,0,,Lord Ars bu haldeyken,
+Dialogue: 9,0:04:56.40,0:04:59.01,Default,Zaht,0,0,0,,Canarre'ı devirmek için \Nelinelerindeki en büyük fırsat bu.
+Dialogue: 9,0:04:59.01,0:05:01.78,Default,Zaht,0,0,0,,Muhtemelen sınıra \Nasker yığdılar.
+Dialogue: 9,0:05:01.78,0:05:05.14,Default,Musia,0,0,0,,Yine o şekilde mi savaşmak zorunda kalacağız?
+Dialogue: 9,0:05:05.14,0:05:07.16,Default,Rietz,0,0,0,,Hayır, buna izin vermeyeceğim.
+Dialogue: 9,0:05:07.54,0:05:11.00,Default,Rietz,0,0,0,,Seitz, Lord Ars'ın öldüğünden henüz emin değil.
+Dialogue: 9,0:05:11.00,0:05:13.66,Default,Rietz,0,0,0,,Bu yüzden sınırda duraksadılar.
+Dialogue: 9,0:05:14.40,0:05:17.54,Default,Rietz,0,0,0,,Onu iyileştirmenin bir yolunu bulup \Niyi olduğunu duyurabilirsek,
+Dialogue: 9,0:05:17.54,0:05:19.84,Default,Rietz,0,0,0,,Seitz'ın ordusu geri çekilecektir.
+Dialogue: 9,0:05:19.84,0:05:21.04,Default,Braham,0,0,0,,Hey, haklısın!
+Dialogue: 9,0:05:21.04,0:05:24.45,Default,Zaht,0,0,0,,Tamam ama elimizde bir tedavi {\i1}yok{\i0}.
+Dialogue: 9,0:05:24.45,0:05:26.80,Default,Zaht,0,0,0,,Zaten bu yüzden \Nzor durumdayız ya.
+Dialogue: 9,0:05:26.80,0:05:27.64,Default,Rietz,0,0,0,,Arkadaşlar,
+Dialogue: 9,0:05:28.64,0:05:32.56,Default,Rietz,0,0,0,,Lord Ars tarafından seçilmiş \Nyetenekli insanlardan oluşan bir ekibimiz var.
+Dialogue: 9,0:05:33.02,0:05:35.67,Default,Rietz,0,0,0,,Birlikte çalışıp bununla savaşarsak,
+Dialogue: 9,0:05:35.67,0:05:38.45,Default,Rietz,0,0,0,,her zorluğun üstesinden gelebiliriz.
+Dialogue: 9,0:05:39.01,0:05:40.56,Default,Rietz,0,0,0,,Braham, Zaht.
+Dialogue: 9,0:05:41.03,0:05:43.88,Default,Rietz,0,0,0,,Askerleri yönetmek için ön saflara gidin.
+Dialogue: 9,0:05:43.88,0:05:47.19,Default,Rietz,0,0,0,,Ufacık bir tartışma bile \Ntopyekün bir savaşa dönüşebilir.
+Dialogue: 9,0:05:47.19,0:05:49.06,Default,Rietz,0,0,0,,Onları zapt etmenizi istiyorum.
+Dialogue: 9,0:05:49.06,0:05:50.02,Default,Braham,0,0,0,,Anlaşıldı, Efendim!
+Dialogue: 9,0:05:50.02,0:05:51.33,Default,Zaht,0,0,0,,Emredersiniz, efendim.
+Dialogue: 9,0:05:51.84,0:05:55.09,Default,Rietz,0,0,0,,Pham, Kief'i araştırmaya devam et.
+Dialogue: 9,0:05:55.09,0:05:57.35,Default,Rietz,0,0,0,,Seitz ile olan bağlantısını\N çözebilirsek,
+Dialogue: 9,0:05:57.35,0:06:00.43,Default,Rietz,0,0,0,,ilerleyişlerini herkese açıkça durdurabiliriz.
+Dialogue: 9,0:06:00.43,0:06:01.34,Default,Pham,0,0,0,,Aynen öyle.
+Dialogue: 9,0:06:02.09,0:06:04.86,Default,Rietz,0,0,0,,Ars'ı birlikte kurtaralım!
+Dialogue: 9,0:06:07.11,0:06:08.27,Default,Rosell,0,0,0,,Thomas!
+Dialogue: 9,0:06:08.80,0:06:12.18,Default,Rosell,0,0,0,,Bana zehir büyüsünü öğretir misin?!
+Dialogue: 0,0:06:14.18,0:06:16.78,Default,Charlotte,0,0,0,,{\an8}Vay canına, büyü sinyali var!
+Dialogue: 9,0:06:16.78,0:06:19.56,Default,Thomas,0,0,0,,Doktorun bunu neden \Nçözemediği şimdi anlaşıldı.
+Dialogue: 9,0:06:19.56,0:06:22.71,Default,Thomas,0,0,0,,Bunun kesinlikle zehir büyüsü olduğu ortada.
+Dialogue: 9,0:06:22.71,0:06:24.72,Default,Thomas,0,0,0,,Normal ilaçlar buna etki etmez.
+Dialogue: 9,0:06:24.72,0:06:27.07,Default,Thomas,0,0,0,,Nasıl fark etmediğime inanamıyorum...
+Dialogue: 9,0:06:27.38,0:06:29.13,Default,Thomas,0,0,0,,Bunu çözmen harika olmuş.
+Dialogue: 9,0:06:29.13,0:06:32.13,Default,Rietz,0,0,0,,Peki, tam olarak nedir bu "zehir büyüsü" ?
+Dialogue: 9,0:06:32.13,0:06:33.99,Default,Thomas,0,0,0,,Bilmemen çok normal.
+Dialogue: 9,0:06:33.99,0:06:36.58,Default,Thomas,0,0,0,,Sayılı kişinin kullandığı nadir bir büyü türü.
+Dialogue: 9,0:06:36.58,0:06:40.06,Default,Thomas,0,0,0,,Adından da anlaşılacağı gibi zehir üretir.
+Dialogue: 9,0:06:40.06,0:06:41.96,Default,Thomas,0,0,0,,Ama bildiğim kadarıyla,
+Dialogue: 9,0:06:41.96,0:06:45.88,Default,Thomas,0,0,0,,sadece birini yavaşlatabilir ya da gücünü biraz zayıflatabilir.
+Dialogue: 9,0:06:45.88,0:06:48.73,Default,Thomas,0,0,0,,Bu kadar güçlü bir türünü \Ndaha önce hiç duymamıştım.
+Dialogue: 9,0:06:49.94,0:06:54.27,Default,Thomas,0,0,0,,Yine de, zehirli Aqua Magia ile bir panzehir büyüsü yapabilmeliyiz.
+Dialogue: 9,0:06:54.27,0:06:55.81,Default,Rietz,0,0,0,,Charlotte, bunu yapabilir misin?
+Dialogue: 9,0:06:55.81,0:06:59.85,Default,Charlotte,0,0,0,,Büyü sözlerini öğrenebilirim, \Nfakat aqua magiamız var mı?
+Dialogue: 9,0:06:59.85,0:07:02.87,Default,Thomas,0,0,0,,Zehirli aqua magia son derece nadirdir.
+Dialogue: 9,0:07:02.87,0:07:05.56,Default,Thomas,0,0,0,,Bırak bu kaleyi, \NCanarre'da bile bulamazsın.
+Dialogue: 9,0:07:05.56,0:07:08.27,Default,Rietz,0,0,0,,O hâlde \NSemplar ve Arcantez'e ulaklar gönderin.
+Dialogue: 9,0:07:08.27,0:07:09.84,Default,Thomas,0,0,0,,Bu sadece zaman kaybı!
+Dialogue: 9,0:07:09.84,0:07:13.30,Default,Thomas,0,0,0,,Onu bulmak için karaborsa \Nbağlantılarına ihtiyacın olur.
+Dialogue: 9,0:07:13.30,0:07:14.25,Default,Varge,0,0,0,,Affedersiniz...
+Dialogue: 9,0:07:14.99,0:07:17.24,Default,Varge,0,0,0,,Gidip arayacağım.
+Dialogue: 9,0:07:17.24,0:07:18.50,Default,Rietz,0,0,0,,Varge?
+Dialogue: 9,0:07:18.50,0:07:19.56,Default,Thomas,0,0,0,,Bu da kim?
+Dialogue: 9,0:07:19.56,0:07:24.50,Default,Varge,0,0,0,,Semplar'da el altından aqua magia ticareti yapan \Nbir tüccar duymuştum.
+Dialogue: 9,0:07:24.85,0:07:28.01,Default,Varge,0,0,0,,O bölgeyi biliyorum, \N pazarlıkları da halledebilirim.
+Dialogue: 9,0:07:28.93,0:07:30.16,Default,Rietz,0,0,0,,Sana güveniyorum.
+Dialogue: 9,0:07:30.16,0:07:31.07,Default,Varge,0,0,0,,Anlaşıldı!
+Dialogue: 9,0:07:31.07,0:07:35.01,Default,Varge,0,0,0,,Her ne kadar su büyüsü hakkında\Nçok fazla şey bilmesem de...
+Dialogue: 9,0:07:35.01,0:07:36.60,Default,Charlotte,0,0,0,,O halde seninle geleceğim—
+Dialogue: 9,0:07:36.60,0:07:38.76,Default,Musia,0,0,0,,Bırakın, ben gideyim!
+Dialogue: 9,0:07:38.76,0:07:43.40,Default,Musia,0,0,0,,Zehir büyüsünü yapabilmen için\Nformunun zirvesinde kalmanı istiyorum.
+Dialogue: 9,0:07:43.82,0:07:46.30,Default,Musia,0,0,0,,Üstelik, değer verdiğin\Nbirisi hastayken,
+Dialogue: 9,0:07:46.30,0:07:48.53,Default,Musia,0,0,0,,onun yanında olmalısın.
+Dialogue: 9,0:07:50.53,0:07:52.91,Default,Charlotte,0,0,0,,Haklısın. Sana güveniyorum.
+Dialogue: 9,0:07:53.22,0:07:55.30,Default,Rietz,0,0,0,,Bu, zamana karşı bir yarış.
+Dialogue: 9,0:07:55.30,0:07:57.70,Default,Rietz,0,0,0,,Hemen yola koyulun, ikiniz!
+Dialogue: 9,0:07:57.70,0:07:58.57,Default,Musia/Varge,0,0,0,,Anlaşıldı!
+Dialogue: 9,0:08:00.54,0:08:01.62,Default,Rietz,0,0,0,,Thomas?
+Dialogue: 9,0:08:01.62,0:08:04.29,Default,Thomas,0,0,0,,Braham ile Zaht'ı sınıra \Nsen göndermiştin, değil mi?
+Dialogue: 9,0:08:04.90,0:08:06.18,Default,Thomas,0,0,0,,Ben de oraya gidiyorum.
+Dialogue: 9,0:08:06.67,0:08:10.17,Default,Thomas,0,0,0,,Bir ordunun komutasını \Ntek başlarına idare edemezler henüz.
+Dialogue: 9,0:08:11.57,0:08:12.71,Default,Rietz,0,0,0,,Sana büyük bir borcum var.
+Dialogue: 9,0:08:15.89,0:08:18.73,Default,Rosell,0,0,0,,Bir de rakibin \Narkasından düşün...
+Dialogue: 9,0:08:18.73,0:08:19.68,Default,Rietz,0,0,0,,Rosell?
+Dialogue: 9,0:08:20.15,0:08:22.08,Default,Rietz,0,0,0,,Canını sıkan bir şey mi var?
+Dialogue: 9,0:08:22.08,0:08:25.23,Default,Rosell,0,0,0,,Karşımızda oldukça yetenekli \Nbir suikastçı var.
+Dialogue: 9,0:08:25.23,0:08:27.15,Default,Rosell,0,0,0,,Zehir büyüsü nadir olsa bile,
+Dialogue: 9,0:08:27.15,0:08:30.69,Default,Rosell,0,0,0,,sırf basit bir zehir büyüsü yüzünden \Ngerçekten geri çekilirler miydi?
+Dialogue: 9,0:08:31.04,0:08:32.40,Default,Rietz,0,0,0,,Ne demek istiyorsun?
+Dialogue: 9,0:08:32.40,0:08:33.45,Default,Rosell,0,0,0,,Bilmiyorum.
+Dialogue: 9,0:08:34.06,0:08:35.07,Default,Rosell,0,0,0,,Ama...
+Dialogue: 9,0:08:35.38,0:08:38.57,Default,Rosell,0,0,0,,Bu işin altında başka bir şey\N daha var gibi hissediyorum.
+Dialogue: 9,0:08:48.49,0:08:51.39,Default,Borotz,0,0,0,,{\i1}Canarre'ın beyi Ars Louvent...
+Dialogue: 9,0:08:51.39,0:08:57.47,Default,Borotz,0,0,0,,{\i1}Şu anki birlik hareketlerimizin sebebi,\N saklanan soyguncularla başa çıkmaktır.
+Dialogue: 9,0:08:57.47,0:09:02.10,Default,Rietz,0,0,0,,"Alınacak önlemleri görüşmek üzere bir görüşme ayarlamak istiyorum.
+Dialogue: 9,0:09:02.69,0:09:05.19,Default,Rietz,0,0,0,,Üç gün içinde haber alamazsak
+Dialogue: 9,0:09:05.19,0:09:08.05,Default,Rietz,0,0,0,,Canarre'nin haydutlara barınak\N sağladığını varsayacağız"
+Dialogue: 9,0:09:08.05,0:09:09.61,Default,Charlotte,0,0,0,,Bu delilik!
+Dialogue: 9,0:09:09.61,0:09:14.82,Default,Licia,0,0,0,,Lord Ars'ın şu anki durumunu \Ndoğrulamaya çalışıyorlar
+Dialogue: 9,0:09:14.82,0:09:17.52,Default,Licia,0,0,0,,eğer müzakereleri yürütebilecek\N durumda değilse…
+Dialogue: 9,0:09:17.52,0:09:20.29,Default,Licia,0,0,0,,bir orduya liderlik edecek\Ndurumda da olmayacaktır.
+Dialogue: 9,0:09:20.29,0:09:23.60,Default,Rietz,0,0,0,,Sürenin ertelenmesini \Nhalletmeye çalışacağım,
+Dialogue: 9,0:09:23.60,0:09:25.12,Default,Rietz,0,0,0,,ama pek olası görünmüyor.
+Dialogue: 9,0:09:25.48,0:09:28.27,Default,Rietz,0,0,0,,Bu kadar çaresiz olmaktan nefret ediyorum.
+Dialogue: 9,0:09:28.27,0:09:32.46,Default,Rietz,0,0,0,,Şu anda tek yapabildiğim Varge ve Musia'nın\N dönmesini beklemek.
+Dialogue: 9,0:09:32.46,0:09:34.26,Default,Charlotte,0,0,0,,Onlara güvenelim.
+Dialogue: 9,0:09:34.60,0:09:35.94,Default,Charlotte,0,0,0,,Her şey iyi olacak.
+Dialogue: 9,0:09:35.94,0:09:39.34,Default,Charlotte,0,0,0,,Onlar Ars'ın güvendiği insanlar.
+Dialogue: 9,0:09:42.56,0:09:44.14,Default,Varge,0,0,0,,Geldik!
+Dialogue: 9,0:09:44.46,0:09:46.35,Default,Varge,0,0,0,,Burası olmalı.
+Dialogue: 9,0:09:46.35,0:09:47.82,Default,Varge,0,0,0,,Haydi, ileri!
+Dialogue: 9,0:09:49.65,0:09:51.04,Default,Musia,0,0,0,,Bir kitapçı mı?
+Dialogue: 0,0:09:52.44,0:09:53.80,Default,Owner,0,0,0,,{\an8}Hoş geldiniz.
+Dialogue: 9,0:09:54.23,0:09:56.78,Default,Owner,0,0,0,,Sizi buralarda hiç görmemiştim. Turist misiniz?
+Dialogue: 9,0:09:57.12,0:10:00.78,Default,Varge,0,0,0,,Sayılır. Şöyle \Nözel bir şeyin peşindeyiz.
+Dialogue: 9,0:10:01.27,0:10:04.16,Default,Varge,0,0,0,,Acaba zehirli aqua magia satıyor musunuz?
+Dialogue: 9,0:10:06.24,0:10:09.79,Default,Owner,0,0,0,,Ne münasebet. Yanlış dükkana geldiniz galiba.
+Dialogue: 9,0:10:09.79,0:10:13.29,Default,Varge,0,0,0,,Ama burası olduğunu duymuştum...
+Dialogue: 9,0:10:13.29,0:10:15.88,Default,Musia,0,0,0,,Zehirli aqua magia bulacağını mı sanıyorsu—
+Dialogue: 9,0:10:18.49,0:10:20.35,Default,Musia,0,0,0,,Ç-çok özür dilerim!
+Dialogue: 9,0:10:20.35,0:10:21.18,Default,Musia,0,0,0,,Ha?
+Dialogue: 9,0:10:21.51,0:10:24.56,Default,Musia,0,0,0,,Bunlar aqua magia şişeleri!
+Dialogue: 9,0:10:24.88,0:10:27.06,Default,Varge,0,0,0,,Bak sen, bu da nesi?
+Dialogue: 9,0:10:27.06,0:10:29.20,Default,Owner,0,0,0,,Pekâlâ, stokladım onları.
+Dialogue: 9,0:10:29.20,0:10:31.31,Default,Owner,0,0,0,,Ama onların sahibi çoktan belli.
+Dialogue: 9,0:10:32.08,0:10:34.94,Default,Varge,0,0,0,,Yalvarırım sana! Bize biraz verebilir misin?!
+Dialogue: 9,0:10:35.35,0:10:38.36,Default,Varge,0,0,0,,Yavrucuğum zehirlendi \Nve ölmek üzere!
+Dialogue: 9,0:10:38.36,0:10:40.57,Default,Varge,0,0,0,,Biz konuşurken bile gücünü kaybediyor!
+Dialogue: 9,0:10:40.57,0:10:42.94,Default,Owner,0,0,0,,Bu saçmalığa inanmamı mı bekliyorsun?
+Dialogue: 9,0:10:42.94,0:10:45.08,Default,Owner,0,0,0,,Oyunculuğun iğrenç!
+Dialogue: 9,0:10:46.16,0:10:48.72,Default,Varge,0,0,0,,Oyunculuğum iğrenç mi?
+Dialogue: 9,0:10:50.76,0:10:54.84,Default,Varge,0,0,0,,O hâlde başucunda, onu güçlü tutmaya çalışırken söylediğim yalanlar...
+Dialogue: 9,0:10:55.71,0:10:58.43,Default,Varge,0,0,0,,Hepsini anlamış olmalı.
+Dialogue: 9,0:10:58.43,0:11:01.04,Default,Varge,0,0,0,,Sorun yok! İyileşeceksin.
+Dialogue: 9,0:11:01.04,0:11:02.22,Default,Son,0,0,0,,Baba...
+Dialogue: 9,0:11:04.74,0:11:07.80,Default,Owner,0,0,0,,Lanet olsun! Benim de \Nküçük bir torunum var!
+Dialogue: 9,0:11:07.80,0:11:08.85,Default,Owner,0,0,0,,Pekala!
+Dialogue: 9,0:11:08.85,0:11:10.98,Default,Owner,0,0,0,,Al bakalım, biraz al!
+Dialogue: 9,0:11:10.98,0:11:12.74,Default,Varge,0,0,0,,Çok teşekkür ederim!
+Dialogue: 9,0:11:12.74,0:11:15.11,Default,Varge,0,0,0,,Artık onu kurtarabilirim!
+Dialogue: 9,0:11:15.46,0:11:16.59,Default,Musia,0,0,0,,Başardın!
+Dialogue: 9,0:11:16.59,0:11:19.45,Default,Varge,0,0,0,,Evet, o yüzden aceleyle Canarre'a dönelim!
+Dialogue: 9,0:11:21.01,0:11:23.79,Default,Varge,0,0,0,,Atları buraya bağlamıştık, değil mi?
+Dialogue: 9,0:11:23.79,0:11:25.02,Default,Musia,0,0,0,,Neredeyse eminim...
+Dialogue: 9,0:11:25.52,0:11:26.49,Default,Varge/Musia,0,0,0,,Hı?
+Dialogue: 9,0:11:26.49,0:11:28.99,Default,Varge/Musia,0,0,0,,Ne?!
+Dialogue: 9,0:11:38.99,0:11:40.22,Default,Licia,0,0,0,,Charlotte?
+Dialogue: 9,0:11:40.22,0:11:41.86,Default,Charlotte,0,0,0,,Dinlen biraz.
+Dialogue: 9,0:11:41.86,0:11:44.32,Default,Licia,0,0,0,,Düşünceli hareketin için teşekkür ederim.
+Dialogue: 9,0:11:44.32,0:11:46.14,Default,Licia,0,0,0,,Ama iyiyim ben.
+Dialogue: 9,0:11:46.14,0:11:49.67,Default,Charlotte,0,0,0,,O halde en azından kanepede uzan.
+Dialogue: 9,0:11:49.67,0:11:53.08,Default,Charlotte,0,0,0,,Kendin bayılıverirsen Ars'a \Nnasıl bakacaksın?
+Dialogue: 9,0:11:54.36,0:11:58.28,Default,Charlotte,0,0,0,,Merak etme. Ars böyle bir şeye\N yenik düşmez değil mi?
+Dialogue: 9,0:11:59.36,0:12:00.20,Default,Licia,0,0,0,,Evet...
+Dialogue: 9,0:12:02.71,0:12:05.55,Default,Rosell,0,0,0,,Faydası yok. Bu kitapların hiçbirinde yok.
+Dialogue: 9,0:12:06.28,0:12:09.52,Default,Rosell,0,0,0,,Hayır, belki de gözümden kaçan bir şeyler vardır.
+Dialogue: 9,0:12:09.52,0:12:10.56,Default,Rosell,0,0,0,,Önemli bir şey...
+Dialogue: 9,0:12:10.56,0:12:12.66,Default,Mireille,0,0,0,,Endişelenmekten hiç vazgeçmiyorsun, değil mi?
+Dialogue: 9,0:12:12.99,0:12:13.57,Default,Mireille,0,0,0,,Selam.
+Dialogue: 9,0:12:13.57,0:12:15.43,Default,Rosell,0,0,0,,Efendim! Nasıl...
+Dialogue: 9,0:12:15.43,0:12:17.49,Default,Mireille,0,0,0,,Pham uğramıştı.
+Dialogue: 9,0:12:17.49,0:12:19.10,Default,Pham,0,0,0,,Ars nasıl?
+Dialogue: 9,0:12:22.42,0:12:26.99,Default,Mireille,0,0,0,,Haklısın. \NBu sadece zehir büyüsü değil.
+Dialogue: 9,0:12:26.99,0:12:29.29,Default,Mireille,0,0,0,,Etkisi bunun için fazla güçlü.
+Dialogue: 9,0:12:29.29,0:12:32.11,Default,Mireille,0,0,0,,Üstelik bu işareti daha önce hiç görmemiştim.
+Dialogue: 9,0:12:32.11,0:12:37.31,Default,Rosell,0,0,0,,Sanırım suikastçi, zehir büyüsünü \Nbaşka tür bir zehirle birleştirmiş.
+Dialogue: 9,0:12:37.31,0:12:40.69,Default,Charlotte,0,0,0,,Birleştirmiş mi? Öyle bir şey yapılabiliyor mu?
+Dialogue: 9,0:12:40.69,0:12:45.11,Default,Rosell,0,0,0,,Evet, Rofeille Eyaleti'ne ait \Niki eski kayıtta öyle okumuştum.
+Dialogue: 9,0:12:45.11,0:12:49.92,Default,Rosell,0,0,0,,Zehir büyüsünün etkisi, diğer zehirlerle güçlendirerek arttırılabilir.
+Dialogue: 9,0:12:49.92,0:12:52.98,Default,Rosell,0,0,0,,ve etkili tedavilerin önüne geçilebilir.
+Dialogue: 9,0:12:53.69,0:12:59.46,Default,Rosell,0,0,0,,Ama Enan'ın da dediği gibi, hiçbir zehir\N Ars'ın belirtileriyle uyuşmuyor.
+Dialogue: 9,0:12:59.46,0:13:01.04,Default,Charlotte,0,0,0,,Olamaz...\N
+Dialogue: 9,0:13:01.04,0:13:04.80,Default,Pham,0,0,0,,Beni affet. Keşke bir\N ipucu bulabilseydim...
+Dialogue: 9,0:13:05.47,0:13:09.35,Default,Mireille,0,0,0,,Bu hiç iyi değil. İşaret\N şimdi daha hızlı yayılıyor.
+Dialogue: 9,0:13:09.35,0:13:11.46,Default,Mireille,0,0,0,,Ve nefesi gerçekten çok sığ.
+Dialogue: 9,0:13:11.46,0:13:13.60,Default,Mireille,0,0,0,,Sabaha çıkamayabilir.
+Dialogue: 9,0:13:14.88,0:13:17.36,Default,Mireille,0,0,0,,Neyse, bunu kafaya takmanın anlamı yok.
+Dialogue: 9,0:13:19.49,0:13:23.11,Default,Mireille,0,0,0,,İnsan köşeye sıkışınca\N durumu net göremiyor.
+Dialogue: 9,0:13:23.58,0:13:25.74,Default,Mireille,0,0,0,,Hadi dışarıda biraz taze hava alalım.
+Dialogue: 9,0:13:26.83,0:13:27.92,Default,Rosell,0,0,0,,Dışarı mı?
+Dialogue: 9,0:13:33.05,0:13:34.25,Default,Charlotte,0,0,0,,Rosell?
+Dialogue: 9,0:13:38.32,0:13:39.66,Default,Rietz,0,0,0,,Ne oldu?
+Dialogue: 9,0:13:39.66,0:13:41.13,Default,Rosell,0,0,0,,Buldum!
+Dialogue: 9,0:13:41.48,0:13:44.01,Default,Rosell,0,0,0,,Zamanla yayılan \Nkendine has bir iz...
+Dialogue: 9,0:13:44.40,0:13:49.26,Default,Rosell,0,0,0,,Kıta dışındaki doğu krallığına ait \Nbir hastalığın belirtileriyle uyuşuyor!
+Dialogue: 9,0:13:49.26,0:13:53.89,Default,Rosell,0,0,0,,Suikastçi muhtemelen bunu \Nzehir büyüsüyle birleştirmiştir!
+Dialogue: 9,0:13:55.02,0:13:56.67,Default,Mireille,0,0,0,,Anladım.
+Dialogue: 9,0:13:56.67,0:14:00.24,Default,Mireille,0,0,0,,Ama bu, o krallığın \Ndiliyle yazılmış gibi görünüyor.
+Dialogue: 9,0:14:00.24,0:14:03.00,Default,Mireille,0,0,0,,Tedavi yöntemini nasıl bulacağız ki?
+Dialogue: 9,0:14:03.00,0:14:05.65,Default,Rosell,0,0,0,,Doğu krallığından insanları tanıyoruz!
+Dialogue: 9,0:14:06.34,0:14:09.03,Default,Rikuya,0,0,0,,Bu hastalık... \NSenott hastalığına benziyor.
+Dialogue: 9,0:14:09.03,0:14:10.59,Default,Rietz,0,0,0,,Senott hastalığı mı?
+Dialogue: 9,0:14:10.59,0:14:13.74,Default,Rikuya,0,0,0,,Belirli aralıklarla salgınlara yol açan, \NYoh Krallığı'na özgü bir hastalıktır.
+Dialogue: 9,0:14:13.74,0:14:16.82,Default,Rikuya,0,0,0,,Kan emici böcekler aracılığıyla yayılır,
+Dialogue: 9,0:14:16.82,0:14:19.29,Default,Rikuya,0,0,0,,ama daha önce hiç bu kadar \Nkötü belirtiler görmemiştim...
+Dialogue: 9,0:14:19.29,0:14:21.40,Default,Rietz,0,0,0,,Tedavi edilebilir mi?
+Dialogue: 9,0:14:21.40,0:14:22.38,Default,Maika,0,0,0,,Edilebilir!
+Dialogue: 9,0:14:22.38,0:14:24.55,Default,Maika,0,0,0,,Krallığımızda bu standart bir ilaçtır.
+Dialogue: 9,0:14:24.55,0:14:28.42,Default,Rosell,0,0,0,,Fakat Yoh'dan getirtmek için vaktimiz yok.
+Dialogue: 9,0:14:28.42,0:14:29.80,Default,Rosell,0,0,0,,Başka bir yol bulmalıyız—
+Dialogue: 9,0:14:29.80,0:14:30.85,Default,Rikuya,0,0,0,,Merak etmeyin.
+Dialogue: 9,0:14:31.66,0:14:33.86,Default,Rikuya,0,0,0,,Bunu daha önce de atlattım.
+Dialogue: 9,0:14:33.86,0:14:36.56,Default,Rikuya,0,0,0,,Kanımı serum olarak kullanın.
+Dialogue: 9,0:14:37.42,0:14:38.31,Default,Rosell,0,0,0,,O zaman...
+Dialogue: 9,0:14:38.75,0:14:41.44,Default,Rosell,0,0,0,,Eğer büyü suyu zamanında buraya ulaşırsa...
+Dialogue: 9,0:14:42.31,0:14:44.07,Default,Shin,0,0,0,,İşte geldik!
+Dialogue: 9,0:14:44.07,0:14:46.14,Default,Shin,0,0,0,,Özel teslimat!
+Dialogue: 9,0:14:46.14,0:14:47.31,Default,Rietz,0,0,0,,Shin?!
+Dialogue: 9,0:14:48.09,0:14:49.07,Default,Rosell,0,0,0,,Charlotte!
+Dialogue: 9,0:14:50.07,0:14:52.10,Default,Rosell,0,0,0,,Rikuya, lütfen!
+Dialogue: 9,0:14:53.52,0:14:54.33,Default,Rietz,0,0,0,,Shin...
+Dialogue: 9,0:14:54.67,0:14:56.49,Default,Rietz,0,0,0,,Enan... Senin burada ne işin var?
+Dialogue: 9,0:14:56.49,0:14:59.01,Default,Shin,0,0,0,,Büyük Abla Mireille durumu anlattı,
+Dialogue: 9,0:14:59.01,0:15:03.17,Default,Shin,0,0,0,,ben ve Enan'ın icat ettiği\N yüksek hızlı gemiyle onları almaya geldik.
+Dialogue: 9,0:15:03.17,0:15:05.92,Default,Mireille,0,0,0,,Hazırlıklı olmaktan iyisi yoktur, değil mi?
+Dialogue: 9,0:15:06.83,0:15:07.71,Default,Shin,0,0,0,,Ufaklık.
+Dialogue: 9,0:15:08.48,0:15:12.13,Default,Shin,0,0,0,,Hava gemime binene kadar \Nölsen iyi olmaz!
+Dialogue: 9,0:15:18.83,0:15:21.07,Default,Charlotte,0,0,0,,Uyan, Ars.
+Dialogue: 9,0:15:21.81,0:15:25.82,Default,Charlotte,0,0,0,,Übel venonum follis!
+Dialogue: 9,0:15:36.17,0:15:38.58,Default,Rietz,0,0,0,,İşe... yaradı mı?
+Dialogue: 9,0:15:38.95,0:15:41.46,Default,Rietz,0,0,0,,İşaret gitmiş! İşe yaradı!
+Dialogue: 0,0:15:42.16,0:15:43.03,Default,Mireille,0,0,0,,{\an8}Hayır...
+Dialogue: 0,0:15:44.40,0:15:46.59,Default,Mireille,0,0,0,,{\an8}Ateşi ve nefesi \Nhâlâ zayıf.
+Dialogue: 9,0:15:46.92,0:15:49.97,Default,Mireille,0,0,0,,Küçük bedeninin kaldırabileceğinden \Nfazlası olmuş olabilir.
+Dialogue: 9,0:15:50.98,0:15:53.02,Default,Mireille,0,0,0,,Çok geciktik.
+Dialogue: 9,0:15:53.90,0:15:57.41,Default,Licia,0,0,0,,Hayır! Geri dönün, Lord Ars!
+Dialogue: 9,0:15:57.41,0:15:59.58,Default,Licia,0,0,0,,Benimle biraz daha kalmalısınız!
+Dialogue: 9,0:15:59.58,0:16:01.75,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 9,0:16:03.32,0:16:05.73,Default,Ars,0,0,0,,Ne kadardır uyuyorum?
+Dialogue: 9,0:16:05.73,0:16:08.26,Default,Ars,0,0,0,,Doğru ya,yanağımı kesmişti!
+Dialogue: 9,0:16:12.78,0:16:14.57,Default,Ars,0,0,0,,Neler oluyor?
+Dialogue: 9,0:16:15.00,0:16:16.57,Default,Ars,0,0,0,,Bu ben miyim?
+Dialogue: 9,0:16:16.96,0:16:19.36,Default,Ars,0,0,0,,Millet,ben buradayım!
+Dialogue: 9,0:16:19.36,0:16:20.70,Default,Ars,0,0,0,,Beni duymuyor musunuz?
+Dialogue: 9,0:16:24.34,0:16:27.51,Default,Ars,0,0,0,,{\i1}Ben... ölecek miyim?
+Dialogue: 9,0:16:32.02,0:16:33.09,Default,Ars,0,0,0,,{\i1}Ben...
+Dialogue: 9,0:16:35.15,0:16:37.76,Default,Ars,0,0,0,,{\i1}İyi bir lord muydum?
+Dialogue: 9,0:16:38.10,0:16:43.75,Default,Ars,0,0,0,,Lamberg ve Canarre halkına biraz olsun mutluluk verebildim mi?
+Dialogue: 9,0:16:46.45,0:16:47.81,Default,Ars,0,0,0,,{\i1}Özür ilerim.
+Dialogue: 9,0:16:48.48,0:16:53.57,Default,Ars,0,0,0,,Artık gidiyorum ama hepiniz harika insanlarsınız.
+Dialogue: 9,0:16:54.17,0:16:55.70,Default,Ars,0,0,0,,İyi olacağınızı biliyorum.
+Dialogue: 9,0:17:00.08,0:17:02.99,Default,Ars,0,0,0,,{\i1}Elveda, millet.
+Dialogue: 9,0:17:17.11,0:17:18.60,Default,Ars,0,0,0,,Baba...
+Dialogue: 9,0:17:23.35,0:17:24.10,Default,Ars,0,0,0,,Baba!
+Dialogue: 9,0:17:25.85,0:17:29.36,Default,Ars,0,0,0,,Baba! Seni çok özledim, Baba!
+Dialogue: 9,0:17:29.36,0:17:31.73,Default,Raven,0,0,0,,Görüşmeyeli uzun zaman oldu, Ars.
+Dialogue: 9,0:17:32.16,0:17:35.50,Default,Ars,0,0,0,,Sana anlatacak o kadar \Nçok şeyim var ki, Baba!
+Dialogue: 9,0:17:35.50,0:17:38.30,Default,Ars,0,0,0,,Olan biten her şeyi...
+Dialogue: 9,0:17:38.30,0:17:40.56,Default,Ars,0,0,0,,tanıştığım tüm o insanları...
+Dialogue: 9,0:17:40.56,0:17:45.36,Default,Raven,0,0,0,,Sen küçüklüğünden beri gerçekten de \Niyi bir çocuktun.
+Dialogue: 9,0:17:45.36,0:17:48.99,Default,Raven,0,0,0,,Bir bey olarak harika işler çıkardın, ölümünde bile
+Dialogue: 9,0:17:48.99,0:17:51.34,Default,Raven,0,0,0,,halkını ve topraklarını düşünüyorsun.
+Dialogue: 9,0:17:52.97,0:17:54.76,Default,Raven,0,0,0,,Seninle gurur duyuyorum.
+Dialogue: 9,0:17:56.56,0:17:59.26,Default,Ars,0,0,0,,Emredersiniz, efendim. Teşekkür ederim.
+Dialogue: 9,0:17:59.87,0:18:02.16,Default,Ars,0,0,0,,O halde ben içeri giriyorum—
+Dialogue: 9,0:18:03.20,0:18:04.16,Default,Raven,0,0,0,,Ancak...
+Dialogue: 9,0:18:05.36,0:18:07.31,Default,Raven,0,0,0,,Sen hala bir çocuksun.
+Dialogue: 9,0:18:07.84,0:18:09.69,Default,Raven,0,0,0,,Daha çok bir çocuk gibi davranmalısın.
+Dialogue: 9,0:18:10.11,0:18:13.33,Default,Raven,0,0,0,,Gençlerin bencil olması normaldir.
+Dialogue: 9,0:18:25.91,0:18:28.25,Default,Raven,0,0,0,,Şimdilik git bakalım, Ars.
+Dialogue: 9,0:18:29.38,0:18:30.20,Default,Ars,0,0,0,,Gideceğim.
+Dialogue: 9,0:18:30.97,0:18:32.13,Default,Ars,0,0,0,,Ve geri döneceğim.
+Dialogue: 9,0:18:34.74,0:18:36.17,Default,Raven,0,0,0,,{\i1}Öyle, Ars.
+Dialogue: 9,0:18:36.77,0:18:38.68,Default,Raven,0,0,0,,{\i1}Şimdilik git.
+Dialogue: 9,0:18:39.39,0:18:41.12,Default,Raven,0,0,0,,{\i1}Arkana bakma.
+Dialogue: 9,0:18:42.08,0:18:46.68,Default,Raven,0,0,0,,{\i1}En azından sonuna kadar bir baba olarak \
+Dialogue: 9,0:18:47.20,0:18:49.27,Default,Ars,0,0,0,,{\i1}Arkama bakmayacağım, Baba.
+Dialogue: 9,0:18:50.14,0:18:54.47,Default,Ars,0,0,0,,{\i1}Hâlâ hepsinin yanında kalmak istiyorum!
+Dialogue: 9,0:18:54.47,0:18:58.94,Default,Ars,0,0,0,,Hepsiyle birlikte yaşamaya \Ndevam etmek istiyorum!
+Dialogue: 9,0:19:01.97,0:19:03.45,Default,Licia,0,0,0,,Ars Efendi...
+Dialogue: 9,0:19:10.61,0:19:12.00,Default,Ars,0,0,0,,Döndüm.
+Dialogue: 9,0:19:15.78,0:19:16.48,Default,Rietz,0,0,0,,Ars Efendi...
+Dialogue: 9,0:19:16.48,0:19:18.61,Default,Charlotte,0,0,0,,Ars!
+Dialogue: 9,0:19:18.61,0:19:20.76,Default,Charlotte,0,0,0,,Ödüm koptu!
+Dialogue: 9,0:19:19.43,0:19:20.76,Default,Ars,0,0,0,,Charlotte...
+Dialogue: 9,0:19:20.76,0:19:23.31,Default,Rietz,0,0,0,,Hey Charlotte, kes artık!
+Dialogue: 9,0:19:23.31,0:19:26.74,Default,Mireille,0,0,0,,Görünüşe göre ilk atlayan \Nsen olmak istiyordun.
+Dialogue: 9,0:19:27.64,0:19:31.27,Default,Rosell,0,0,0,,Uyanmana çok sevindim!
+Dialogue: 9,0:19:31.27,0:19:35.34,Default,Ars,0,0,0,,Hepinizi endişelendirdiğim için özür dilerim.
+Dialogue: 9,0:19:35.34,0:19:36.65,Default,Rietz,0,0,0,,Lord Ars.
+Dialogue: 9,0:19:37.15,0:19:40.40,Default,Rietz,0,0,0,,Daha yeni uyanmışken \Nşunu söylüyorum kusura bakmayın ama...
+Dialogue: 9,0:19:40.92,0:19:42.27,Default,Rietz,0,0,0,,Seitz Ordusu...
+Dialogue: 0,0:19:45.53,0:19:48.23,Default,Borotz,0,0,0,,{\an8}Vakit geldi! İleri marş!
+Dialogue: 9,0:19:48.23,0:19:49.54,Default,Lantork,0,0,0,,Komutan Borotz!
+Dialogue: 9,0:19:50.14,0:19:53.29,Default,Lantork,0,0,0,,Canarre müzakere çağrımıza \Nolumlu yanıt verdi!
+Dialogue: 9,0:19:53.29,0:19:56.42,Default,Lantork,0,0,0,,Mesaj Ars Louvent'ten!
+Dialogue: 9,0:20:04.67,0:20:06.36,Default,Borotz,0,0,0,,Kaybettim.
+Dialogue: 9,0:20:08.21,0:20:10.18,Default,Borotz,0,0,0,,Bütün birlikler geri çekilsin!
+Dialogue: 9,0:20:14.78,0:20:21.15,Default,Borotz,0,0,0,,Ordumun ilerleyişiyle Canarre'ı \Nkorkuttuğum için çok özür dilerim.
+Dialogue: 9,0:20:21.15,0:20:23.15,Default,Ars,0,0,0,,Özür dilemene gerek yok.
+Dialogue: 9,0:20:23.15,0:20:26.84,Default,Ars,0,0,0,,Banditsövenler Canarre'da da \Nsorun yaratıyor,
+Dialogue: 9,0:20:26.84,0:20:29.73,Default,Ars,0,0,0,,bu yüzden onları bastırmak için \Nbirlikte çalışabileceğimizi umuyorum.
+Dialogue: 9,0:20:30.25,0:20:31.92,Default,Borotz,0,0,0,,Elbette.
+Dialogue: 9,0:20:31.92,0:20:35.50,Default,Borotz,0,0,0,,Bundan sonra da dostane \Nilişkilerimizi sürdürmeyi umuyorum.
+Dialogue: 9,0:20:35.50,0:20:38.13,Default,Borotz,0,0,0,,Yine de seni bu kadar iyi \Ngörmek beni mutlu etti.
+Dialogue: 9,0:20:38.13,0:20:40.00,Default,Borotz,0,0,0,,Hastalandığını duymuştum.
+Dialogue: 9,0:20:40.00,0:20:42.35,Default,Ars,0,0,0,,Endişeniz için teşekkür ederim.
+Dialogue: 9,0:20:42.35,0:20:44.63,Default,Ars,0,0,0,,Gördüğünüz gibi turp gibiyim.
+Dialogue: 9,0:20:44.63,0:20:46.80,Default,Borotz,0,0,0,,Bunu duyduğuma sevindim.
+Dialogue: 9,0:20:46.80,0:20:52.14,Default,Borotz,0,0,0,,Ülkemizde suikasta kurban gittiğine \Ndair söylentiler bile dolaşıyordu.
+Dialogue: 9,0:20:52.47,0:20:58.27,Default,Borotz,0,0,0,,Ama etrafınız bu kadar yetenekli \Nadamlarla çevrilizyken bu pek olası görünmüyor.
+Dialogue: 9,0:20:58.92,0:21:00.81,Default,Ars,0,0,0,,Bu bir tehdit mi?
+Dialogue: 9,0:21:00.81,0:21:01.78,Default,Borotz,0,0,0,,Hayır.
+Dialogue: 9,0:21:02.12,0:21:05.97,Default,Borotz,0,0,0,,Lord Ars, size saygı duyuyorum.
+Dialogue: 9,0:21:05.97,0:21:08.28,Default,Borotz,0,0,0,,Ve insan sarraflığınıza da.
+Dialogue: 9,0:21:08.94,0:21:12.04,Default,Borotz,0,0,0,,Şey? Missian ile bağlarınızı koparıp \NSeitz valisi için çalışmaya
+Dialogue: 9,0:21:12.04,0:21:15.00,Default,Borotz,0,0,0,,razı olur musunuz?
+Dialogue: 9,0:21:15.00,0:21:18.01,Default,Borotz,0,0,0,,Efendim sizin hakkınızda çok yüksek düşünüyor.
+Dialogue: 9,0:21:18.01,0:21:18.67,Default,Rietz,0,0,0,,Ne cüretle...
+Dialogue: 9,0:21:18.67,0:21:19.79,Default,Ars,0,0,0,,Affedersiniz,
+Dialogue: 9,0:21:19.79,0:21:23.22,Default,Ars,0,0,0,,ancak ben sadakatimi Couran'a yemin ettim.
+Dialogue: 9,0:21:23.22,0:21:27.62,Default,Ars,0,0,0,,Tek arzum, beni büyüten \Ntoprakların insanlarını korumak.
+Dialogue: 9,0:21:27.62,0:21:29.00,Default,Ars,0,0,0,,Başka bir şey yok.
+Dialogue: 9,0:21:30.16,0:21:31.81,Default,Borotz,0,0,0,,Ne yazık.
+Dialogue: 9,0:21:32.41,0:21:35.42,Default,Borotz,0,0,0,,O halde ben artık gideyim.
+Dialogue: 9,0:21:36.11,0:21:40.70,Default,Borotz,0,0,0,,Umarım bir sonraki karşılaşmamızda\N düşman olmayız.
+Dialogue: 9,0:21:42.72,0:21:46.79,Default,Rietz,0,0,0,,Sanırım onu yakında yine göreceğiz.
+Dialogue: 9,0:21:48.94,0:21:51.58,Default,Couran,0,0,0,,Anladım. Demek Seitz geri çekildi.
+Dialogue: 9,0:21:52.01,0:21:54.28,Default,Liemas,0,0,0,,Ne yapacaksınız, efendim?
+Dialogue: 9,0:21:54.28,0:21:57.08,Default,Couran,0,0,0,,Elbette yapmam gerekeni.
+Dialogue: 9,0:21:57.44,0:21:59.24,Default,Couran,0,0,0,,Savaşa hazırlanın.
+Dialogue: 9,0:21:59.24,0:22:04.68,Default,Couran,0,0,0,,Krallığıma ve halkıma yapılan hakaretin \Nbedelini onlara ödeteceğim!
+Dialogue: 9,0:22:09.21,0:22:13.01,Default,Laq,0,0,0,,Seni başarısız görmek nadir rastlanan bir durum.
+Dialogue: 9,0:22:13.01,0:22:16.08,Default,Zetz,0,0,0,,Olur böyle şeyler.
+Dialogue: 9,0:22:16.08,0:22:18.39,Default,Zetz,0,0,0,,Sana neler oluyor, Laq?
+Dialogue: 9,0:22:19.07,0:22:23.27,Default,Laq,0,0,0,,Rofeille'de bir kadının \NTaktik Gözü'ne sahip olduğu söyleniyor.
+Dialogue: 9,0:22:24.00,0:22:28.02,Default,Laq,0,0,0,,Henüz genç ama \Nsavaşta olağanüstü yetenekli.
+Dialogue: 9,0:22:29.65,0:22:30.95,Default,Zetz,0,0,0,,Anlıyorum.
+Dialogue: 9,0:22:31.52,0:22:37.16,Default,Zetz,0,0,0,,Summerforth İmparatorluğu'ndaki iç savaş \Nçok yakında sona erebilir.
+Dialogue: 9,0:22:42.17,0:22:43.96,Default,Ars,0,0,0,,Acele edin, millet!
+Dialogue: 9,0:22:43.96,0:22:47.13,Default,Licia,0,0,0,,Lord Ars, bu durumdayken \No kadar çok koşmamalısın!
+Dialogue: 9,0:22:47.13,0:22:50.09,Default,Mireille,0,0,0,,Yeni iyileşmiş birine göre \Nfazlasıyla hareketlisin.
+Dialogue: 9,0:22:56.66,0:23:02.11,Default,Ars,0,0,0,,Bugün hayattaysam \Nhepinizin emeği sayesinde.
+Dialogue: 9,0:23:03.41,0:23:05.95,Default,Ars,0,0,0,,Size tüm kalbimle teşekkür ederim.
+Dialogue: 9,0:23:06.61,0:23:09.87,Default,Ars,0,0,0,,Canarre'ı korumak için \Nçalışmaya devam edeceğim
+Dialogue: 9,0:23:09.87,0:23:14.12,Default,Ars,0,0,0,,ve hayatınızı olabileceğiniz \Nen mutlu şekilde sürdürmenizi sağlayacağım.
+Dialogue: 9,0:23:14.12,0:23:18.72,Default,Ars,0,0,0,,Bu amaçla, \Nbenimle kalmanıza izin vermenizi umuyorum.
+Dialogue: 9,0:23:18.72,0:23:20.12,Default,Rietz,0,0,0,,Evet.
+Dialogue: 0,0:23:18.72,0:23:20.12,Default,Charlotte,0,0,0,,{\an8}Kesinlikle kalabilirsin.
+Dialogue: 9,0:23:18.72,0:23:20.12,Default,Rosell,0,0,0,,Tabii ki!
+Dialogue: 9,0:23:20.77,0:23:23.63,Default,Ars,0,0,0,,Çünkü hepinizi seviyorum!
+Dialogue: 9,0:23:23.63,0:23:26.63,Default,,0,0,0,,
+Dialogue: 9,0:23:26.63,0:23:29.63,Default,,0,0,0,,
+Dialogue: 0,0:00:00.00,0:00:11.12,cr_sign_1,,0,0,0,,{\fs19\an7\fe162\b1\fad(400,400)\blur5\shad0\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}\NSomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&}Eymen_66756\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Itsu\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
+Dialogue: 0,0:00:00.12,0:00:02.25,cr_sign_1,Sign,0,0,0,,{\fad(500,1)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Pulreide Kalesi, Seitz Eyaleti
+Dialogue: 0,0:00:02.54,0:00:05.96,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Değerlendirme Gözü
+Dialogue: 0,0:01:22.37,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\pos(172,228)\c&H252628&\3c&HE3E5E7&\4c&H9496F6&}Taktik Gözü
+Dialogue: 0,0:01:23.37,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\c&H252628&\3c&HE3E5E7&\4c&H87FDA2&\pos(322,58.667)}Öngörü Gözü
+Dialogue: 0,0:01:24.75,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\pos(472,228)\c&H252628&\3c&HE3E5E7&\4c&HF2FDB3&}Değerlendirme Gözü
+Dialogue: 0,0:02:21.18,0:02:23.26,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Canarre Kalesi
+Dialogue: 0,0:02:24.18,0:02:26.93,cr_sign_1,Sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Bölüm 36   {\fs16}Yeniden Buluşma
+Dialogue: 0,0:06:12.70,0:06:16.04,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Zehir
+Dialogue: 0,0:08:40.26,0:08:42.98,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Sınır, Coumeire Nehir Kıyısı
+Dialogue: 0,0:09:39.95,0:09:42.29,cr_sign_1,Sign,0,0,0,,{\fad(500,1)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Semplar Eyalet Başkenti
+Dialogue: 0,0:09:51.04,0:09:53.80,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Zehirli Aqua Magia
+Dialogue: 0,0:15:42.27,0:15:45.65,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Elveda
+Dialogue: 0,0:19:43.93,0:19:47.31,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Canarre'ın Dönüşü
