@@ -12,13 +12,9 @@ LayoutResY: 360
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
-Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:11.12,cr_sign_1,,0,0,0,,{\fs19\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}\NSomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&}Eymen_66756\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Itsu\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
-Dialogue: 0,0:00:00.12,0:00:02.25,cr_sign_1,Sign,0,0,0,,{\fad(500,1)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Pulreide Kalesi, Seitz Eyaleti
-Dialogue: 0,0:00:02.54,0:00:05.96,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Değerlendirme Gözü
 Dialogue: 0,0:00:06.35,0:00:09.48,Default,Kief,0,0,0,,Ars Louvent'a düzenlenen suikast \Nbaşarıyla tamamlandı.
 Dialogue: 0,0:00:12.87,0:00:16.22,Default,Borotz,0,0,0,,Gerçekten böyle mi görünüyorsun, Zetz?
 Dialogue: 0,0:00:16.22,0:00:17.99,Default,Zetz,0,0,0,,Kim bilir?
@@ -44,9 +40,6 @@ Dialogue: 0,0:01:11.68,0:01:13.17,Default,Borotz,0,0,0,,Ne saçmalıyorsun sen?
 Dialogue: 0,0:01:13.76,0:01:16.80,Default,Zetz,0,0,0,,Değerlendirme Gözü'nü bilmiyor musun yoksa?
 Dialogue: 0,0:01:17.55,0:01:20.75,Default,Zetz,0,0,0,,Söylentilere göre Summerforth kıtasında \Nüç yeteneğin taşıyıcısı ortaya çıkacakmış:
 Dialogue: 0,0:01:20.75,0:01:22.72,Default,Zetz,0,0,0,,üç yeteneğin taşıyıcısı...
-Dialogue: 0,0:01:22.37,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\pos(172,228)\c&H252628&\3c&HE3E5E7&\4c&H9496F6&}Taktik Gözü
-Dialogue: 0,0:01:23.37,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\c&H252628&\3c&HE3E5E7&\4c&H87FDA2&\pos(322,58.667)}Öngörü Gözü
-Dialogue: 0,0:01:24.75,0:01:31.63,cr_sign_1,Sign,0,0,0,,{\fad(460,1)\b1\fnTimes New Roman\pos(472,228)\c&H252628&\3c&HE3E5E7&\4c&HF2FDB3&}Değerlendirme Gözü
 Dialogue: 0,0:01:22.72,0:01:26.12,Default,Zetz,0,0,0,,Taktik Gözü, Öngörü Gözü \Nve Değerlendirme Gözü.
 Dialogue: 0,0:01:26.56,0:01:31.18,Default,Zetz,0,0,0,,Bu üç gözün taşıyıcıları \NSummerforth'a hühmedecek
 Dialogue: 0,0:01:32.05,0:01:36.19,Default,Zetz,0,0,0,,Rofeille Eyaleti'nin eski \Nbir efsanesi böyle der.
@@ -62,8 +55,6 @@ Dialogue: 0,0:02:04.68,0:02:07.59,Default,Borotz,0,0,0,,Kayıtlarımız mı? Sad
 Dialogue: 0,0:02:07.59,0:02:08.64,Default,Zetz,0,0,0,,Evet.
 Dialogue: 0,0:02:09.18,0:02:11.41,Default,Zetz,0,0,0,,Bilgi de bir silahtır.
 Dialogue: 0,0:02:12.08,0:02:14.98,Default,Zetz,0,0,0,,Hedefin ölümünü onayladıktan sonra döneceğim.
-Dialogue: 0,0:02:21.18,0:02:23.26,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Canarre Kalesi
-Dialogue: 0,0:02:24.18,0:02:26.93,cr_sign_1,Sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Bölüm 36   {\fs16}Yeniden Buluşma
 Dialogue: 0,0:02:28.65,0:02:31.83,Default,Enan,0,0,0,,{\i1}Böyle bir zehir daha önce hiç görmedim.
 Dialogue: 0,0:02:32.75,0:02:34.88,Default,Doctor,0,0,0,,Elimizden gelen her şeyi yaptık.
 Dialogue: 0,0:02:35.37,0:02:36.63,Default,Licia,0,0,0,,Doktor...
@@ -135,7 +126,6 @@ Dialogue: 0,0:06:00.43,0:06:01.34,Default,Pham,0,0,0,,Aynen öyle.
 Dialogue: 0,0:06:02.09,0:06:04.86,Default,Rietz,0,0,0,,Ars'ı birlikte kurtaralım!
 Dialogue: 0,0:06:07.11,0:06:08.27,Default,Rosell,0,0,0,,Thomas!
 Dialogue: 0,0:06:08.80,0:06:12.18,Default,Rosell,0,0,0,,Bana zehir büyüsünü öğretir misin?!
-Dialogue: 0,0:06:12.70,0:06:16.04,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Zehir
 Dialogue: 0,0:06:14.18,0:06:16.78,Default,Charlotte,0,0,0,,{\an8}Vay canına, büyü sinyali var!
 Dialogue: 0,0:06:16.78,0:06:19.56,Default,Thomas,0,0,0,,Doktorun bunu neden \Nçözemediği şimdi anlaşıldı.
 Dialogue: 0,0:06:19.56,0:06:22.71,Default,Thomas,0,0,0,,Bunun kesinlikle zehir büyüsü olduğu ortada.
@@ -190,7 +180,6 @@ Dialogue: 0,0:08:31.04,0:08:32.40,Default,Rietz,0,0,0,,Ne demek istiyorsun?
 Dialogue: 0,0:08:32.40,0:08:33.45,Default,Rosell,0,0,0,,Bilmiyorum.
 Dialogue: 0,0:08:34.06,0:08:35.07,Default,Rosell,0,0,0,,Ama...
 Dialogue: 0,0:08:35.38,0:08:38.57,Default,Rosell,0,0,0,,Bu işin altında başka bir şey\N daha var gibi hissediyorum.
-Dialogue: 0,0:08:40.26,0:08:42.98,cr_sign_1,Sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Sınır, Coumeire Nehir Kıyısı
 Dialogue: 0,0:08:48.49,0:08:51.39,Default,Borotz,0,0,0,,{\i1}Canarre'ın beyi Ars Louvent...
 Dialogue: 0,0:08:51.39,0:08:57.47,Default,Borotz,0,0,0,,{\i1}Şu anki birlik hareketlerimizin sebebi,\N saklanan soyguncularla başa çıkmaktır.
 Dialogue: 0,0:08:57.47,0:09:02.10,Default,Rietz,0,0,0,,"Alınacak önlemleri görüşmek üzere bir görüşme ayarlamak istiyorum.
@@ -207,12 +196,10 @@ Dialogue: 0,0:09:28.27,0:09:32.46,Default,Rietz,0,0,0,,Şu anda tek yapabildiği
 Dialogue: 0,0:09:32.46,0:09:34.26,Default,Charlotte,0,0,0,,Onlara güvenelim.
 Dialogue: 0,0:09:34.60,0:09:35.94,Default,Charlotte,0,0,0,,Her şey iyi olacak.
 Dialogue: 0,0:09:35.94,0:09:39.34,Default,Charlotte,0,0,0,,Onlar Ars'ın güvendiği insanlar.
-Dialogue: 0,0:09:39.95,0:09:42.29,cr_sign_1,Sign,0,0,0,,{\fad(500,1)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Semplar Eyalet Başkenti
 Dialogue: 0,0:09:42.56,0:09:44.14,Default,Varge,0,0,0,,Geldik!
 Dialogue: 0,0:09:44.46,0:09:46.35,Default,Varge,0,0,0,,Burası olmalı.
 Dialogue: 0,0:09:46.35,0:09:47.82,Default,Varge,0,0,0,,Haydi, ileri!
 Dialogue: 0,0:09:49.65,0:09:51.04,Default,Musia,0,0,0,,Bir kitapçı mı?
-Dialogue: 0,0:09:51.04,0:09:53.80,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Zehirli Aqua Magia
 Dialogue: 0,0:09:52.44,0:09:53.80,Default,Owner,0,0,0,,{\an8}Hoş geldiniz.
 Dialogue: 0,0:09:54.23,0:09:56.78,Default,Owner,0,0,0,,Sizi buralarda hiç görmemiştim. Turist misiniz?
 Dialogue: 0,0:09:57.12,0:10:00.78,Default,Varge,0,0,0,,Sayılır. Şöyle \Nözel bir şeyin peşindeyiz.
@@ -323,7 +310,6 @@ Dialogue: 0,0:15:21.81,0:15:25.82,Default,Charlotte,0,0,0,,Übel venonum follis!
 Dialogue: 0,0:15:36.17,0:15:38.58,Default,Rietz,0,0,0,,İşe... yaradı mı?
 Dialogue: 0,0:15:38.95,0:15:41.46,Default,Rietz,0,0,0,,İşaret gitmiş! İşe yaradı!
 Dialogue: 0,0:15:42.16,0:15:43.03,Default,Mireille,0,0,0,,{\an8}Hayır...
-Dialogue: 0,0:15:42.27,0:15:45.65,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Elveda
 Dialogue: 0,0:15:44.40,0:15:46.59,Default,Mireille,0,0,0,,{\an8}Ateşi ve nefesi \Nhâlâ zayıf.
 Dialogue: 0,0:15:46.92,0:15:49.97,Default,Mireille,0,0,0,,Küçük bedeninin kaldırabileceğinden \Nfazlası olmuş olabilir.
 Dialogue: 0,0:15:50.98,0:15:53.02,Default,Mireille,0,0,0,,Çok geciktik.
@@ -384,7 +370,6 @@ Dialogue: 0,0:19:31.27,0:19:35.34,Default,Ars,0,0,0,,Hepinizi endişelendirdiği
 Dialogue: 0,0:19:35.34,0:19:36.65,Default,Rietz,0,0,0,,Lord Ars.
 Dialogue: 0,0:19:37.15,0:19:40.40,Default,Rietz,0,0,0,,Daha yeni uyanmışken \Nşunu söylüyorum kusura bakmayın ama...
 Dialogue: 0,0:19:40.92,0:19:42.27,Default,Rietz,0,0,0,,Seitz Ordusu...
-Dialogue: 0,0:19:43.93,0:19:47.31,cr_sign_1,Sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Canarre'ın Dönüşü
 Dialogue: 0,0:19:45.53,0:19:48.23,Default,Borotz,0,0,0,,{\an8}Vakit geldi! İleri marş!
 Dialogue: 0,0:19:48.23,0:19:49.54,Default,Lantork,0,0,0,,Komutan Borotz!
 Dialogue: 0,0:19:50.14,0:19:53.29,Default,Lantork,0,0,0,,Canarre müzakere çağrımıza \Nolumlu yanıt verdi!
